@@ -18,7 +18,7 @@ DAY = 24 * 3600 * 1000
 
 
 def item(**kw):
-    base = {"id": "a", "date": "2026-11-02", "savedAt": 0, "group": "8B maths", "grade": "8",
+    base = {"id": "a", "date": "2026-11-02", "savedAt": 0, "group": "8B math", "grade": "8",
             "goal": "Solve two-step equations.", "evidence": "11 of 27 divided first.", "surprise": "",
             "next": "Word problems, Thursday.", "analysed": False}
     base.update(kw)
@@ -44,13 +44,13 @@ def test_save_lists_and_clears_answers(page):
     page.click("#td-save")
     items = stored(page)
     assert len(items) == 1
-    assert items[0]["group"] == "8B maths" and items[0]["surprise"] == "Low energy." and items[0]["analysed"] is False
+    assert items[0]["group"] == "8B math" and items[0]["surprise"] == "Low energy." and items[0]["analysed"] is False
     assert len(items[0]["date"]) == 10
     for f in ("#td-goal", "#td-evidence", "#td-surprise", "#td-next"):
         assert page.input_value(f) == "", f
-    assert page.input_value("#td-group") == "8B maths"
+    assert page.input_value("#td-group") == "8B math"
     assert page.locator("#td-saved li").count() == 1
-    assert "8B maths" in page.inner_text("#td-saved")
+    assert "8B math" in page.inner_text("#td-saved")
 
 
 def test_save_needs_the_required_fields(page):
@@ -77,7 +77,7 @@ def test_batch_uses_todays_unanalysed_and_marks_them(site, browser):
     today = time.strftime("%Y-%m-%d", time.localtime(t / 1000))
     yesterday = time.strftime("%Y-%m-%d", time.localtime(t / 1000 - 86400))
     p = seeded(site, browser, [item(id="y", date=yesterday, savedAt=t - DAY, group="Yesterday group"),
-                               item(id="a", date=today, savedAt=t, group="8B maths"),
+                               item(id="a", date=today, savedAt=t, group="8B math"),
                                item(id="b", date=today, savedAt=t, group="10A English", grade="10")])
     text = p.input_value("#td-batch-prompt")
     assert "DEBRIEF 1:" in text and "DEBRIEF 2:" in text and "DEBRIEF 3:" not in text
@@ -89,7 +89,7 @@ def test_batch_uses_todays_unanalysed_and_marks_them(site, browser):
     assert {i["id"]: i["analysed"] for i in stored(p)} == {"y": False, "a": True, "b": True}
     assert p.input_value("#td-batch-prompt") == ""
     assert p.is_disabled("#td-batch-copy")
-    assert p.inner_text("#td-batch-hint") == "No unanalysed debriefs saved today."
+    assert p.inner_text("#td-batch-hint") == "No unanalyzed debriefs saved today."
     p.context.close()
 
 
@@ -109,7 +109,7 @@ def test_follow_up_note_shows_last_next(site, browser):
     p = seeded(site, browser, [item(id="a", date="2026-10-27", savedAt=t - DAY, next="Old next."),
                                item(id="b", date="2026-10-28", savedAt=t, next="Word problems, Thursday.")])
     assert p.is_hidden("#td-followup")
-    p.fill("#td-group", "8B maths")
+    p.fill("#td-group", "8B math")
     assert p.is_visible("#td-followup")
     assert p.inner_text("#td-followup") == "Last time (28 Oct): Word problems, Thursday. What did your check show?"
     assert p.get_attribute("#td-evidence", "placeholder").startswith("Check: 20 of 27 right, up from 16.")
@@ -121,7 +121,7 @@ def test_follow_up_note_shows_last_next(site, browser):
 
 def test_follow_up_note_matches_group_loosely(site, browser):
     p = seeded(site, browser, [item(id="b", date="2026-10-28", savedAt=now_ms())])
-    p.fill("#td-group", "  8b   MATHS ")
+    p.fill("#td-group", "  8b   MATH ")
     assert p.is_visible("#td-followup")
     p.context.close()
 

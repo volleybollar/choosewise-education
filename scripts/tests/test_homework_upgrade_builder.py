@@ -25,7 +25,7 @@ HOMEWORK = "Read chapter 4, pages 62–71.\nAnswer questions 1–6 on page 72."
 # flit: ändras mallen ska detta test säga ifrån.
 EXPECTED_A = """Do not include student names or student work in this conversation.
 
-You are helping a Grade 9 History teacher upgrade a homework task they have already set. Students do it at home on their own, and most of them can reach a chatbot. Keep the teacher's content and purpose. Change how students work, so that they practise from memory and the next lesson shows what each student can do alone.
+You are helping a Grade 9 History teacher upgrade a homework task they have already set. Students do it at home on their own, and most of them can reach a chatbot. Keep the teacher's content and purpose. Change how students work, so that they practice from memory and the next lesson shows what each student can do alone.
 
 The homework as set:
 Read chapter 4, pages 62–71.
@@ -36,10 +36,10 @@ Time at home: about 20 minutes.
 Pattern: choose the one that fits this homework best, for example answering from memory before opening the book, writing down everything students remember after reading, self-test cards, a solved example followed by a similar problem, a mixed problem set, or explaining or drawing from memory.
 
 Rules for the upgraded homework:
-- Unless the pattern says otherwise, students do the main part with the book and notes closed, then open them to check, correct and add what was missing in a different colour.
+- Unless the pattern says otherwise, students do the main part with the book and notes closed, then open them to check, correct and add what was missing in a different color.
 - If students are likely to remember very little, give them headings or a few prompts to recall from.
 - It needs only paper, a pen and material students already have: no AI, no apps, nothing to print at home.
-- It practises the content of the original task, nothing new. It takes no longer than the original task and fits in the time above.
+- It practices the content of the original task, nothing new. It takes no longer than the original task and fits in the time above.
 - If you write new questions or problems, put their answers at the end of the homework, so students can check their own work.
 - It ends by telling students that the next lesson starts with three short questions on it, with books closed.
 - Write it to the student, in plain words a Grade 9 student can follow alone.
@@ -50,10 +50,10 @@ Reply in plain text, no tables, with exactly these four parts:
 KEEP: one or two lines on what already works in the task and why, for example a clear purpose or a link to the lesson.
 UPGRADE: the new homework written to the student, ready to hand out: numbered steps, then any questions or problems in their own numbered list.
 AI RISK: one line on how easily a chatbot could do the original task, and one line on what a student would lose by letting a chatbot do the upgraded one and how the check below would show it. Do not call any version AI-proof.
-CHECK: three short questions for the start of the next lesson, on what the homework practised and in the same kind of task, answered on paper with books closed in about four minutes, numbered Q1:, Q2: and Q3:. At least one asks students to use the content, not only repeat it. Then the answers, numbered A1:, A2: and A3:. The check is not graded: students mark their own answers. End with one line on what to do if many students miss the same question."""
+CHECK: three short questions for the start of the next lesson, on what the homework practiced and in the same kind of task, answered on paper with books closed in about four minutes, numbered Q1:, Q2: and Q3:. At least one asks students to use the content, not only repeat it. Then the answers, numbered A1:, A2: and A3:. The check is not graded: students mark their own answers. End with one line on what to do if many students miss the same question."""
 
 GOAL = "Explain why it began in Britain"
-GOAL_LINE = f"What students should be able to do afterwards: {GOAL}"
+GOAL_LINE = f"What students should be able to do afterward: {GOAL}"
 TIME_LINE = "Time at home: about 20 minutes."
 
 
@@ -138,7 +138,7 @@ def test_goal_line_only_when_filled(page):
     assert f"{GOAL_LINE}\n{TIME_LINE}" in prompt(page)
     fill(page, goal="")
     assert GOAL_LINE not in prompt(page)
-    assert "What students should be able to do afterwards" not in prompt(page)
+    assert "What students should be able to do afterward" not in prompt(page)
     assert prompt(page) == EXPECTED_A
 
 

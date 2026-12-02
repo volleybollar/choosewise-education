@@ -223,8 +223,8 @@ def test_errors_in_order(page):
         "six": "Use at most six areas. Combine some, for example by chapter.",
         "start": "Pick a start date.",
         "after": "The test date must be after the start date.",
-        "day": "Tick at least one day you can study.",
-        "free": "There are no study days before the test. Tick more days or start earlier.",
+        "day": "Check at least one day you can study.",
+        "free": "There are no study days before the test. Check more days or start earlier.",
     }
 
     def err(**changes):
@@ -322,7 +322,7 @@ def test_never_more_than_nine(page):
                           if s["kind"] in ("new", "mixed", "practice")
                           and (area in s["areas"] or area in s["earlier"])]
                 if len(passes) < 3:
-                    problems.append((tag, "area practised too rarely", area, len(passes)))
+                    problems.append((tag, "area practiced too rarely", area, len(passes)))
     assert problems == []
 
 
@@ -416,7 +416,7 @@ def test_session_texts(page):
                             "try the ones you missed again, and finish in time for your normal bedtime."}]
 
     # Testdagen.
-    assert call(page, "testRow") == {"label": "Test", "text": "Test day. You have practised for it."}
+    assert call(page, "testRow") == {"label": "Test", "text": "Test day. You have practiced for it."}
 
 
 def test_last_label_follows_the_date(page):

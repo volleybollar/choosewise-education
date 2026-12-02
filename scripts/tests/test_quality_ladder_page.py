@@ -142,7 +142,7 @@ def test_builder_fields():
 
     subject = tag("input", "ql-subject")
     assert 'maxlength="60"' in subject and " required" in subject
-    assert 'placeholder="e.g. History"' in subject and 'list="ql-subjects"' in subject
+    assert 'placeholder="e.g., History"' in subject and 'list="ql-subjects"' in subject
     own = re.findall(r'<option value="([^"]*)">', re.search(r'<datalist id="ql-subjects">(.*?)</datalist>', b, re.S).group(1))
     lens = LESSON_LENS.read_text(encoding="utf-8")
     theirs = re.findall(r'<option value="([^"]*)">', re.search(r'<datalist id="ll-subjects">(.*?)</datalist>', lens, re.S).group(1))
@@ -164,7 +164,7 @@ def test_builder_fields():
 
     mistake = tag("input", "ql-mistake")
     assert 'maxlength="200"' in mistake and " required" not in mistake
-    assert 'placeholder="e.g. lists causes without saying what each one led to"' in mistake
+    assert 'placeholder="e.g., lists causes without saying what each one led to"' in mistake
 
     length = re.search(r'<select[^>]*id="ql-length"[^>]*>(.*?)</select>', b, re.S).group(1)
     assert re.findall(r'<option value="([^"]*)"[^>]*>\1</option>', length) == [

@@ -211,7 +211,7 @@ def test_builder_fields_and_defaults():
 
     subject = tag("input", "hu-subject")
     assert 'maxlength="60"' in subject and " required" in subject
-    assert 'placeholder="e.g. History"' in subject and 'list="hu-subjects"' in subject
+    assert 'placeholder="e.g., History"' in subject and 'list="hu-subjects"' in subject
     own = re.findall(r'<option value="([^"]*)">', re.search(r'<datalist id="hu-subjects">(.*?)</datalist>', b, re.S).group(1))
     lens = LESSON_LENS.read_text(encoding="utf-8")
     theirs = re.findall(r'<option value="([^"]*)">', re.search(r'<datalist id="ll-subjects">(.*?)</datalist>', lens, re.S).group(1))
@@ -219,7 +219,7 @@ def test_builder_fields_and_defaults():
 
     goal = tag("textarea", "hu-goal")
     assert 'maxlength="400"' in goal and 'rows="2"' in goal
-    assert 'placeholder="e.g. Explain why the Industrial Revolution began in Britain"' in goal
+    assert 'placeholder="e.g., Explain why the Industrial Revolution began in Britain"' in goal
 
     assert "readonly" in tag("textarea", "hu-prompt")
     assert PRIVACY in text_of(b)
@@ -231,7 +231,7 @@ def test_builder_fields_and_defaults():
     assert 'id="hu-copy"' in row and 'id="hu-hint"' in row and 'class="copy-toast"' in row
     assert ">Copy prompt</button>" in row
     for label in ("Pattern", "Subject", "Grade", "The homework as you set it",
-                  "What should students be able to do afterwards? (optional)", "Time at home",
+                  "What should students be able to do afterward? (optional)", "Time at home",
                   "Language of the homework", "Your prompt — copy it into your AI tool"):
         assert label in text_of(b), label
     assert "Paste it as students get it: the task, the questions, the pages." in text_of(b)

@@ -31,7 +31,7 @@ BP_ROWS = {6: ("#bp-plan", "Barrier Planner"),
 SECTIONS = ["wt-time", "wt-stress", "wt-ai", "wt-rules", "wt-tasks", "wt-parts", "wt-sources"]
 
 TASKS = ["Planning teaching", "Teaching", "Keeping order in class",
-         "Marking, assessing and evaluating knowledge", "Colleagues and meetings",
+         "Grading, assessing and evaluating knowledge", "Colleagues and meetings",
          "Individual support", "Administration and documentation",
          "Creating and adapting materials", "Student welfare and support measures",
          "Communicating with parents", "Generating ideas"]
@@ -93,8 +93,8 @@ def test_time_table():
     for n in ("22.7 19.2 28.1 7.4 7.2 7.2 4.6 3.8 4.6 3.1 3.4 3.2 3.0 2.9 2.9 2.6 2.7 3.6 "
               "1.8 1.8 2.0 41.0 44.0 45.3").split():
         assert n in cells, n
-    for task in ("Teaching", "Planning lessons", "Marking student work", "Working with colleagues",
-                 "Administration", "Counselling and guidance", "Parents and guardians",
+    for task in ("Teaching", "Planning lessons", "Grading student work", "Working with colleagues",
+                 "Administration", "Counseling and guidance", "Parents and guardians",
                  "Total working time"):
         assert task in cells, task
     assert "TALIS 2024" in text_of(block)
@@ -126,7 +126,7 @@ def test_stress_numbers():
               "34%", "33%", "32%", "54%"):
         assert n in shown, n
     assert ("Planning takes the most time outside lessons, but of the tasks above it stresses the fewest teachers. Administration "
-            "stresses most everywhere; in Sweden, marking and adapting for different needs come "
+            "stresses most everywhere; in Sweden, grading and adapting for different needs come "
             "next.") in shown
 
 
@@ -152,7 +152,7 @@ def test_three_rules():
     items = re.search(r"<ol[^>]*>(.*?)</ol>", block, re.S).group(1)
     assert [text_of(i) for i in re.findall(r"<li>(.*?)</li>", items, re.S)] == [
         "No student names and no student work in any prompt. Names and details are added "
-        "afterwards, outside AI.",
+        "afterward, outside AI.",
         "You decide first, AI drafts after, and you check everything before it reaches students.",
         "Cut before you automate. Work that does not help students is better removed than done "
         "faster.",
@@ -248,7 +248,7 @@ def test_marking_row_merges_evaluating_knowledge():
 def test_task_labels_follow_the_proposals_page():
     labels = [text_of(re.search(r'<div class="wt-task__label">(.*?)</div>', r, re.S).group(1))
               for r in tasks()]
-    assert labels == ["Time saving: two randomised trials", "Varies by tool", "Promising",
+    assert labels == ["Time saving: two randomized trials", "Varies by tool", "Promising",
                       "Promising Strong for retrieval practice", "Promising", "Framework",
                       "Framework", "Promising", "Framework", "Promising", "Promising"]
 

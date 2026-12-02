@@ -33,21 +33,21 @@ REUSED = {"P1": "lesson 5", "P3": "lesson 7", "P5": "lesson 10"}
 # (brands/choosewise/skool/skool-setup.md, §7.8), ordagrant utan indrag.
 # De kallprovades 2026-11-17 och får inte ändras på sidan.
 COURSE_P1 = (
-    "Our team of [number] teachers of [subject or year group] has [length] minutes to work on "
+    "Our team of [number] teachers of [subject or grade level] has [length] minutes to work on "
     "one problem in our teaching: [the problem]. Write an agenda with times: what each of us "
     "brings (a task, a test item or a count from an exit ticket), how we look at it together, "
     "the one change we will each try in class, and when and how we check the result at the next "
     "meeting. Do not ask me about individual students or colleagues."
 )
 COURSE_P3 = (
-    "I am a teacher at a [primary or secondary] school. Write a one-page template for a document "
+    "I am a teacher at an [elementary or secondary] school. Write a one-page template for a document "
     "I write again and again: [the document, for example a letter to parents about a trip]. Put "
     "every name, date, grade and personal detail in square brackets as a placeholder. Start with "
     "one line saying who it is for and what they need to do. Keep it short and plain. Do not ask "
     "me for names or details about students."
 )
 COURSE_P5 = (
-    "I teach [subject] to [age or year group]. Write three message templates to parents or "
+    "I teach [subject] to [age or grade level]. Write three message templates to parents or "
     "guardians, each under 60 words and in plain language: one about missing work, one about an "
     "upcoming test, and one about something done well with one thing to work on. Use square "
     "brackets for every name, date, number and detail, for example [first name], [date] and "

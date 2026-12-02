@@ -85,7 +85,7 @@ def test_whats_inside_has_four_items_and_no_research_briefs():
 def test_bio_wording():
     who = section("cm-who")
     assert "eleven leading professional development in EdTech" in who
-    assert "More than 10,000 teachers and principals trained, the last four years with AI at the centre." in who
+    assert "More than 10,000 teachers and principals trained, the last four years with AI at the center." in who
 
 
 def test_close_has_promo_and_second_button():

@@ -39,7 +39,7 @@ def test_run_debriefs_can_be_put_back_in_the_batch(site, browser):
     assert p.is_disabled("#td-batch-copy")
     p.locator("#td-saved li").first.get_by_role("button", name=re.compile("^Run again")).click()
     assert stored(p)[0]["analysed"] is False
-    assert "DEBRIEF 1: 8B maths" in p.input_value("#td-batch-prompt")
+    assert "DEBRIEF 1: 8B math" in p.input_value("#td-batch-prompt")
     p.context.close()
 
 
@@ -70,14 +70,14 @@ def test_journal_cells_cannot_start_a_formula(page):
 def test_follow_up_ignores_debriefs_saved_today(site, browser):
     # Fynd M3: noten ska inte peka på debriefen man nyss sparade.
     p = seeded(site, browser, [item(id="a", date=today(), savedAt=now_ms())])
-    p.fill("#td-group", "8B maths")
+    p.fill("#td-group", "8B math")
     assert p.is_hidden("#td-followup")
     p.context.close()
 
 
 def test_follow_up_adds_a_full_stop(site, browser):
     p = seeded(site, browser, [item(id="a", date="2026-10-28", savedAt=now_ms() - DAY, next="Word problems, Thursday")])
-    p.fill("#td-group", "8B maths")
+    p.fill("#td-group", "8B math")
     assert p.inner_text("#td-followup") == "Last time (28 Oct): Word problems, Thursday. What did your check show?"
     p.context.close()
 
@@ -86,8 +86,8 @@ def test_saved_row_buttons_name_their_debrief(site, browser):
     # Fynd M4: knapparna i listan ska säga vilken debrief de gäller.
     p = seeded(site, browser, [item(id="a", date="2026-10-28", savedAt=now_ms())])
     li = p.locator("#td-saved li").first
-    assert li.get_by_role("button", name="Copy journal row, 28 Oct, 8B maths").count() == 1
-    assert li.get_by_role("button", name="Delete, 28 Oct, 8B maths").count() == 1
+    assert li.get_by_role("button", name="Copy journal row, 28 Oct, 8B math").count() == 1
+    assert li.get_by_role("button", name="Delete, 28 Oct, 8B math").count() == 1
     assert "td-followup" in p.get_attribute("#td-evidence", "aria-describedby")
     p.context.close()
 

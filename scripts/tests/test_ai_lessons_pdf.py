@@ -209,7 +209,7 @@ def test_card_pictures_are_credited_in_the_pdf(slug, lid):
     """Tabler Icons (MIT): kretsen ska följa med när bilderna gör det."""
     blocks = [b for p in lesson(slug, lid)["student_pdf"]["pages"] for b in p["blocks"]]
     uses_icons = any(c.get("icon") for b in blocks for c in b.get("cards", [])) or any(b.get("icons") for b in blocks)
-    assert has("Tabler Icons (MIT licence)", pages(pdf(slug, lid))[0]) == uses_icons
+    assert has("Tabler Icons (MIT license)", pages(pdf(slug, lid))[0]) == uses_icons
 
 
 # ───── 5–8: bilder för den som inte läser än (planen 2026-11-12-ai-lessons-5-8) ─────

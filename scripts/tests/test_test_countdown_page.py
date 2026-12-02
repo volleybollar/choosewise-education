@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parents[2]
 ALL_DAYS = [1, 2, 3, 4, 5, 6, 7]
 PICK_DATE = "Pick your test date to see your plan."
 NO_AREA = "Type at least one area the test covers."
-NO_DAY = "Tick at least one day you can study."
+NO_DAY = "Check at least one day you can study."
 NOT_AFTER = "The test date must be after the start date."
 
 
@@ -223,7 +223,7 @@ def test_case_a_renders(page):
     assert got[0]["text"] == ("Quiz yourself on A. Then check your notes and try the ones "
                               "you missed again until you get them right.")
     assert got[5]["text"] == "Only what you got wrong on the practice test. Keep it short, then get a good night's sleep."
-    assert got[6]["text"] == "Test day. You have practised for it."
+    assert got[6]["text"] == "Test day. You have practiced for it."
     # Planen är en lista med rollen kvar även när punkterna är borttagna med CSS.
     assert page.get_attribute("#tc-plan-list", "role") == "list"
     assert page.is_hidden("#tc-short")
