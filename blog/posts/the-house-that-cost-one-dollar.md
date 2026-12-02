@@ -110,7 +110,7 @@ So the question is not how we keep AI out. It is: what should a student be able 
 I am not going to overstate the certainty of the figure. Epoch's own objections are reasonable:
 
 - The data series is only three years long.
-- The models may be optimised for the very tests being measured, which probably overstates general capability.
+- The models may be optimized for the very tests being measured, which probably overstates general capability.
 - Ordinary users don't switch model the moment a cheaper one appears, so the saving an individual user makes is smaller than the one measured at the frontier.
 - The authors are themselves clear that the figures are representative, not exact.
 
@@ -124,4 +124,4 @@ This is how I would turn the question around the next time it comes up in a lead
 
 ---
 
-*Source: Luke Emberson & David Roodman, ["The Plunging Price of Thought"](https://epoch.ai/publications/the-plunging-price-of-thought), Epoch AI, 22 September 2026. The house is a worked example to illustrate the pace of Epoch's measurement — not a forecast about the housing market.*
+*Source: Luke Emberson & David Roodman, ["The Plunging Price of Thought"](https://epoch.ai/publications/the-plunging-price-of-thought), Epoch AI, September 22, 2026. The house is a worked example to illustrate the pace of Epoch's measurement — not a forecast about the housing market.*

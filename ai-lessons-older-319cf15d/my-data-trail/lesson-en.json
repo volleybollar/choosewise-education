@@ -133,7 +133,7 @@
   "background": [
     "Apps collect data in two ways. Some you share on purpose: a post, a like, a playlist, your birthday when you sign up. Some is recorded in the background: which profiles you look at, how long you watch, what time of day you use the app, where your phone is. ISTE's guide, which this lesson adapts, calls these footprints and fingerprints, terms from the book Blown to Bits by Hal Abelson, Ken Ledeen and Harry Lewis.",
     "Apps with AI features use this data to predict what you will like and show it to you: the next video, songs, routes, adverts, friends to add. That is what you get back: convenience and suggestions that fit. The price is privacy. As ISTE's guide puts it, we don't always know if, how or why the data we share is used, or whether it is sold to someone else.",
-    "Combined data says more than each piece alone. ISTE's guide gives examples: posted photos and a list of favourite things can help someone guess passwords or the answers to security questions, and a company could draw conclusions about users' health from the topics they watch or read. Person X's week works the same way: no single line says much, but together they point to a sleep pattern, a hobby, a mood and a home address.",
+    "Combined data says more than each piece alone. ISTE's guide gives examples: posted photos and a list of favorite things can help someone guess passwords or the answers to security questions, and a company could draw conclusions about users' health from the topics they watch or read. Person X's week works the same way: no single line says much, but together they point to a sleep pattern, a hobby, a mood and a home address.",
     "Examples for step 4, from ISTE's table. A social media app records likes, posts, follows and messages on purpose, and in the background the profiles and adverts you look at, the links you click, how long you stay, and when and where you use it. A video or music app records what you like, follow and save, and in the background how often you play something, the topics you prefer, and when and for how long you watch or listen. A map app records where you want to go, and in the background where you live, your routine and when you arrive and leave. A learning app records your answers and your progress, and in the background how long a topic takes you. A shopping app records what you buy and save for later, and in the background what you look at and for how long. A smartwatch or fitness app records your steps and heart rate, and in the background how they change between places, for example at school and at home.",
     "What students can do: check which permissions an app has (location, microphone, contacts), switch off what it doesn't need, and think twice before posting details that answer security questions. Rules on children's data differ between countries."
   ],
@@ -148,7 +148,7 @@
       "url": "https://iste-ascd.org/ai-lessons"
     },
     {
-      "text": "Licence of the original: Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "text": "License of the original: Creative Commons Attribution 4.0 International (CC BY 4.0)",
       "url": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],

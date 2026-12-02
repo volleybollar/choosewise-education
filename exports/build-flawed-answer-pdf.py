@@ -34,7 +34,7 @@ EASIER_ONLY = "Easier to spot only: AI tools could not plant this flaw reliably 
 
 # Regelraden och de nio delarna, ordagrant som i assets/js/flawed-answer.js;
 # test_fill_in_matches_builder_word_for_word håller dem i takt.
-RULES = "Rules: the answer contains exactly one error. It is an error of reasoning of the type above, not a factual slip or a typo. The flawed sentence makes one claim only. Every other sentence is correct in general, not just in typical cases, and no other sentence states or hints at the correct reasoning. Use \"always\", \"never\" or \"all\" only if the flaw type is Overgeneralisation. Do not invent studies, measurements or sources. Write in a confident, fluent style, as an AI assistant would."
+RULES = "Rules: the answer contains exactly one error. It is an error of reasoning of the type above, not a factual slip or a typo. The flawed sentence makes one claim only. Every other sentence is correct in general, not just in typical cases, and no other sentence states or hints at the correct reasoning. Use \"always\", \"never\" or \"all\" only if the flaw type is Overgeneralization. Do not invent studies, measurements or sources. Write in a confident, fluent style, as an AI assistant would."
 PROMPT_PARTS = [
     "QUESTION: the question the answer responds to, in one sentence, without hinting at the flaw",
     'ANSWER: start with the line "AI-generated answer", then the answer',

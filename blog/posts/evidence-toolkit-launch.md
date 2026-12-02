@@ -1,4 +1,4 @@
-A teacher hears a confident claim at a CPD session: "this approach has been shown to add seven months of progress." She goes back to school, considers reorganising her planning around it, and then pauses. *Who measured that? Across what students? When? What if it's wrong?*
+A teacher hears a confident claim at a CPD session: "this approach has been shown to add seven months of progress." She goes back to school, considers reorganizing her planning around it, and then pauses. *Who measured that? Across what students? When? What if it's wrong?*
 
 She has no realistic way to find out. Not in the twenty minutes she has between lessons. And the people she could ask — consultants, publishers, leaders — are often the same people who introduced the claim in the first place.
 
@@ -24,9 +24,9 @@ Two things make it different from existing toolkits:
 
 ## What it shows you — and what it doesn't
 
-Each card shows effect size two ways: **months of progress** (the EEF Toolkit's teacher-friendly shorthand, where available) and **Cohen's d** (the standardised academic effect size). When the two metrics disagree on band — as they do for Feedback, where d = 0.48 looks moderate and +6 months looks high — the card shows the disagreement openly. Different meta-analyses measure different things; that is itself informative.
+Each card shows effect size two ways: **months of progress** (the EEF Toolkit's teacher-friendly shorthand, where available) and **Cohen's d** (the standardized academic effect size). When the two metrics disagree on band — as they do for Feedback, where d = 0.48 looks moderate and +6 months looks high — the card shows the disagreement openly. Different meta-analyses measure different things; that is itself informative.
 
-Numbers are colour-coded using calibration bands — **below typical**, **around typical**, **above typical** — relative to Hattie's "hinge point" of about d = 0.40, which is the average effect of a year of schooling. The colours signal calibration, not value judgment. A skill in the "below typical" band is not a bad skill; it is one whose average effect is smaller than the typical schooling effect, which can still be appropriate for specific contexts the average does not capture.
+Numbers are color-coded using calibration bands — **below typical**, **around typical**, **above typical** — relative to Hattie's "hinge point" of about d = 0.40, which is the average effect of a year of schooling. The colors signal calibration, not value judgment. A skill in the "below typical" band is not a bad skill; it is one whose average effect is smaller than the typical schooling effect, which can still be appropriate for specific contexts the average does not capture.
 
 Each card also carries an **implementation cost** — Low, Medium, or High — for what your school actually has to invest in teacher time, training, and structural change to run the intervention well. This is the editorial team's read of practical effort, not a monetary figure. For UK £ cost data on the interventions the EEF have priced, the toolkit links straight back to the [EEF Teaching & Learning Toolkit](https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit).
 
@@ -36,7 +36,7 @@ Evidence Toolkit is the **S — Select the right tool** step of [the WISE Framew
 
 ## What's coming
 
-Eight skills today. The next domain in the queue is **Feedback & Formative Assessment** (~13 interventions). After that: Explicit Instruction, Self-Regulated Learning, Questioning & Discussion. Domain by domain, hand-verified, in public.
+Eight skills today. The next domain in the line is **Feedback & Formative Assessment** (~13 interventions). After that: Explicit Instruction, Self-Regulated Learning, Questioning & Discussion. Domain by domain, hand-verified, in public.
 
 Each release is small enough to read in one sitting and grounded enough that you can defend any claim on the page in a staff meeting. That's the bar. If a claim ever can't clear it, the prompt builder is there — for our claims as much as anyone else's.
 

@@ -46,7 +46,7 @@
       restart: 'Gör om övningen',
     },
     en: {
-      initError: "The memory exercise couldn't be initialised (missing data attributes).",
+      initError: "The memory exercise couldn't be initialized (missing data attributes).",
       intro1: (n) => `You'll see ${n} images in succession. Each image is shown for 2 seconds. Try to take them in — without rushing.`,
       intro2: (n) => `A short while after you've seen the images, you'll see ${n} image pairs. In each pair, one image is one you've already seen and one you haven't. Mark the one you think you've seen.`,
       bestSoFar: (b, total) => `Your best result so far: <strong>${b}/${total}</strong>`,
@@ -54,7 +54,7 @@
       countLabel: (n, total) => `Image <span class="memory__count-current">${n}</span> of ${total}`,
       interstitial1: (n) => `In a moment you'll see ${n} new images.`,
       interstitial2: "Each image contains one you've seen before and one you haven't.",
-      interstitial3: 'Pick the one you recognise from below.',
+      interstitial3: 'Pick the one you recognize from below.',
       pairLabel: (num, total) => `Pair ${num} of ${total}`,
       pairAlt: (num) => `Pair ${num}: two images side by side`,
       pairPrompt: "Which of these images have you seen before?",

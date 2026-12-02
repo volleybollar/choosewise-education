@@ -4,11 +4,11 @@ It is not. But something is being lost in the move, and it is not the part most 
 
 ## What a GPT or a Gem actually was
 
-If you built one, you did roughly this: you wrote a set of instructions ("mark this against the following rubric", "rewrite this for a newly arrived pupil, keep the subject vocabulary"), perhaps attached a document or two, gave it a name, and from then on you opened it like a room you had to step into. One assistant per conversation.
+If you built one, you did roughly this: you wrote a set of instructions ("mark this against the following rubric", "rewrite this for a newly arrived student, keep the subject vocabulary"), perhaps attached a document or two, gave it a name, and from then on you opened it like a room you had to step into. One assistant per conversation.
 
 Both OpenAI and Google are replacing that room with something smaller and more useful: a saved set of instructions you can call up inside any conversation. Google calls them *skills*. OpenAI bundles them into *plugins*.
 
-The practical gain is that you can now combine them. Marking an essay is usually a rubric instruction *plus* a subject instruction *plus* a feedback-tone instruction, and the old design made you pick one and retype the rest. So this is a change in the right direction.
+The practical gain is that you can now combine them. Grading an essay is usually a rubric instruction *plus* a subject instruction *plus* a feedback-tone instruction, and the old design made you pick one and retype the rest. So this is a change in the right direction.
 
 ## What survives the move, and what does not
 
@@ -34,7 +34,7 @@ Once the text is in your own folder, this stops being a deadline and becomes a c
 
 Plan to tell them, and plan to rebuild the link. This is the part that fails quietly: the assistant still exists for you while everyone else gets nothing, and nobody reports it because it looks like it is working.
 
-Anything connected to another system — a timetable, a database, a school platform — needs rebuilding outright and then testing on real examples, not just checking that the setup looks right.
+Anything connected to another system — a schedule, a database, a school platform — needs rebuilding outright and then testing on real examples, not just checking that the setup looks right.
 
 ## The dates, briefly
 

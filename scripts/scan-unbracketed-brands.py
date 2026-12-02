@@ -100,8 +100,8 @@ def main():
         for f, num, brand, snippet in samples[:25]:
             print(f"  [{f} #{num}] {brand}: ...{snippet}...")
         print()
-        print("Note: review each match — some may be legitimate (e.g. 'Numbers and Arithmetic'")
-        print("as a maths-topic label, not Apple Numbers).")
+        print("Note: review each match — some may be legitimate (e.g., 'Numbers and Arithmetic'")
+        print("as a math-topic label, not Apple Numbers).")
     else:
         print("✓ All brand mentions are inside bracketed placeholders.")
 

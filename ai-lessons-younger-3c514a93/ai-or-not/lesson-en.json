@@ -133,7 +133,7 @@
     "Most of these systems are built with machine learning. People collect lots of examples (songs people played, emails marked as spam, photos of faces), and a computer finds patterns in them. The result is used to guess about new cases: which song you might like, or whether a new email is spam. Because the patterns come from examples, the output can differ from person to person, and it can be wrong.",
     "A calculator, a light switch or a lift is different: people wrote every rule, and the same input always gives the same output. That is why the two test questions work in class. They are not a perfect test (some AI systems are built to give the same answer every time, and some ordinary programs use chance), but they sort the cards well enough at this age.",
     "The tricky cards are tricky on purpose. A cheap robot vacuum bumps around by fixed rules; others map the room and adjust their route. Heating that learns when you are home finds patterns in when you come and go; a simple timer does not. Let the class leave them under Not sure: the question matters more than the verdict. And \"smart\" on a product does not mean it uses AI.",
-    "A voice assistant turns speech into text, matches the text to the request it most likely is, and picks or produces a reply. A kind reply to \"I'm sad\" was written by people or produced from patterns in human writing; nothing in the device feels sorry. A study of children aged 5–12 found that many think voice assistants are smarter than they are and are not sure whether they have feelings. That is why this lesson practises precise words."
+    "A voice assistant turns speech into text, matches the text to the request it most likely is, and picks or produces a reply. A kind reply to \"I'm sad\" was written by people or produced from patterns in human writing; nothing in the device feels sorry. A study of children aged 5–12 found that many think voice assistants are smarter than they are and are not sure whether they have feelings. That is why this lesson practices precise words."
   ],
   "frameworks": {
     "AILit": "Engage with AI, competence 1 (recognise AI's role and influence in different contexts) and competence 2 (describe how AI systems perform tasks, clearing up common misconceptions), basic level",
@@ -142,7 +142,7 @@
   "tools": [],
   "credits": [
     {
-      "text": "Card pictures: Tabler Icons (MIT licence)",
+      "text": "Card pictures: Tabler Icons (MIT license)",
       "url": "https://tabler.io/icons"
     }
   ],

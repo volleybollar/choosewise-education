@@ -117,7 +117,7 @@ def _frame(fid: str) -> str:
         return "".join(f'<div class="line">{n}.</div>' for n in range(1, 7)) + '<div class="line">Score: ___ / ___</div>'
     if fid == "brain-dump":
         return ('<div class="line">Topic:</div>'
-                '<p class="note">Write everything you remember. Then add what you missed in a different colour.</p>'
+                '<p class="note">Write everything you remember. Then add what you missed in a different color.</p>'
                 '<div class="box"></div>')
     if fid == "retrieval-grid":
         rows = [("Newest week", "1 point"), ("1–3 weeks before", "2 points"), ("Older", "3 points")]
@@ -164,7 +164,7 @@ def _explainer() -> str:
         "Reading your notes again feels useful, but it helps much less than trying to remember first.</p>"
         "<h3>Why old topics too?</h3>"
         "<p>We forget quickly. Coming back to a topic after a few weeks, just as it starts to fade, "
-        "makes it last much longer than practising it many times in one go.</p>"
+        "makes it last much longer than practicing it many times in one go.</p>"
         "<h3>Why does it feel harder?</h3>"
         "<p>It is supposed to. A quiz feels harder than listening to a recap, and that effort is exactly "
         "what makes it stick. Getting an answer wrong is part of it: the starter is practice, not a test, "

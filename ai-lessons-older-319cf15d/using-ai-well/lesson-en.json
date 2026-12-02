@@ -124,7 +124,7 @@
     }
   ],
   "simpler": "Run the two prompts as a teacher demo on the projector and give each pair a printout of the second email. Pairs mark accept, revise or reject on the printout.",
-  "harder": "Pairs use the same method on a task from one of their courses, such as the introduction to a lab report or a summary of a chapter. Before they start, they choose which part they will do themselves and which part AI may help with, and afterwards they explain whether that split worked.",
+  "harder": "Pairs use the same method on a task from one of their courses, such as the introduction to a lab report or a summary of a chapter. Before they start, they choose which part they will do themselves and which part AI may help with, and afterward they explain whether that split worked.",
   "closing_question": "When is it worth doing a task yourself before you ask AI? Use today's email as your example.",
   "language_swap": "Pages 1 and 2 have English text. Students can write the email in your class's language and type the prompts in that language: the AI tool answers in it. Write the column headings on page 2 in your language next to the English ones.",
   "age_note": "In step 2, students use the AI tool your school has approved for their age. Check the table: Claude is for 18 and over, and ChatGPT needs a parent's or guardian's permission under 18. Step 2 works without AI, with the answers you saved before class.",

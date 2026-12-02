@@ -32,14 +32,14 @@
     }
   ],
   "materials": [
-    "Student PDF page 1, the picture grid and the clues: one per student, in colour if you can",
+    "Student PDF page 1, the picture grid and the clues: one per student, in color if you can",
     "Page 2, eight evidence cards: one per pair, cut out",
     "Page 3, the sorting mat: one per pair",
     "Page 4, the voice message, the plan and two closing-question tickets: one per pair",
     "A projector, the Choosewise video test and a chatbot, on your own account"
   ],
   "before": [
-    "Print page 1 in colour if you can: in black and white the clues in the photos are hard to see. Or show the grid on the projector (https://choosewise.education/ai-or-human/#test-image) while students circle numbers on paper.",
+    "Print page 1 in color if you can: in black and white the clues in the photos are hard to see. Or show the grid on the projector (https://choosewise.education/ai-or-human/#test-image) while students circle numbers on paper.",
     "Print pages 2, 3 and 4 for every pair. Pairs need scissors for the cards on page 2.",
     "Write a short paragraph yourself for the demo, for example a message to parents. Run prompt 1 with it before the lesson and save the answer, in case the tool is blocked in class.",
     "Open https://choosewise.education/ai-or-human/#test-video and check that the videos play in your classroom."
@@ -89,7 +89,7 @@
       "minutes": 7,
       "mode": "Pairs",
       "title": "The voice message",
-      "do": "Hand out page 4 and read the voice message aloud: it sounds like your mum or dad and says, \"I lost my phone. Send me the code you just got by text.\" Pairs write three steps they would take, in order, on page 4."
+      "do": "Hand out page 4 and read the voice message aloud: it sounds like your mom or dad and says, \"I lost my phone. Send me the code you just got by text.\" Pairs write three steps they would take, in order, on page 4."
     },
     {
       "minutes": 3,
@@ -133,7 +133,7 @@
       "question": "What would you do first with the voice message?",
       "students_say": [
         "Not send the code.",
-        "Call Mum on her normal number.",
+        "Call Mom on her normal number.",
         "Tell an adult."
       ]
     }
@@ -145,7 +145,7 @@
   "age_note": "Only you use a chatbot in this lesson, on your own account, and students watch. Some students aged 13–15 are old enough for some of these tools on a personal account, but most need a parent's permission, and Claude is for adults only. Showing the tool yourself avoids all of that.",
   "background": [
     "AI tools can now make pictures, texts, voices and videos that are very hard to tell from human-made ones. In one study, people could not reliably tell AI-made face photos from real ones, and even rated the AI-made faces as slightly more trustworthy (Nightingale and Farid, 2022). The tools have improved a lot since then. Clues still help with weaker pictures, but a clue is not proof: a real photo can look strange, and an AI picture can look perfect.",
-    "Tools that claim to detect AI-written text are unreliable. A 2023 test of 14 detection tools, two of them commercial, found them neither accurate nor reliable: they leaned towards labelling texts as human-written, and rewording a text made them worse (Weber-Wulff et al.). Asking a chatbot is not a detector at all: it produces a likely-sounding verdict, and the same text can get different verdicts in two chats, as the demo shows. Don't use either to judge students' work.",
+    "Tools that claim to detect AI-written text are unreliable. A 2023 test of 14 detection tools, two of them commercial, found them neither accurate nor reliable: they leaned toward labeling texts as human-written, and rewording a text made them worse (Weber-Wulff et al.). Asking a chatbot is not a detector at all: it produces a likely-sounding verdict, and the same text can get different verdicts in two chats, as the demo shows. Don't use either to judge students' work.",
     "Copying a voice takes only a short clip, which can come from a video posted online, and the FBI warns that criminals also use AI video in real-time video calls. A phone number on the screen proves little: scammers can make any name or number show up on caller ID, which is called spoofing (FTC). The US Federal Trade Commission's advice for a call from a loved one asking for money: don't trust the voice; call the person back on a number you know is theirs; if you can't reach them, contact them through another family member or friends (FTC, 2023). The FBI also suggests a secret word or phrase that the family agrees on in advance.",
     "The voice message in the lesson asks for a code sent by text. Teach the simple rule: never pass on a code you received by text, whoever asks for it.",
     "The picture grid and the video test come from Choosewise's own AI or human? test, which adults find hard too. Expect the class to get several wrong: that is part of the lesson."
@@ -168,7 +168,7 @@
       "url": "https://choosewise.education/ai-or-human/"
     },
     {
-      "text": "Card pictures: Tabler Icons (MIT licence)",
+      "text": "Card pictures: Tabler Icons (MIT license)",
       "url": "https://tabler.io/icons"
     }
   ],
@@ -283,7 +283,7 @@
         "blocks": [
           {
             "kind": "text",
-            "body": "A voice message that sounds like your mum or dad: \"I lost my phone. Send me the code you just got by text.\""
+            "body": "A voice message that sounds like your mom or dad: \"I lost my phone. Send me the code you just got by text.\""
           },
           {
             "kind": "table",

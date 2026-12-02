@@ -19,7 +19,7 @@
     "Print the texts, the quiz and, from the kit, the group cards and the slips.",
     "Decide which half of the room is Group 1 and which is Group 2, and write it down."
   ],
-  "expect": "Expect a modest gap. In a class of 25, the class average will most likely favour the text students tested themselves on, by about half a question out of six. About half the students will score higher on that text, about one in five will get the same score on both, and about one in four will do better on the text they read twice. Roughly one class in fourteen sees no gap or the reverse. Many students will predict “about the same”. These numbers are our estimate from the research, not a promise.",
+  "expect": "Expect a modest gap. In a class of 25, the class average will most likely favor the text students tested themselves on, by about half a question out of six. About half the students will score higher on that text, about one in five will get the same score on both, and about one in four will do better on the text they read twice. Roughly one class in fourteen sees no gap or the reverse. Many students will predict “about the same”. These numbers are our estimate from the research, not a promise.",
   "lesson1": {
     "intro": "About 20 minutes. Every student studies both texts, one in each way. Keep the times exact, so that both ways get the same eight minutes per text.",
     "steps": [
@@ -74,7 +74,7 @@
       },
       {
         "minutes": 2,
-        "text": "Type the prediction numbers and the scores into the results view on this page, leaving out any slip with the box ticked, and show it on the board. A student can read the slips aloud while you type."
+        "text": "Type the prediction numbers and the scores into the results view on this page, leaving out any slip with the box checked, and show it on the board. A student can read the slips aloud while you type."
       },
       {
         "minutes": 5,
@@ -138,7 +138,7 @@
   "explain": {
     "title": "Explain three things",
     "points": [
-      "Why reading again feels better. A text you have just read feels familiar, and familiar feels like knowing. Writing from memory is harder, and hard work feels as if learning is going badly. But recognising a text is not the same as recalling it when the text is gone. On a quiz straight after studying, reading twice often wins; a week later, testing yourself usually does.",
+      "Why reading again feels better. A text you have just read feels familiar, and familiar feels like knowing. Writing from memory is harder, and hard work feels as if learning is going badly. But recognizing a text is not the same as recalling it when the text is gone. On a quiz straight after studying, reading twice often wins; a week later, testing yourself usually does.",
       "Why your own result can go either way. Six questions per text is a small test: one lucky guess or one tricky question can change which way wins for you. The class result is a better guide than any one student's, and many studies are a better guide than one class.",
       "Why it was not just the easier text. Half the class tested themselves on Text A and the other half on Text B. If one text was easier, it helped both ways equally across the class."
     ]

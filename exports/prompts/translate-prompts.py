@@ -48,13 +48,13 @@ Rules:
    [specifikt moment]       → [specific unit]
    [komplext begrepp]       → [complex concept]
    [historiskt skeende]     → [historical event]
-   [t.ex. addition]         → [e.g. addition]
+   [t.ex. addition]         → [e.g., addition]
 3. Keep English pedagogical terms that already appear in Swedish source as-is:
    spaced repetition, active recall, interleaved practice, dual coding,
    scaffolding, chunking, metacognition, self-explanation, elaborative interrogation,
    peer learning, feedback loops, concrete examples.
 4. Use international English terms (not US- or UK-specific): "grade" not "year",
-   "Upper Secondary" for gymnasium, "PE" for Idrott och hälsa, "Social Studies"
+   "high school" for gymnasium, "PE" for Idrott och hälsa, "Social Studies"
    for Samhällskunskap, "Home Economics" for HKK, "Crafts" for Slöjd,
    "Religious Studies" for Religion.
 5. Part titles: translate naturally, keep it short and professional.

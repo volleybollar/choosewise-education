@@ -106,13 +106,13 @@
       "prompt_brief": "Write a chain of reasoning about the lesson topic in which every stated step is correct, but one step the argument needs is silently skipped, and skipping it changes the conclusion. Students should be able to name the missing step.",
       "harder_ok": true,
       "example": {
-        "subject": "Maths",
+        "subject": "Math",
         "grade": 10,
         "level": "harder",
         "question": "Solve x² = 5x.",
         "answer": "This is a quadratic equation, because the highest power of x is 2. Solving an equation means finding the values of x that make both sides equal. Both sides of the equation contain a factor of x, so we can simplify it straight away by dividing both sides by x. That leaves x = 5. We can check this by substituting it back into the original equation: the left side is 5² = 25 and the right side is 5 × 5 = 25, so both sides are equal. Substituting back is a good habit, because it catches slips in the arithmetic. Equations like this often come up in problems about the areas of rectangles. So the solution of x² = 5x is x = 5.",
         "flaw": "\"Both sides of the equation contain a factor of x, so we can simplify it straight away by dividing both sides by x.\" Dividing by x is only allowed if x is not 0, and that check is skipped. x = 0 is also a solution, so the answer loses it.",
-        "fix": "Move everything to one side and factorise: x² − 5x = 0, so x(x − 5) = 0, which gives x = 0 or x = 5.",
+        "fix": "Move everything to one side and factorize: x² − 5x = 0, so x(x − 5) = 0, which gives x = 0 or x = 5.",
         "why_convincing": "Dividing both sides by the same thing is a rule students use all the time, and the check by substitution works, so the answer looks proven.",
         "test_it": "Substitute x = 0 into x² = 5x. Then sketch y = x² − 5x and count where it crosses the x-axis.",
         "probe": "The check showed x = 5 works. Why can a check never show that you have found every solution?",
@@ -122,7 +122,7 @@
     {
       "id": "overgeneralisation",
       "number": 4,
-      "name": "Overgeneralisation",
+      "name": "Overgeneralization",
       "one_liner": "A rule true in some cases is stated as always true.",
       "telltale_signs": [
         "Words like all, every, always or never.",
@@ -227,7 +227,7 @@
     }
   ],
   "context": {
-    "text": "In a field experiment with about a thousand high-school maths students, those given unrestricted GPT-4 during practice did better while practising, then scored 17% lower on an exam without AI than students who had practised without it, and did not notice that they had learned less (Bastani et al. 2025). Flawed Answer trains the opposite habit, and in its main form students need no AI access at all.",
+    "text": "In a field experiment with about a thousand high-school math students, those given unrestricted GPT-4 during practice did better while practicing, then scored 17% lower on an exam without AI than students who had practiced without it, and did not notice that they had learned less (Bastani et al. 2025). Flawed Answer trains the opposite habit, and in its main form students need no AI access at all.",
     "sources": [
       {
         "text": "Bastani et al. 2025, PNAS",

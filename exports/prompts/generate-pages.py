@@ -458,7 +458,7 @@ MEGA_LANDING_EN = """<!DOCTYPE html>
     <section class="page-hero container">
       <span class="eyebrow" data-reveal>Prompt Library · Vol. {vol} · Deep Dive</span>
       <h1 data-reveal>{title}</h1>
-      <p class="lede" data-reveal>{count} megaprompts — longer, structured prompts for when the basic ones feel too simple. Each megaprompt is split into labelled sections (context, goal, response guidelines) and works as a ready-to-use template you can copy, fill in, and iterate on.</p>
+      <p class="lede" data-reveal>{count} megaprompts — longer, structured prompts for when the basic ones feel too simple. Each megaprompt is split into labeled sections (context, goal, response guidelines) and works as a ready-to-use template you can copy, fill in, and iterate on.</p>
     </section>
 
     <section class="section section--alt" data-reveal>

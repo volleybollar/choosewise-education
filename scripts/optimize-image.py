@@ -141,7 +141,7 @@ def main() -> None:
     ap.add_argument("--width", type=int, default=1600,
                     help="Max width in pixels (default: 1600). Aspect preserved; never enlarges.")
     ap.add_argument("--sizes", type=str,
-                    help="Comma-separated widths for srcset, e.g. 800,1600. Overrides --width.")
+                    help="Comma-separated widths for srcset, e.g., 800,1600. Overrides --width.")
     ap.add_argument("--quality", type=int, default=82,
                     help="WebP quality 0-100 (default: 82). Photos: 78-85, illustrations: 85-92.")
     ap.add_argument("--force", action="store_true",

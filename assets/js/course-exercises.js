@@ -39,7 +39,7 @@
     en: {
       saved: 'Saved ✓',
       saveFailed: "Couldn't save (localStorage is disabled)",
-      checklistCount: (n, total) => `${n} of ${total} ticked`,
+      checklistCount: (n, total) => `${n} of ${total} checked`,
     },
   };
   function t() { return STRINGS[getLang()] || STRINGS.sv; }

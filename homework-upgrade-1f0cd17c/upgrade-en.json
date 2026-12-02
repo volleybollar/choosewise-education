@@ -2,7 +2,7 @@
   "labels": {
     "strong": {
       "name": "Strong",
-      "definition": "Meta-analyses of classroom studies show that practising this way improves learning."
+      "definition": "Meta-analyses of classroom studies show that practicing this way improves learning."
     },
     "promising": {
       "name": "Promising",
@@ -53,10 +53,10 @@
       "steps": [
         "Read the pages once.",
         "Close the book and write down everything you remember, as notes or a mind map.",
-        "Open the book and add what you missed in another colour."
+        "Open the book and add what you missed in another color."
       ],
       "check": "Three questions on the main ideas of the text.",
-      "why": "Pulling ideas out of memory makes them stick better than reading again, and checking afterwards shows what you missed.",
+      "why": "Pulling ideas out of memory makes them stick better than reading again, and checking afterward shows what you missed.",
       "label": "strong",
       "sources": [
         {
@@ -69,8 +69,8 @@
         }
       ],
       "tip": "After one reading most students remember only part of a text. For weaker readers, give the headings to recall from.",
-      "chatbot": "A chatbot can summarise the chapter, but then the student has remembered nothing, and the check shows it.",
-      "brief": "After reading the text once, students close the book and write down everything they remember, as notes or a mind map, then open the book and add what they missed in a different colour. If the text is long or hard, give them the headings to recall from."
+      "chatbot": "A chatbot can summarize the chapter, but then the student has remembered nothing, and the check shows it.",
+      "brief": "After reading the text once, students close the book and write down everything they remember, as notes or a mind map, then open the book and add what they missed in a different color. If the text is long or hard, give them the headings to recall from."
     },
     {
       "id": "answer-from-memory",
@@ -81,7 +81,7 @@
       "steps": [
         "Read the pages once.",
         "Close the book and answer every question from memory. Write what you know, even if you are unsure.",
-        "Open the book and correct and complete your answers in another colour."
+        "Open the book and correct and complete your answers in another color."
       ],
       "check": "Three questions of the same kind, in new words.",
       "why": "Trying first from memory shows you your gaps, and checking in the book fixes them while they are fresh.",
@@ -98,7 +98,7 @@
       ],
       "tip": "The best first upgrade for “read and answer the questions”. In a lab study, answering from memory gave only a small edge over answering with the book open a week later; the bigger gains are seeing your own gaps and being ready for the check.",
       "chatbot": "A chatbot can answer the questions in seconds. A student who copies the answers skips the remembering, and the check shows it.",
-      "brief": "Students read the text once, then close the book and answer the set questions from memory, writing what they know even when unsure, then open the book to check, correct and complete their answers in a different colour."
+      "brief": "Students read the text once, then close the book and answer the set questions from memory, writing what they know even when unsure, then open the book to check, correct and complete their answers in a different color."
     },
     {
       "id": "self-test-cards",
@@ -141,7 +141,7 @@
       "steps": [
         "Do a shorter version of this week's homework.",
         "Then answer three questions on something from two or three weeks ago, from memory.",
-        "Check them in your book or notes and correct them in another colour."
+        "Check them in your book or notes and correct them in another color."
       ],
       "check": "One of the three questions is on the older content.",
       "why": "Meeting older material again after a gap stops it from fading.",
@@ -184,7 +184,7 @@
           "url": "https://doi.org/10.1016/j.cedpsych.2010.10.004"
         }
       ],
-      "tip": "Strongest in maths and other step-by-step problems, for students still learning the method.",
+      "tip": "Strongest in math and other step-by-step problems, for students still learning the method.",
       "chatbot": "A chatbot can solve the twins. A student who copies them never tries the method, and the check shows it.",
       "brief": "Replace part of the problem set with pairs: a fully solved example, then a similar problem students solve on their own with the example covered, then compare. Put the example first and the problem second, and do not ask students to explain every step."
     },
@@ -217,11 +217,11 @@
       "number": 7,
       "group": "concepts",
       "name": "Explain it without notes",
-      "instead": "Summarise the chapter.",
+      "instead": "Summarize the chapter.",
       "steps": [
         "Close the book. Explain the main idea in writing for a younger student, or out loud to someone at home.",
         "Open the book and mark what you left out or got wrong.",
-        "Fix your explanation in another colour."
+        "Fix your explanation in another color."
       ],
       "check": "Explain one of the ideas in two or three sentences.",
       "why": "Explaining in your own words shows where your understanding has holes.",
@@ -238,7 +238,7 @@
       ],
       "tip": "Tell students before they study that they will explain it.",
       "chatbot": "A chatbot writes clear explanations. If it writes this one, the student never finds their own gaps.",
-      "brief": "Students close the book and explain the main idea in their own words, in writing for a younger student or out loud to someone at home, then open the book, mark what they left out or got wrong, and fix the explanation in a different colour. Tell them when the homework is set that they will explain it."
+      "brief": "Students close the book and explain the main idea in their own words, in writing for a younger student or out loud to someone at home, then open the book, mark what they left out or got wrong, and fix the explanation in a different color. Tell them when the homework is set that they will explain it."
     },
     {
       "id": "ask-why",
@@ -249,7 +249,7 @@
       "steps": [
         "Take three facts from the lesson.",
         "For each one, write from memory why it is true.",
-        "Check the reasons in the book and correct them in another colour."
+        "Check the reasons in the book and correct them in another color."
       ],
       "check": "One of the facts and the question: why is it true?",
       "why": "Linking a fact to a reason ties it to what you already know, so it is easier to remember.",
@@ -266,7 +266,7 @@
       ],
       "tip": "Works best on facts students can reason about with what they already know.",
       "chatbot": "A chatbot can give the reasons. A student who copies them has linked nothing to what they know.",
-      "brief": "Give students three to five key facts from the lesson. For each one, they write from memory why it is true, using what they already know, then check the reasons in the book and correct them in a different colour."
+      "brief": "Give students three to five key facts from the lesson. For each one, they write from memory why it is true, using what they already know, then check the reasons in the book and correct them in a different color."
     },
     {
       "id": "draw-it",
@@ -277,10 +277,10 @@
       "steps": [
         "Close the book. Draw the process, structure or map from memory and label it.",
         "Open the book and compare.",
-        "Correct it and add the missing parts in another colour."
+        "Correct it and add the missing parts in another color."
       ],
       "check": "Draw or label a simple version of the diagram.",
-      "why": "Turning words into a labelled drawing makes you organise the ideas, and comparing with the book fixes mistakes.",
+      "why": "Turning words into a labeled drawing makes you organize the ideas, and comparing with the book fixes mistakes.",
       "label": "promising",
       "sources": [
         {
@@ -294,7 +294,7 @@
       ],
       "tip": "Keep the comparison with the book: that is the part the research supports.",
       "chatbot": "A chatbot can make a diagram. Copying it is not remembering it, and the check shows it.",
-      "brief": "Students close the book and draw the process, structure or map from memory, with labels, then open the book, compare with its diagram and correct or add the missing parts in a different colour."
+      "brief": "Students close the book and draw the process, structure or map from memory, with labels, then open the book, compare with its diagram and correct or add the missing parts in a different color."
     },
     {
       "id": "plan-at-home",
@@ -325,7 +325,7 @@
       "number": 11,
       "group": "marked",
       "name": "Fix your mistakes",
-      "instead": "Look through your marked test.",
+      "instead": "Look through your graded test.",
       "steps": [
         "Cover the corrections and redo every question you got wrong.",
         "Check against the correct answer.",
@@ -346,7 +346,7 @@
       ],
       "tip": "Redoing the errors without looking is our way to apply the research on feedback.",
       "chatbot": "A chatbot can give the right answers, but the learning comes from finding them yourself after a mistake.",
-      "brief": "Students redo the questions they got wrong on marked work, with the corrections covered, then check against the correct answers and try the ones that are still wrong again until they get them right."
+      "brief": "Students redo the questions they got wrong on graded work, with the corrections covered, then check against the correct answers and try the ones that are still wrong again until they get them right."
     },
     {
       "id": "guess-first",
@@ -392,7 +392,7 @@
       "Read pages 62–71 once, without writing anything.",
       "Close the book and put your notes away.",
       "Answer all six questions from memory. If you are unsure, write what you know and add a question mark.",
-      "Open the book. In another colour, tick what is right, correct what is wrong and add what is missing. Do not rub out your first answers.",
+      "Open the book. In another color, check what is right, correct what is wrong and add what is missing. Do not rub out your first answers.",
       "The next lesson starts with three questions on this, with books closed."
     ],
     "ai_risk": [
@@ -406,7 +406,7 @@
       },
       {
         "q": "Describe two ways it changed people's lives: one from the factories and one from the railways.",
-        "a": "For example long hours and child labour in the factories; faster, cheaper travel and growing towns with the railways."
+        "a": "For example long hours and child labor in the factories; faster, cheaper travel and growing towns with the railways."
       },
       {
         "q": "Someone says it could just as easily have started anywhere in Europe. Use one fact about Britain to show why that is wrong.",
@@ -418,7 +418,7 @@
     "steps": [
       "When you set the homework, tell students that the next lesson starts with three questions on it, with books closed.",
       "Start the lesson with the three questions on the board. Books closed, answers on paper, about four minutes.",
-      "Go through the answers together. Students mark their own in another colour.",
+      "Go through the answers together. Students mark their own in another color.",
       "Ask for a show of hands on each question. If many missed the same one, go over it before you move on.",
       "Now and then, make one of the three questions about something older."
     ],
@@ -428,7 +428,7 @@
   "students": {
     "intro": "Copy this for your students, or send it home. Change it to fit your class.",
     "text": [
-      "From now on, some homework has a part you do with the book closed. You write or answer from memory first, then open the book, check and fix what you missed in another colour.",
+      "From now on, some homework has a part you do with the book closed. You write or answer from memory first, then open the book, check and fix what you missed in another color.",
       "It will feel harder than reading the chapter again, and you will get things wrong. That is the practice: what you pull out of your memory is what stays.",
       "The next lesson starts with three short questions on the homework, with books closed. They are not graded. We go through the answers together, so that you and I can see what you can do on your own and what we need to go over again.",
       "If a chatbot does the homework for you, you skip the practice, and the questions will show it."
@@ -465,7 +465,7 @@
     },
     {
       "title": "Why this matters when chatbots can do the homework.",
-      "text": "More than half of US teens have used a chatbot for schoolwork. In a study of nearly 1,000 high school maths students, those who practised with open access to GPT-4 later scored 17% lower on a test without it than students who never had access. No homework is AI-proof, but recalling from memory is something a chatbot cannot do for you. AI detectors are no way round this: they are unreliable, and they flag plain writing, such as essays by students writing in a second language.",
+      "text": "More than half of US teens have used a chatbot for schoolwork. In a study of nearly 1,000 high school math students, those who practiced with open access to GPT-4 later scored 17% lower on a test without it than students who never had access. No homework is AI-proof, but recalling from memory is something a chatbot cannot do for you. AI detectors are no way round this: they are unreliable, and they flag plain writing, such as essays by students writing in a second language.",
       "sources": [
         {
           "text": "Pew Research Center 2026, How teens use and view AI",
@@ -500,8 +500,8 @@
       ]
     },
     {
-      "title": "In maths: mix, space and start from an example.",
-      "text": "When Grade 7 maths classes mixed different problem types in their practice, they scored 61% on a surprise test a month later, against 38% for classes that practised one type at a time. Spreading the same practice over three weeks also beat doing it in one go, and studying a solved example before solving a similar problem helps students who are still learning the method.",
+      "title": "In math: mix, space and start from an example.",
+      "text": "When Grade 7 math classes mixed different problem types in their practice, they scored 61% on a surprise test a month later, against 38% for classes that practiced one type at a time. Spreading the same practice over three weeks also beat doing it in one go, and studying a solved example before solving a similar problem helps students who are still learning the method.",
       "sources": [
         {
           "text": "Rohrer et al. 2020, Journal of Educational Psychology",
@@ -519,7 +519,7 @@
     },
     {
       "title": "It will feel harder, and that is the point.",
-      "text": "Students tend to prefer rereading: in one survey, 84% of students reread and only 11% tested themselves. Year 7 students who crammed their maths practice were overconfident about their test scores, while those who spread it out judged themselves fairly accurately. Upgraded homework feels slower, but the check in the next lesson shows students what they actually remember.",
+      "text": "Students tend to prefer rereading: in one survey, 84% of students reread and only 11% tested themselves. Year 7 students who crammed their math practice were overconfident about their test scores, while those who spread it out judged themselves fairly accurately. Upgraded homework feels slower, but the check in the next lesson shows students what they actually remember.",
       "sources": [
         {
           "text": "Karpicke, Butler & Roediger 2009, Memory",

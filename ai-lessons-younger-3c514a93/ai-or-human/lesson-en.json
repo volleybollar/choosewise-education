@@ -32,14 +32,14 @@
     }
   ],
   "materials": [
-    "Student PDF page 1, the picture grid and the clues: one per student, in colour if you can",
+    "Student PDF page 1, the picture grid and the clues: one per student, in color if you can",
     "Page 2, my sentences and the four scenario cards: one per student; cut the scenario cards from one copy per pair",
     "Page 3, the \"Does it matter?\" line and the closing questions: one per pair",
     "A projector with internet for the video test, and a chatbot your school allows teachers to use, on your own account"
   ],
   "before": [
     "Print the student PDF and cut out the four scenario cards on page 2 from one copy per pair.",
-    "Print page 1 in colour if you can: in black and white the clues in the photos are hard to see. Or show the grid on the projector (https://choosewise.education/ai-or-human/#test-image) while students circle the numbers on paper.",
+    "Print page 1 in color if you can: in black and white the clues in the photos are hard to see. Or show the grid on the projector (https://choosewise.education/ai-or-human/#test-image) while students circle the numbers on paper.",
     "Choose a chatbot your school allows teachers to use. Try the prompts in step 5 on your own account, and save one answer you like as a backup.",
     "Open the Choosewise video test (https://choosewise.education/ai-or-human/#test-video) and check that the videos play in your classroom.",
     "The answers: in the picture grid, 1, 6 and 8 are not AI and the other six are; in the video test, video 2 is AI."
@@ -177,7 +177,7 @@
       "url": "https://choosewise.education/ai-or-human/"
     },
     {
-      "text": "Card pictures: Tabler Icons (MIT licence)",
+      "text": "Card pictures: Tabler Icons (MIT license)",
       "url": "https://tabler.io/icons"
     }
   ],

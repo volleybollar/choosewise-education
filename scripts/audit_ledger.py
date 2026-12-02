@@ -65,7 +65,7 @@ def validate_entry(entry: dict) -> list[str]:
     if _blank(entry.get("verdict_reason")):
         errors.append(f"{card}: verdict_reason is empty")
     if not CHECKED_BY.fullmatch(str(entry.get("checked_by", ""))):
-        errors.append(f"{card}: checked_by = {entry.get('checked_by')!r} not recognised")
+        errors.append(f"{card}: checked_by = {entry.get('checked_by')!r} not recognized")
 
     if (entry.get("access") == "abstract" and criteria.get("number") in CONFIRMED_NUMBERS
             and criteria.get("number_location") != "abstract"):

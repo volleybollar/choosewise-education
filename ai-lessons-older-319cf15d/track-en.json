@@ -29,7 +29,7 @@
   ],
   "objectives": [
     "Explain how a chatbot produces its replies, and why the same question can get different answers.",
-    "Recognise the design choices that make a chatbot seem like a friend, and say who gains from them.",
+    "Recognize the design choices that make a chatbot seem like a friend, and say who gains from them.",
     "Show how past choices used as training data can make an AI system unfair, and suggest what its makers could change.",
     "Weigh clues and evidence about whether a picture, a text or a voice is real, and plan how to check before acting on it.",
     "Map what apps record about them, what they get back, and what they want to change.",
@@ -48,7 +48,7 @@
     },
     {
       "name": "When AI is wrong (and how we check)",
-      "line": "Fluent and confident is not the same as true. Students practise deciding when to trust, when to check and where to look."
+      "line": "Fluent and confident is not the same as true. Students practice deciding when to trust, when to check and where to look."
     },
     {
       "name": "AI-made content",
@@ -63,12 +63,12 @@
     {
       "id": "13-15",
       "ages": "Ages 13–15",
-      "line": "Lower secondary. Students work in pairs with printed material; AI appears only in short teacher demos."
+      "line": "Middle school. Students work in pairs with printed material; AI appears only in short teacher demos."
     },
     {
       "id": "16-19",
       "ages": "Ages 16–19",
-      "line": "Upper secondary. Students use the AI tool their school provides, always with a way to do the task without AI."
+      "line": "High school. Students use the AI tool their school provides, always with a way to do the task without AI."
     }
   ],
   "lessons": [
@@ -131,7 +131,7 @@
     "The lessons work on their own or in order. Pick what suits your class."
   ],
   "what_you_need": [
-    "A printer. The student PDFs are A4 and fit US Letter. Most print well in black and white; when a page needs colour, the teacher page says so.",
+    "A printer. The student PDFs are A4 and fit US Letter. Most print well in black and white; when a page needs color, the teacher page says so.",
     "A board, and a projector for the short teacher demos at 13–15 and for some of the ways to do a step without AI at 16–19.",
     "No devices or accounts for students aged 13–15. In the demos, you use the tool on your own account and students watch.",
     "For ages 16–19: one device per pair, with internet and the AI tool your school has approved.",

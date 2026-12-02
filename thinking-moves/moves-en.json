@@ -94,7 +94,7 @@
           "added": false
         },
         {
-          "name": "Mathematical modelling",
+          "name": "Mathematical modeling",
           "added": true
         },
         {
@@ -204,7 +204,7 @@
         {
           "subject": "Geography",
           "grade": 9,
-          "task": "A town must choose one of three sites for a wind farm: a hilltop beside a nature reserve, flat farmland 15 km from the nearest road, or a coastal strip next to a holiday village. Agree on three criteria first, then pick a site and justify it against each criterion.",
+          "task": "A town must choose one of three sites for a wind farm: a hilltop beside a nature reserve, flat farmland 15 km from the nearest road, or a coastal strip next to a vacation resort. Agree on three criteria first, then pick a site and justify it against each criterion.",
           "look_for": "Criteria set before the choice, such as wind exposure, the cost of roads and grid connection, and the impact on wildlife and people. Strong answers admit what their choice costs and say which criterion they weighted most.",
           "probe": "Which criterion would have to change for you to pick a different site?",
           "think_back": "The criterion I almost forgot was …"
@@ -213,7 +213,7 @@
           "subject": "History",
           "grade": 10,
           "task": "You want to know how ordinary Londoners felt during the Blitz in 1940. You have three sources: a private diary written that week, a newspaper report from the next morning, and a school textbook from 2010. Rank them for this question and justify the order.",
-          "look_for": "A ranking tied to the question: the diary is closest to private feelings but shows one person; the wartime newspaper was shaped by censorship and the aim of keeping up morale; the textbook summarises with hindsight. Strong answers say what each source can and cannot show.",
+          "look_for": "A ranking tied to the question: the diary is closest to private feelings but shows one person; the wartime newspaper was shaped by censorship and the aim of keeping up morale; the textbook summarizes with hindsight. Strong answers say what each source can and cannot show.",
           "probe": "Would your ranking change if the question were \"How many bombs fell on London?\"",
           "think_back": "I changed my ranking when I noticed …"
         }
@@ -282,8 +282,8 @@
         {
           "subject": "Chemistry",
           "grade": 10,
-          "task": "Claim: \"Recycling an aluminium can saves more than recycling a glass bottle.\" Decide whether you agree and argue it with a claim, evidence and reasoning. Say what \"saves\" means in your argument.",
-          "look_for": "A definition of \"saves\" (energy, raw material or emissions). Key evidence: making aluminium from recycled metal uses about 95% less energy than making it from ore, because the electrolysis step is skipped; recycled glass saves far less, since it has to be melted either way. Strong answers say what the claim leaves out, such as weight and transport.",
+          "task": "Claim: \"Recycling an aluminum can saves more than recycling a glass bottle.\" Decide whether you agree and argue it with a claim, evidence and reasoning. Say what \"saves\" means in your argument.",
+          "look_for": "A definition of \"saves\" (energy, raw material or emissions). Key evidence: making aluminum from recycled metal uses about 95% less energy than making it from ore, because the electrolysis step is skipped; recycled glass saves far less, since it has to be melted either way. Strong answers say what the claim leaves out, such as weight and transport.",
           "probe": "Which part of your reasoning depends on a number you would want to check?",
           "think_back": "Defining … first changed my answer."
         }
@@ -381,7 +381,7 @@
       "prompt_brief": "Take a rule, formula or convention students already use in the lesson topic. Name the one starting point they may use, but do not hand them the steps that make the rule obvious. Ask them to rebuild or justify the rule from that starting point. The Look for part should show the line of reasoning and the case where it is easiest to go wrong.",
       "examples": [
         {
-          "subject": "Maths",
+          "subject": "Math",
           "grade": 10,
           "task": "Without using the formula, show why the area of any triangle is half of base times height. Start only from what you know for certain: the area of a rectangle.",
           "look_for": "A triangle drawn inside a rectangle with the same base and height, split along its height into two right-angled triangles, each half of a smaller rectangle. Strong answers check the case where the height falls outside the triangle.",
@@ -392,7 +392,7 @@
           "subject": "Art",
           "grade": 8,
           "task": "Forget what you have been taught about drawing in 3D. On a flat page, what are the basic things that make one object look closer than another? List them, then test each one with a quick sketch.",
-          "look_for": "Overlap, size, height on the page, detail and sharpness, colour and contrast fading with distance, lines that converge, shading and cast shadows. Strong answers test each cue on its own.",
+          "look_for": "Overlap, size, height on the page, detail and sharpness, color and contrast fading with distance, lines that converge, shading and cast shadows. Strong answers test each cue on its own.",
           "probe": "Which cue is strong enough to work on its own, without any of the others?",
           "think_back": "I found the basics by asking …"
         }
@@ -406,7 +406,7 @@
       "modes": "Estimation (Fermi problems)",
       "cluster": "explaining",
       "label": "framework",
-      "evidence": "Estimation carries real weight in maths and science curricula, but research on Fermi problems mostly describes how students solve them (Albarracín & Ärlebäck 2019) rather than testing whether they improve students' estimation.",
+      "evidence": "Estimation carries real weight in math and science curricula, but research on Fermi problems mostly describes how students solve them (Albarracín & Ärlebäck 2019) rather than testing whether they improve students' estimation.",
       "sources": [
         {
           "text": "Albarracín & Ärlebäck 2019, For the Learning of Mathematics",
@@ -416,7 +416,7 @@
       "prompt_brief": "Ask one question connected to the lesson topic that has no exact answer to look up but can be estimated. Do not list the steps: students choose how to break the question down and write each assumption. The Look for part should show one possible chain of steps and the rough result, aiming for the right order of magnitude.",
       "examples": [
         {
-          "subject": "Maths",
+          "subject": "Math",
           "grade": 9,
           "task": "Roughly how many times will your heart beat in a lifetime? Work in pairs, write down every assumption and round freely. Aim for the right power of ten, not an exact answer.",
           "look_for": "A chain such as 70 beats a minute × 60 × 24 × 365 × 80 years, which gives about 3 billion. Strong answers state their assumptions, round sensibly and check whether the result is plausible.",
@@ -438,10 +438,10 @@
       "number": 9,
       "name": "Model it",
       "one_liner": "Students turn a real situation into a simple mathematical model, use it, and say where it stops matching reality.",
-      "modes": "Mathematical modelling",
+      "modes": "Mathematical modeling",
       "cluster": "explaining",
       "label": "promising",
-      "evidence": "Teaching mathematical modelling improved problem solving and achievement in a meta-analysis of 20 studies (Hidayat et al. 2025). The field is small.",
+      "evidence": "Teaching mathematical modeling improved problem solving and achievement in a meta-analysis of 20 studies (Hidayat et al. 2025). The field is small.",
       "sources": [
         {
           "text": "Hidayat et al. 2025, STEM Education",
@@ -451,10 +451,10 @@
       "prompt_brief": "Describe a simple real situation connected to the lesson topic with numbers students can work with by hand. Let students build the model themselves; do not spell out the formula. Ask one question to answer with the model and one thing the model ignores. The Look for part should give the correct result and the key assumption to question.",
       "examples": [
         {
-          "subject": "Maths",
+          "subject": "Math",
           "grade": 11,
-          "task": "A rumour starts with one student. Every hour, everyone who knows it tells one new person. How many know after 1, 2, 3 … hours? Then think about a school of 600 students and change your model to fit.",
-          "look_for": "Doubling at first (1, 2, 4, 8 … passing 600 after about 10 hours), then the realisation that the spread must slow down as fewer people are left to tell, giving an S-shaped curve. Strong answers state the model's assumptions and where it stops being realistic.",
+          "task": "A rumor starts with one student. Every hour, everyone who knows it tells one new person. How many know after 1, 2, 3 … hours? Then think about a school of 600 students and change your model to fit.",
+          "look_for": "Doubling at first (1, 2, 4, 8 … passing 600 after about 10 hours), then the realization that the spread must slow down as fewer people are left to tell, giving an S-shaped curve. Strong answers state the model's assumptions and where it stops being realistic.",
           "probe": "Which assumption in your model is least like real life?",
           "think_back": "My first model broke when …"
         },
@@ -531,8 +531,8 @@
         {
           "subject": "Social studies",
           "grade": 9,
-          "task": "A new café opens near the school and becomes popular. Draw a loop with three parts: how popular it is, how long the queue gets, and how many customers give up and go elsewhere. Does the loop keep growing or balance itself?",
-          "look_for": "More popular, longer queue, more people give up, fewer customers, shorter queue: a loop that balances itself. Strong answers add a loop that grows (crowds attract more customers) and say which one wins.",
+          "task": "A new café opens near the school and becomes popular. Draw a loop with three parts: how popular it is, how long the line gets, and how many customers give up and go elsewhere. Does the loop keep growing or balance itself?",
+          "look_for": "More popular, longer line, more people give up, fewer customers, shorter line: a loop that balances itself. Strong answers add a loop that grows (crowds attract more customers) and say which one wins.",
           "probe": "What could the café owner change to break the balancing loop?",
           "think_back": "The arrow I nearly drew the wrong way was …"
         }
@@ -559,12 +559,12 @@
           "subject": "Modern languages",
           "grade": 8,
           "task": "Right after the vocabulary quiz, before you see your score, write: How did you study? Which words do you think you got wrong, and why those? Then compare with your result.",
-          "look_for": "Specific descriptions of how they studied (reading the list or testing themselves), predictions about which words they missed, and an honest comparison afterwards. Strong answers name one change for next time.",
+          "look_for": "Specific descriptions of how they studied (reading the list or testing themselves), predictions about which words they missed, and an honest comparison afterward. Strong answers name one change for next time.",
           "probe": "Was your prediction better or worse than you expected? What does that tell you?",
           "think_back": "Next time I will study by … instead of …"
         },
         {
-          "subject": "Maths",
+          "subject": "Math",
           "grade": 12,
           "task": "After solving a hard problem, write three lines: where I got stuck, what I tried, and what finally moved me forward. Then swap with a partner and compare strategies.",
           "look_for": "Named strategies, such as drawing a diagram, trying a simpler case or working backwards, rather than \"I just thought harder\". Strong answers notice a strategy they could use on the next problem.",

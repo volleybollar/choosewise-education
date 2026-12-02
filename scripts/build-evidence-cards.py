@@ -210,7 +210,7 @@ def build_domain(domain_slug: str) -> None:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("domain", nargs="?", help="Domain slug (e.g. 'memory')")
+    parser.add_argument("domain", nargs="?", help="Domain slug (e.g., 'memory')")
     parser.add_argument("--all", action="store_true", help="Build all domains in evidence/data/")
     args = parser.parse_args()
 

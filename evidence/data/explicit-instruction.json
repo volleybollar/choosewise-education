@@ -1,15 +1,15 @@
 {
   "domain_id": "explicit-instruction",
   "domain_label": "Explicit Instruction",
-  "domain_description": "Rosenshine's Principles of Instruction in practice — opening a lesson with review, modelling expert thinking aloud, building I Do / We Do / You Do sequences, and designing scaffolded practice. All interventions cross-referenced to peer-reviewed meta-analyses where one exists.",
+  "domain_description": "Rosenshine's Principles of Instruction in practice — opening a lesson with review, modeling expert thinking aloud, building I Do / We Do / You Do sequences, and designing scaffolded practice. All interventions cross-referenced to peer-reviewed meta-analyses where one exists.",
   "last_reviewed": "2026-10-27",
   "skills": [
     {
       "id": "explicit-instruction/explicit-instruction-sequence-builder",
       "manning_name": "explicit-instruction-sequence-builder",
       "display_title": "Explicit Instruction Sequence Builder (I Do / We Do / You Do)",
-      "description": "Build a complete explicit instruction sequence — teacher modelling, guided practice with prompts and corrections, then independent practice — so students see expert thinking, rehearse it with support, and practise it alone.",
-      "tags": ["explicit-instruction", "I-do-we-do-you-do", "modelling", "guided-practice", "gradual-release"],
+      "description": "Build a complete explicit instruction sequence — teacher modeling, guided practice with prompts and corrections, then independent practice — so students see expert thinking, rehearse it with support, and practice it alone.",
+      "tags": ["explicit-instruction", "I-do-we-do-you-do", "modeling", "guided-practice", "gradual-release"],
       "effect_months": null,
       "effect_months_source": null,
       "effect_months_year": null,
@@ -18,12 +18,12 @@
       "effect_d_journal": "Review of Educational Research",
       "effect_d_year": 2018,
       "implementation_cost": "medium",
-      "implementation_cost_rationale": "Designing a quality I Do / We Do / You Do sequence requires real prep work per topic — script the modelling, anticipate misconceptions to address during guided practice, calibrate independent tasks for the right level of challenge. No materials or training needed once teachers know the pattern.",
+      "implementation_cost_rationale": "Designing a quality I Do / We Do / You Do sequence requires real prep work per topic — script the modeling, anticipate misconceptions to address during guided practice, calibrate independent tasks for the right level of challenge. No materials or training needed once teachers know the pattern.",
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/explicit-instruction/explicit-instruction-sequence-builder/SKILL.md",
       "verification_status": "partial",
       "evidence_type": "indirect",
-      "evidence_note": "Engelmann's scripted Direct Instruction programmes (328 studies), not generic 'I do, we do, you do'. 0.54 is the overall estimate; the often-quoted 0.60 is adjusted for other variables."
+      "evidence_note": "Engelmann's scripted Direct Instruction programs (328 studies), not generic 'I do, we do, you do'. 0.54 is the overall estimate; the often-quoted 0.60 is adjusted for other variables."
     },
     {
       "id": "explicit-instruction/lesson-opening-designer",
@@ -64,14 +64,14 @@
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/explicit-instruction/practice-problem-sequence-designer/SKILL.md",
       "verification_status": "partial",
       "evidence_type": "indirect",
-      "evidence_note": "Worked examples versus problem solving in mathematics, primary school to university. Graded or varied practice sequences were not tested."
+      "evidence_note": "Worked examples versus problem solving in mathematics, elementary school to university. Graded or varied practice sequences were not tested."
     },
     {
       "id": "explicit-instruction/think-aloud-script-generator",
       "manning_name": "think-aloud-script-generator",
       "display_title": "Think-Aloud Script Generator",
-      "description": "Script a teacher think-aloud that makes expert reasoning visible — verbalising the false-starts, the 'I'm noticing…', the strategic moves and the self-corrections — so students see how a competent thinker actually approaches the task.",
-      "tags": ["think-aloud", "modelling", "metacognition", "expert-reasoning", "cognitive-modelling"],
+      "description": "Script a teacher think-aloud that makes expert reasoning visible — verbalizing the false-starts, the 'I'm noticing…', the strategic moves and the self-corrections — so students see how a competent thinker actually approaches the task.",
+      "tags": ["think-aloud", "modeling", "metacognition", "expert-reasoning", "cognitive-modeling"],
       "effect_months": null,
       "effect_months_source": null,
       "effect_months_year": null,

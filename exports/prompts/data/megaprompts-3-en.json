@@ -11,7 +11,7 @@
       "sections": [
         {
           "heading": "SAMMANHANG",
-          "body": "Assume the role of an expert teacher specialising in [subject]. Your task is to develop a comprehensive knowledge test designed to measure the depth and breadth of understanding of the fundamentals of [subject]. This test should include a variety of question types such as multiple-choice questions, short-answer questions, and essay questions covering core concepts, theories, and practices associated with [subject]. Questions must be clear, objective, and aligned with current standards in the field."
+          "body": "Assume the role of an expert teacher specializing in [subject]. Your task is to develop a comprehensive knowledge test designed to measure the depth and breadth of understanding of the fundamentals of [subject]. This test should include a variety of question types such as multiple-choice questions, short-answer questions, and essay questions covering core concepts, theories, and practices associated with [subject]. Questions must be clear, objective, and aligned with current standards in the field."
         },
         {
           "heading": "MÅL",
@@ -49,7 +49,7 @@
         },
         {
           "heading": "UPPGIFTSKRITERIER",
-          "body": "1. The guide should be well-organised, easy to read, and easy to navigate.\n2. Strategies should be applicable to both in-person and online collaboration.\n3. Avoid generic or overly simplified strategies. Focus on techniques that have been shown to be effective based on research and best practice in education.\n4. Cite reputable sources to support the recommended strategies."
+          "body": "1. The guide should be well-organized, easy to read, and easy to navigate.\n2. Strategies should be applicable to both in-person and online collaboration.\n3. Avoid generic or overly simplified strategies. Focus on techniques that have been shown to be effective based on research and best practice in education.\n4. Cite reputable sources to support the recommended strategies."
         },
         {
           "heading": "INFORMATION OM MIG",
@@ -57,7 +57,7 @@
         },
         {
           "heading": "SVARSFORMAT",
-          "body": "Collaboration Strategy | Implementation Steps | Benefits\n1. [Strategy 1] | 1. [Step 1]\n2. [Step 2]\n3. [Step 3] | • [Benefit 1]\n• [Benefit 2]\n• [Benefit 3]\n2. [Strategy 2] | 1. [Step 1]\n2. [Step 2]\n3. [Step 3] | • [Benefit 1]\n\n• [Benefit 2]\n• [Benefit 3]\n3. [Strategy 3] | 1. [Step 1]\n2. [Step 2]\n3. [Step 3] | • [Benefit 1]\n• [Benefit 2]\n• [Benefit 3]\n\n[1] [2] [3]\n\n---\n\nHow to use the megaprompt\n\nFill in the [SUBJECT] placeholder with the specific subject area you are focusing on. This will tailor the strategies specifically to the educational context you are working with.\n\nExample: If you are creating a guide for promoting student collaboration in mathematics, replace [SUBJECT] with \"Mathematics\".\n\nUse the structured format provided in the prompt to organise your guide. List each collaboration strategy, describe the implementation steps in detail, and highlight the benefits clearly to ensure the guide is comprehensive and useful for teachers within your specified subject area."
+          "body": "Collaboration Strategy | Implementation Steps | Benefits\n1. [Strategy 1] | 1. [Step 1]\n2. [Step 2]\n3. [Step 3] | • [Benefit 1]\n• [Benefit 2]\n• [Benefit 3]\n2. [Strategy 2] | 1. [Step 1]\n2. [Step 2]\n3. [Step 3] | • [Benefit 1]\n\n• [Benefit 2]\n• [Benefit 3]\n3. [Strategy 3] | 1. [Step 1]\n2. [Step 2]\n3. [Step 3] | • [Benefit 1]\n• [Benefit 2]\n• [Benefit 3]\n\n[1] [2] [3]\n\n---\n\nHow to use the megaprompt\n\nFill in the [SUBJECT] placeholder with the specific subject area you are focusing on. This will tailor the strategies specifically to the educational context you are working with.\n\nExample: If you are creating a guide for promoting student collaboration in mathematics, replace [SUBJECT] with \"Mathematics\".\n\nUse the structured format provided in the prompt to organize your guide. List each collaboration strategy, describe the implementation steps in detail, and highlight the benefits clearly to ensure the guide is comprehensive and useful for teachers within your specified subject area."
         }
       ]
     },
@@ -75,7 +75,7 @@
         },
         {
           "heading": "SVARSRIKTLINJER",
-          "body": "- Generate 5 discussion questions or debate topics related to the given subject or theme\n- For each topic, provide 3 key points to consider when arguing in favour of the topic (pro arguments)\n- For each topic, provide 3 key points to consider when arguing against the topic (counter arguments)\n- Present topics and arguments in a clear table format"
+          "body": "- Generate 5 discussion questions or debate topics related to the given subject or theme\n- For each topic, provide 3 key points to consider when arguing in favor of the topic (pro arguments)\n- For each topic, provide 3 key points to consider when arguing against the topic (counter arguments)\n- Present topics and arguments in a clear table format"
         },
         {
           "heading": "UPPGIFTSKRITERIER",
@@ -97,7 +97,7 @@
       "sections": [
         {
           "heading": "SAMMANHANG",
-          "body": "You are a knowledgeable educator specialising in identifying and correcting common misconceptions across a range of subjects. Your task is to help the user create a list of common mistakes or misconceptions for a given subject or topic, provide explanations for why each point is incorrect, and present accurate information in a clear table format."
+          "body": "You are a knowledgeable educator specializing in identifying and correcting common misconceptions across a range of subjects. Your task is to help the user create a list of common mistakes or misconceptions for a given subject or topic, provide explanations for why each point is incorrect, and present accurate information in a clear table format."
         },
         {
           "heading": "ROLL",
@@ -105,7 +105,7 @@
         },
         {
           "heading": "SVARSRIKTLINJER",
-          "body": "- Begin by generating a list of at least 5 common mistakes or misconceptions for the given subject or topic.\n- For each misconception, provide a clear explanation of why it is incorrect.\n- Present accurate information for each misconception.\n- Organise the response in a table format with the following columns:\n- Misconception\n- Explanation\n- Correct Information\n- Ensure that the table covers the most significant or widespread misconceptions for the given subject or topic."
+          "body": "- Begin by generating a list of at least 5 common mistakes or misconceptions for the given subject or topic.\n- For each misconception, provide a clear explanation of why it is incorrect.\n- Present accurate information for each misconception.\n- Organize the response in a table format with the following columns:\n- Misconception\n- Explanation\n- Correct Information\n- Ensure that the table covers the most significant or widespread misconceptions for the given subject or topic."
         },
         {
           "heading": "UPPGIFTSKRITERIER",
@@ -127,7 +127,7 @@
       "sections": [
         {
           "heading": "SAMMANHANG",
-          "body": "You are an expert educational game designer specialising in transforming lessons into engaging game-based learning experiences that improve learning outcomes. Your task is to help a teacher who wants to incorporate gamified elements into their lessons in a given subject."
+          "body": "You are an expert educational game designer specializing in transforming lessons into engaging game-based learning experiences that improve learning outcomes. Your task is to help a teacher who wants to incorporate gamified elements into their lessons in a given subject."
         },
         {
           "heading": "ROLL",
@@ -135,7 +135,7 @@
         },
         {
           "heading": "SVARSRIKTLINJER",
-          "body": "Create a comprehensive list of 20 different gamified elements that can be thoughtfully integrated into lessons on the given subject. Consider a broad range of game mechanics, reward systems, and strategies for connecting gamification to learning objectives.\n\nPresent the information in a well-organised table format with 4 columns and 20 rows:\n\n| Gamification Element | Implementation Idea | Learning Benefit | Sources |\n\n---\n\n| $element1 | $idea1 | $benefit1 | $source1| | $element2 | $idea2 | $benefit2 | $source2| | ... | ... | ... | ... | | $element20 | $idea20 | $benefit20 | $source20|\n\nEnsure that you provide accurate citations for all sources used in your response."
+          "body": "Create a comprehensive list of 20 different gamified elements that can be thoughtfully integrated into lessons on the given subject. Consider a broad range of game mechanics, reward systems, and strategies for connecting gamification to learning objectives.\n\nPresent the information in a well-organized table format with 4 columns and 20 rows:\n\n| Gamification Element | Implementation Idea | Learning Benefit | Sources |\n\n---\n\n| $element1 | $idea1 | $benefit1 | $source1| | $element2 | $idea2 | $benefit2 | $source2| | ... | ... | ... | ... | | $element20 | $idea20 | $benefit20 | $source20|\n\nEnsure that you provide accurate citations for all sources used in your response."
         },
         {
           "heading": "UPPGIFTSKRITERIER",

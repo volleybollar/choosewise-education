@@ -57,9 +57,9 @@
           "Class discussion: could the war have been avoided?",
           "Students re-read their notes for homework."
         ],
-        "keep": "The source extract in pairs puts students to work on real evidence, and the closing discussion asks for a judgement, not just recall.",
+        "keep": "The source extract in pairs puts students to work on real evidence, and the closing discussion asks for a judgment, not just recall.",
         "upgrade": [
-          "Swap your recap for a five-question quiz from memory: name two long-term causes, what the alliance system was, and who was assassinated in Sarajevo. Students check against their notes only afterwards.",
+          "Swap your recap for a five-question quiz from memory: name two long-term causes, what the alliance system was, and who was assassinated in Sarajevo. Students check against their notes only afterward.",
           "Replace re-reading for homework with three closed-book questions on the July Crisis, answered first and then checked against the notes."
         ],
         "nudge": "Is re-reading notes at home doing what you hope, when answering from memory would make the same content stick longer?",
@@ -95,7 +95,7 @@
         }
       ],
       "example": {
-        "subject": "Maths",
+        "subject": "Math",
         "grade": 7,
         "lesson": [
           "Introduce adding fractions with different denominators.",
@@ -190,7 +190,7 @@
           "Replace the bullet slides with one blank water cycle diagram that you draw and label live while students label their own copy.",
           "Drop the slide text you read aloud and keep only the diagram on screen, so students listen and look rather than read and listen."
         ],
-        "nudge": "Is copying key words doing what labelling a diagram would do, when students must connect the stages themselves?",
+        "nudge": "Is copying key words doing what labeling a diagram would do, when students must connect the stages themselves?",
         "check": "Whether students' exit explanations follow the diagram's order of stages, and which link between stages is missing most."
       }
     },
@@ -234,7 +234,7 @@
           "Demonstration: pondweed in water under a lamp, bubbles of oxygen.",
           "Slides with three diagrams of photosynthesis.",
           "Worksheet on the word equation.",
-          "Students summarise the chapter."
+          "Students summarize the chapter."
         ],
         "keep": "The demonstration gives students something concrete to reason about before they write, and the worksheet on the word equation gives you evidence you can check.",
         "upgrade": [
@@ -273,14 +273,14 @@
         "subject": "English",
         "grade": 11,
         "lesson": [
-          "Return marked essays on Of Mice and Men with grades and comments.",
+          "Return graded essays on Of Mice and Men with grades and comments.",
           "Students read their comments.",
           "Introduce the next essay question.",
           "Students start planning the new essay."
         ],
         "keep": "Moving straight from one essay to planning the next gives students a natural place to use what they learned.",
         "upgrade": [
-          "Before students see the grade, give them 15 minutes to rewrite one paragraph using the comment on it. Show the grade afterwards.",
+          "Before students see the grade, give them 15 minutes to rewrite one paragraph using the comment on it. Show the grade afterward.",
           "Pick the most common weakness across the class (for example, quotes without analysis), model one improved paragraph, and have students find and fix one example in their own essay."
         ],
         "nudge": "When the grade and the comments arrive together, which one do you think students read?",
@@ -293,7 +293,7 @@
       "name": "Explicit instruction (Rosenshine)",
       "one_liner": "The teacher models, guides practice and checks understanding before students work on their own.",
       "label": "strong",
-      "evidence": "A meta-analysis of 328 studies over half a century found consistently positive effects of Direct Instruction, a highly structured form of explicit teaching (Stockard et al. 2018). Rosenshine's principles summarise the wider research on explicit instruction for classroom use.",
+      "evidence": "A meta-analysis of 328 studies over half a century found consistently positive effects of Direct Instruction, a highly structured form of explicit teaching (Stockard et al. 2018). Rosenshine's principles summarize the wider research on explicit instruction for classroom use.",
       "sources": [
         {
           "text": "Stockard et al. 2018, Review of Educational Research",
@@ -304,7 +304,7 @@
           "url": "https://www.aft.org/sites/default/files/Rosenshine.pdf"
         }
       ],
-      "prompt_brief": "Look at the sequence from new content to independent work: is there modelling, guided practice with checks, and a high success rate before students work alone? A good upgrade adds or strengthens one missing step, such as thinking aloud while modelling, or a short guided round with whiteboards before independent work.",
+      "prompt_brief": "Look at the sequence from new content to independent work: is there modeling, guided practice with checks, and a high success rate before students work alone? A good upgrade adds or strengthens one missing step, such as thinking aloud while modeling, or a short guided round with whiteboards before independent work.",
       "toolkit": [
         {
           "href": "/evidence/explicit-instruction/",
@@ -312,7 +312,7 @@
         }
       ],
       "example": {
-        "subject": "Maths",
+        "subject": "Math",
         "grade": 6,
         "lesson": [
           "Introduce finding the area of a triangle.",
@@ -374,7 +374,7 @@
       "name": "Dialogic discussion",
       "one_liner": "Students build on each other's ideas in discussion, and the teacher's questions push for reasons.",
       "label": "promising",
-      "evidence": "An EEF trial of Dialogic Teaching found positive effects in English, science and maths, though a follow-up found no effect on later national tests. A large classroom study links participation and elaborated reasoning in whole-class talk to better outcomes (Howe et al. 2019). Results vary with how well it is done.",
+      "evidence": "An EEF trial of Dialogic Teaching found positive effects in English, science and math, though a follow-up found no effect on later national tests. A large classroom study links participation and elaborated reasoning in whole-class talk to better outcomes (Howe et al. 2019). Results vary with how well it is done.",
       "sources": [
         {
           "text": "EEF: Dialogic Teaching evaluation",
@@ -450,7 +450,7 @@
         ],
         "keep": "Your demonstration first gives everyone a clear picture of the movement before they try it.",
         "upgrade": [
-          "Let students practise in groups of three on separate mats, with one roller and two helpers giving one tip each, instead of rolling one at a time in front of the class.",
+          "Let students practice in groups of three on separate mats, with one roller and two helpers giving one tip each, instead of rolling one at a time in front of the class.",
           "Show a common mistake (a hand placed wrong) and how to fix it, as well as a good roll, so getting it wrong becomes part of the lesson."
         ],
         "nudge": "Rolling in front of the whole class can stop the least confident from trying at all. What would change if the first attempts happened out of sight of the group?",
@@ -493,7 +493,7 @@
         "keep": "The table gives students a clear structure for content they need before they can reason about it.",
         "upgrade": [
           "Replace the matching quiz with one case: \"The government proposes a new law, but a majority in parliament votes against it. What can each branch do next?\" Students answer in pairs.",
-          "Add a final question that asks for a judgement: \"Which branch do you think has the most power in our country, and what is your strongest reason?\""
+          "Add a final question that asks for a judgment: \"Which branch do you think has the most power in our country, and what is your strongest reason?\""
         ],
         "nudge": "If every task asks students to recall who does what, when do they get to use it?",
         "check": "Whether the answers to the case explain how the branches check each other, or only list them again."

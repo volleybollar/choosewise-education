@@ -71,7 +71,7 @@
             {"heading": "One skill to get better at", "lines": ["[the skill, for example starting a lesson, explaining a hard idea or giving feedback]"], "box": false},
             {"heading": "The colleague", "lines": ["[colleague's name], who is strong at exactly this skill"], "box": false},
             {"heading": "One visit each way", "lines": ["I watch one of [colleague's name]'s lessons on [date].", "[Colleague's name] watches one of mine on [date]."], "box": false},
-            {"heading": "Fifteen minutes' talk afterwards", "lines": ["What I saw:", "What I will try:", "When we check: [date]"], "box": true}
+            {"heading": "Fifteen minutes' talk afterward", "lines": ["What I saw:", "What I will try:", "When we check: [date]"], "box": true}
           ]
         }
       ],
@@ -79,7 +79,7 @@
         {
           "id": "P1",
           "title": "An agenda for a meeting about one problem",
-          "body": "Our team of [number] teachers of [subject or year group] has [length] minutes to work on one problem in our teaching: [the problem]. Write an agenda with times: what each of us brings (a task, a test item or a count from an exit ticket), how we look at it together, the one change we will each try in class, and when and how we check the result at the next meeting. Do not ask me about individual students or colleagues.",
+          "body": "Our team of [number] teachers of [subject or grade level] has [length] minutes to work on one problem in our teaching: [the problem]. Write an agenda with times: what each of us brings (a task, a test item or a count from an exit ticket), how we look at it together, the one change we will each try in class, and when and how we check the result at the next meeting. Do not ask me about individual students or colleagues.",
           "reused_from": "lesson 5"
         },
         {
@@ -96,7 +96,7 @@
       "id": "pp-admin",
       "title": "Administration",
       "lesson": 7,
-      "intro": "Cut first, then standardise what is left. Go through your team's recurring documents, stop what nobody acts on, and turn the rest into one-page templates with placeholders.",
+      "intro": "Cut first, then standardize what is left. Go through your team's recurring documents, stop what nobody acts on, and turn the rest into one-page templates with placeholders.",
       "templates": [
         {
           "id": "cut-first-checklist",
@@ -106,8 +106,8 @@
           "blocks": [
             {"heading": "Our recurring documents", "columns": ["Document", "Who reads it", "What do they do with it", "What would happen without it", "Keep, shorten or stop"], "rows": 6, "lines": [], "box": false},
             {"heading": "Five checks, with examples from England", "lines": [
-              "No more than two or three attainment data collections a year, each used for a clear action (DfE 2018).",
-              "No marking done to leave a trail (DfE 2016).",
+              "No more than two or three achievement data collections a year, each used for a clear action (DfE 2018).",
+              "No grading done to leave a trail (DfE 2016).",
               "Short reports instead of long written ones (DfE 2018).",
               "Policies that leave the method and frequency to teachers (EEF feedback guidance, 2021); keep them to one page (our rule).",
               "\"If the hours spent do not have the commensurate impact on pupil progress: stop it.\" (DfE 2016)"
@@ -121,7 +121,7 @@
           "file": "letter-template.docx",
           "intro": "For a letter you write again and again: a trip, a test date, an event. Everything personal stays in brackets until you fill it in, outside AI.",
           "blocks": [
-            {"heading": "Who it is for and what they need to do", "lines": ["To the parents and guardians of [class or year group]: please [what they need to do] by [date]."], "box": false},
+            {"heading": "Who it is for and what they need to do", "lines": ["To the parents and guardians of [class or grade level]: please [what they need to do] by [date]."], "box": false},
             {"heading": "What, when, where", "lines": ["What: [the trip, test or event]", "When: [date and time]", "Where: [place]"], "box": false},
             {"heading": "What to bring or decide", "lines": ["[what to bring, or what to decide]"], "box": false},
             {"heading": "Reply", "lines": ["Please reply by [date] to [name], [how to reply].", "[Your name], [school]"], "box": false}
@@ -132,7 +132,7 @@
         {
           "id": "P3",
           "title": "A one-page template for a recurring document",
-          "body": "I am a teacher at a [primary or secondary] school. Write a one-page template for a document I write again and again: [the document, for example a letter to parents about a trip]. Put every name, date, grade and personal detail in square brackets as a placeholder. Start with one line saying who it is for and what they need to do. Keep it short and plain. Do not ask me for names or details about students.",
+          "body": "I am a teacher at an [elementary or secondary] school. Write a one-page template for a document I write again and again: [the document, for example a letter to parents about a trip]. Put every name, date, grade and personal detail in square brackets as a placeholder. Start with one line saying who it is for and what they need to do. Keep it short and plain. Do not ask me for names or details about students.",
           "reused_from": "lesson 7"
         },
         {
@@ -160,7 +160,7 @@
           "intro": "Four messages, each under 60 words, and a plan for the term. Fill in the brackets one message at a time, outside AI, and read each message before you send it.",
           "blocks": [
             {"heading": "Missing work", "lines": ["Hello [parent's name]. [First name] has [number] pieces of work missing in [subject]: [the work]. Please help [first name] hand them in by [date]. One question to ask at home: [question, for example 'Which one will you finish first?']", "[Your name]"], "box": false, "copy": true},
-            {"heading": "An upcoming test", "lines": ["Hello [parent's name]. [First name]'s class has a test on [topic] on [date]. It covers [what the test covers]. A tip for revising: [one revision tip]. One question to ask at home: [question, for example 'Can you explain this without your book?']", "[Your name]"], "box": false, "copy": true},
+            {"heading": "An upcoming test", "lines": ["Hello [parent's name]. [First name]'s class has a test on [topic] on [date]. It covers [what the test covers]. A tip for revising: [one study tip]. One question to ask at home: [question, for example 'Can you explain this without your book?']", "[Your name]"], "box": false, "copy": true},
             {"heading": "Something done well", "lines": ["Hello [parent's name]. [First name] [something specific done well] in [subject] this week. One thing to work on next: [one thing]. One question to ask at home: [question]", "[Your name]"], "box": false, "copy": true},
             {"heading": "Absence", "lines": ["Hello [parent's name]. So far this term, [first name] has been absent for [number] days in total. Every day in school helps [first name] keep up with the class. Is there anything we can do to help?", "[Your name]"], "box": false, "copy": true},
             {"heading": "This term's limit", "lines": ["Messages per class this term, as agreed with our team: [number]", "Log each message below by date, class and template. Keep student names out of the log."], "box": false},
@@ -172,13 +172,13 @@
         {
           "id": "P5",
           "title": "Three message templates",
-          "body": "I teach [subject] to [age or year group]. Write three message templates to parents or guardians, each under 60 words and in plain language: one about missing work, one about an upcoming test, and one about something done well with one thing to work on. Use square brackets for every name, date, number and detail, for example [first name], [date] and [topic]. End each message with one question the family can ask at home. Do not ask me about individual students.",
+          "body": "I teach [subject] to [age or grade level]. Write three message templates to parents or guardians, each under 60 words and in plain language: one about missing work, one about an upcoming test, and one about something done well with one thing to work on. Use square brackets for every name, date, number and detail, for example [first name], [date] and [topic]. End each message with one question the family can ask at home. Do not ask me about individual students.",
           "reused_from": "lesson 10"
         },
         {
           "id": "P6",
           "title": "Translate a template",
-          "body": "Translate this message template into [language]: [paste the template]. Keep every square bracket and its contents unchanged, in English, so that I can fill them in afterwards. Use plain, everyday words. After the translation, list any phrase that may not carry over well into [language], and suggest another way to say it. Do not ask me for names or details about students, their families or colleagues.",
+          "body": "Translate this message template into [language]: [paste the template]. Keep every square bracket and its contents unchanged, in English, so that I can fill them in afterward. Use plain, everyday words. After the translation, list any phrase that may not carry over well into [language], and suggest another way to say it. Do not ask me for names or details about students, their families or colleagues.",
           "reused_from": null
         },
         {
@@ -196,7 +196,7 @@
     {
       "title": "Meetings about one problem, quality over hours",
       "label": "promising",
-      "text": "In a study of more than 9,000 teachers in 336 Miami-Dade schools, it was better quality of collaboration that went with larger gains in maths and reading (Ronfeldt et al. 2015). It is a correlation, not a measured cause. The meeting protocol itself is a Framework: we have found no trial of a meeting protocol on its own.",
+      "text": "In a study of more than 9,000 teachers in 336 Miami-Dade schools, it was better quality of collaboration that went with larger gains in math and reading (Ronfeldt et al. 2015). It is a correlation, not a measured cause. The meeting protocol itself is a Framework: we have found no trial of a meeting protocol on its own.",
       "sources": [
         {"text": "Ronfeldt, Farmer, McQueen & Grissom 2015, American Educational Research Journal", "url": "https://doi.org/10.3102/0002831215585562"}
       ]
@@ -204,7 +204,7 @@
     {
       "title": "Pairing on a skill",
       "label": "promising",
-      "text": "In a randomised trial, pairing teachers who scored low on specific skills with colleagues strong in those skills raised student achievement in the low-scoring teachers' classes by 0.12 standard deviations, a small effect (Papay et al. 2020). That is smaller than coaching (0.18 on achievement across 60 causal studies; Kraft et al. 2018), but it came from a colleague rather than a programme. It is a single trial.",
+      "text": "In a randomized trial, pairing teachers who scored low on specific skills with colleagues strong in those skills raised student achievement in the low-scoring teachers' classes by 0.12 standard deviations, a small effect (Papay et al. 2020). That is smaller than coaching (0.18 on achievement across 60 causal studies; Kraft et al. 2018), but it came from a colleague rather than a program. It is a single trial.",
       "sources": [
         {"text": "Papay, Taylor, Tyler & Laski 2020, American Economic Journal: Economic Policy", "url": "https://doi.org/10.1257/pol.20170709"},
         {"text": "Kraft, Blazar & Hogan 2018, Review of Educational Research", "url": "https://doi.org/10.3102/0034654318759268"}
@@ -213,7 +213,7 @@
     {
       "title": "Content matters more than format",
       "label": null,
-      "text": "The EEF's trial of lesson study in 181 English primary schools found that pupils did no better on national tests a year after the two-year programme (Murphy et al. 2021). A US trial with 39 teams found larger gains in fractions knowledge when lesson study came with a research-based resource kit (Lewis & Perry 2017). Our reading: strong content, such as research-based materials, matters more than the format of the meeting.",
+      "text": "The EEF's trial of lesson study in 181 English elementary schools found that students did no better on national tests a year after the two-year program (Murphy et al. 2021). A US trial with 39 teams found larger gains in fractions knowledge when lesson study came with a research-based resource kit (Lewis & Perry 2017). Our reading: strong content, such as research-based materials, matters more than the format of the meeting.",
       "sources": [
         {"text": "Murphy, Weinhardt & Wyness 2021, Economics of Education Review", "url": "https://doi.org/10.1016/j.econedurev.2021.102091"},
         {"text": "Lewis & Perry 2017, Journal for Research in Mathematics Education", "url": "https://doi.org/10.5951/jresematheduc.48.3.0261"}
@@ -222,7 +222,7 @@
     {
       "title": "Cut first",
       "label": "framework",
-      "text": "A workload group set up by England's Department for Education saw \"no reason\" for more than two or three attainment data collection points a year, each used to inform clear actions, and called lengthy written reports to parents \"usually burdensome\" (DfE 2018). The DfE's marking review lists deep marking and writing \"VF\" to show that verbal feedback was given as ineffective practice, and says: \"If the hours spent do not have the commensurate impact on pupil progress: stop it.\" (DfE 2016). The EEF's feedback guidance says a policy \"should not over-specify features such as the frequency or method of feedback\" (EEF 2021). These are examples from England. The guidance comes from expert groups, not from trials, and its value lies in cutting tasks, not in automating them.",
+      "text": "A workload group set up by England's Department for Education saw \"no reason\" for more than two or three achievement data collection points a year, each used to inform clear actions, and called lengthy written reports to parents \"usually burdensome\" (DfE 2018). The DfE's marking review lists deep marking and writing \"VF\" to show that verbal feedback was given as ineffective practice, and says: \"If the hours spent do not have the commensurate impact on pupil progress: stop it.\" (DfE 2016). The EEF's feedback guidance says a policy \"should not over-specify features such as the frequency or method of feedback\" (EEF 2021). These are examples from England. The guidance comes from expert groups, not from trials, and its value lies in cutting tasks, not in automating them.",
       "sources": [
         {"text": "Department for Education 2018, Making data work (Teacher Workload Advisory Group)", "url": "https://dera.ioe.ac.uk//32432/1/Workload_Advisory_Group_report.pdf"},
         {"text": "Department for Education 2016, Eliminating unnecessary workload around marking", "url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/511256/Eliminating-unnecessary-workload-around-marking.pdf"},
@@ -232,7 +232,7 @@
     {
       "title": "Messages about learning",
       "label": "promising",
-      "text": "In US middle and high schools, weekly automated alerts about missed assignments, grades and absences cut course failures by 27% and raised class attendance by 12%, but did not change state test scores (Bergman & Chan 2021). In a high-school credit-recovery programme, a weekly one-sentence message from the teacher cut the share who failed to earn credit from 15.8% to 9.3% (Kraft & Rogers 2015). In a UK trial, 30 texts over a year about tests, homework and topics gave secondary students about one month's extra progress in maths, a small gain (via the EEF's guidance). The EEF says there is, as yet, less rigorous evidence for what makes parental engagement effective, and that many of the more rigorous studies show mixed results; the impacts of well-designed messages may appear small, but they are generally low cost.",
+      "text": "In US middle and high schools, weekly automated alerts about missed assignments, grades and absences cut course failures by 27% and raised class attendance by 12%, but did not change state test scores (Bergman & Chan 2021). In a high-school credit-recovery program, a weekly one-sentence message from the teacher cut the share who failed to earn credit from 15.8% to 9.3% (Kraft & Rogers 2015). In a UK trial, 30 texts over a year about tests, homework and topics gave secondary students about one month's extra progress in math, a small gain (via the EEF's guidance). The EEF says there is, as yet, less rigorous evidence for what makes parental engagement effective, and that many of the more rigorous studies show mixed results; the impacts of well-designed messages may appear small, but they are generally low cost.",
       "sources": [
         {"text": "Bergman & Chan 2021, Journal of Human Resources", "url": "https://doi.org/10.3368/jhr.56.1.1118-9837R1"},
         {"text": "Kraft & Rogers 2015, Economics of Education Review", "url": "https://doi.org/10.1016/j.econedurev.2015.04.001"},
@@ -251,7 +251,7 @@
     {
       "title": "AI for these tasks",
       "label": null,
-      "text": "We have found no controlled study of AI for report writing or parent communication by school teachers. Checking is work too: interviews with 57 teachers in Sweden and Australia, reported by the OECD, describe the hidden labour of reviewing and repairing AI drafts for administrative tasks (Selwyn, Ljungqvist & Sonesson 2025). That is why AI writes the template here, once: a template is checked once and reused, and no student's details go into AI. You add them afterwards, outside AI.",
+      "text": "We have found no controlled study of AI for report writing or parent communication by school teachers. Checking is work too: interviews with 57 teachers in Sweden and Australia, reported by the OECD, describe the hidden labor of reviewing and repairing AI drafts for administrative tasks (Selwyn, Ljungqvist & Sonesson 2025). That is why AI writes the template here, once: a template is checked once and reused, and no student's details go into AI. You add them afterward, outside AI.",
       "sources": [
         {"text": "OECD 2026, Digital Education Outlook 2026", "url": "https://www.oecd.org/en/publications/oecd-digital-education-outlook-2026_062a7394-en.html"},
         {"text": "Selwyn, Ljungqvist & Sonesson 2025, Learning, Media and Technology", "url": "https://doi.org/10.1080/17439884.2025.2537959"}

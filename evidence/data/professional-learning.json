@@ -1,7 +1,7 @@
 {
   "domain_id": "professional-learning",
   "domain_label": "Professional Learning",
-  "domain_description": "How teachers actually get better at the job — not training days that vanish on Monday morning. Coaching conversations, lesson study cycles, observation routines, structured inquiry, and PD design that respects what we know about adult learning. All interventions cross-referenced to peer-reviewed meta-analyses where one exists. We have curated the Manning catalogue here for relevance, leaving out internal QA tools and operational utilities that do not function as teaching interventions.",
+  "domain_description": "How teachers actually get better at the job — not training days that vanish on Monday morning. Coaching conversations, lesson study cycles, observation routines, structured inquiry, and PD design that respects what we know about adult learning. All interventions cross-referenced to peer-reviewed meta-analyses where one exists. We have curated the Manning catalog here for relevance, leaving out internal QA tools and operational utilities that do not function as teaching interventions.",
   "last_reviewed": "2026-10-27",
   "skills": [
     {
@@ -25,12 +25,12 @@
       "effect_d_journal": "Educational Evaluation and Policy Analysis",
       "effect_d_year": 2019,
       "implementation_cost": "medium",
-      "implementation_cost_rationale": "Designing mechanism-rich PD (per Sims, Fletcher-Wood et al. 2025's IMTP theory: Insight, Motivation, Techniques, Practice) requires the facilitator to understand cognitive- and behavioural-science principles, not just CPD buzzwords. No materials cost; the lift is on the person designing and running the PD. Sims's finding is that average PD has d=0.05 — well-designed PD has to do something different to land.",
+      "implementation_cost_rationale": "Designing mechanism-rich PD (per Sims, Fletcher-Wood et al. 2025's IMTP theory: Insight, Motivation, Techniques, Practice) requires the facilitator to understand cognitive- and behavioral-science principles, not just CPD buzzwords. No materials cost; the lift is on the person designing and running the PD. Sims's finding is that average PD has d=0.05 — well-designed PD has to do something different to land.",
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/professional-learning/professional-development-session-designer/SKILL.md",
       "verification_status": "verified-partial",
       "evidence_type": "indirect",
-      "evidence_note": "STEM professional development and curriculum programmes, effect on student achievement."
+      "evidence_note": "STEM professional development and curriculum programs, effect on student achievement."
     },
     {
       "id": "professional-learning/instructional-coaching-conversation-guide",
@@ -78,7 +78,7 @@
       "effect_d_journal": "Review of Educational Research",
       "effect_d_year": 2025,
       "implementation_cost": "high",
-      "implementation_cost_rationale": "Requires sustained time for the full cycle (planning, research lesson, observer debrief, refined re-teach), pairs or triads of teachers freed up together, and continuity across terms. The g=0.47 reflects teacher self-efficacy outcomes — the proximal target lesson study reliably moves. Be transparent about the distal evidence: Murphy, Weinhardt & Wyness 2021 (EEF trial, 181 English primary schools) found null on student attainment overall, with heterogeneous effects by school size. Lesson study delivers on teacher growth more reliably than on direct student outcomes.",
+      "implementation_cost_rationale": "Requires sustained time for the full cycle (planning, research lesson, observer debrief, refined re-teach), pairs or triads of teachers freed up together, and continuity across terms. The g=0.47 reflects teacher self-efficacy outcomes — the proximal target lesson study reliably moves. Be transparent about the distal evidence: Murphy, Weinhardt & Wyness 2021 (EEF trial, 181 English elementary schools) found null on student achievement overall, with heterogeneous effects by school size. Lesson study delivers on teacher growth more reliably than on direct student outcomes.",
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/professional-learning/lesson-study-cycle-designer/SKILL.md",
       "verification_status": "verified-partial",
@@ -116,7 +116,7 @@
       "id": "professional-learning/lesson-observation-protocol-designer",
       "manning_name": "lesson-observation-protocol-designer",
       "display_title": "Lesson Observation Protocol Designer",
-      "description": "Design observation protocols with subject-specific look-fors and a feedback structure that supports growth rather than judgement — paired observation, non-evaluative debrief, agreed next step. The observation is for the observed teacher's learning, not the observer's checklist.",
+      "description": "Design observation protocols with subject-specific look-fors and a feedback structure that supports growth rather than judgment — paired observation, non-evaluative debrief, agreed next step. The observation is for the observed teacher's learning, not the observer's checklist.",
       "tags": [
         "observation",
         "look-fors",
@@ -132,12 +132,12 @@
       "effect_d_journal": "Review of Educational Research",
       "effect_d_year": 2018,
       "implementation_cost": "medium",
-      "implementation_cost_rationale": "No materials cost. The lift is on developing genuinely useful look-fors (subject-specific, behavioural, not vague 'engagement'), a non-evaluative feedback structure, and protected time for paired observation and debrief. Less expensive than full instructional coaching (no external coach required) but the same boundary condition applies: Murphy, Weinhardt & Wyness's 2021 EEF trial (181 English primary schools) found that low-stakes peer observation with light protocols produced no measurable effect on student attainment. Quality of the protocol and the feedback conversation are what carry the d=0.49 — not observation alone.",
+      "implementation_cost_rationale": "No materials cost. The lift is on developing genuinely useful look-fors (subject-specific, behavioral, not vague 'engagement'), a non-evaluative feedback structure, and protected time for paired observation and debrief. Less expensive than full instructional coaching (no external coach required) but the same boundary condition applies: Murphy, Weinhardt & Wyness's 2021 EEF trial (181 English elementary schools) found that low-stakes peer observation with light protocols produced no measurable effect on student achievement. Quality of the protocol and the feedback conversation are what carry the d=0.49 — not observation alone.",
       "manning_label": "moderate",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/professional-learning/lesson-observation-protocol-designer/SKILL.md",
       "verification_status": "verified-partial",
       "evidence_type": "indirect",
-      "evidence_note": "Sustained instructional coaching programmes; the effect is on teachers' instruction (0.18 on student achievement). Peer observation protocols were not tested on their own."
+      "evidence_note": "Sustained instructional coaching programs; the effect is on teachers' instruction (0.18 on student achievement). Peer observation protocols were not tested on their own."
     },
     {
       "id": "professional-learning/pedagogical-content-knowledge-developer",
@@ -162,11 +162,11 @@
       "effect_d_journal": "AERA Open",
       "effect_d_year": 2025,
       "implementation_cost": "high",
-      "implementation_cost_rationale": "PCK is the most subject-specific form of teacher learning, which makes it expensive: subject-specialist PD facilitators (often hard to find at scale), sustained engagement, and a separate PD track per subject area. Lynch et al.'s d=0.52 is the proximal effect on teacher knowledge — the construct PCK directly grows. The downstream effect on student achievement is more modest: Lynch, Hill, Gonzalez & Pollard (2019) found d=0.21 for STEM PD and curriculum programmes. Hill, Rowan & Ball 2008 found teachers with stronger Mathematical Knowledge for Teaching produced student gains equivalent to 2–3 extra weeks of instruction per year. Evidence is strongest in STEM; PCK in language and social-science subjects is less well meta-analysed.",
+      "implementation_cost_rationale": "PCK is the most subject-specific form of teacher learning, which makes it expensive: subject-specialist PD facilitators (often hard to find at scale), sustained engagement, and a separate PD track per subject area. Lynch et al.'s d=0.52 is the proximal effect on teacher knowledge — the construct PCK directly grows. The downstream effect on student achievement is more modest: Lynch, Hill, Gonzalez & Pollard (2019) found d=0.21 for STEM PD and curriculum programs. Hill, Rowan & Ball 2008 found teachers with stronger Mathematical Knowledge for Teaching produced student gains equivalent to 2–3 extra weeks of instruction per year. Evidence is strongest in STEM; PCK in language and social-science subjects is less well meta-analyzed.",
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/professional-learning/pedagogical-content-knowledge-developer/SKILL.md",
       "verification_status": "verified-partial",
-      "evidence_note": "Effect on teachers' knowledge in maths and science professional development, mostly on measures made by the programme developers."
+      "evidence_note": "Effect on teachers' knowledge in math and science professional development, mostly on measures made by the program developers."
     },
     {
       "id": "professional-learning/reflective-practice-prompt-generator",
@@ -189,7 +189,7 @@
       "effect_d_journal": null,
       "effect_d_year": null,
       "implementation_cost": "low",
-      "implementation_cost_rationale": "Prompts themselves cost nothing — they can be distributed and used asynchronously. The honest evidence picture: Schön (1983) is foundational but reflective practice is rarely tested as a discrete intervention. Reflection appears embedded across broader PD packages (Täschner et al. 2025 teacher self-efficacy g=0.47 includes reflective elements) but no standalone meta-analysis isolates the prompt-driven reflection effect for teachers. Student-facing reflection meta-analyses exist (Guo 2022 metacognitive prompts, used in our SRL domain) but target a different population. Include this card because reflection is central to teacher PD tradition; mark it unverified because the standalone intervention is not meta-analysed.",
+      "implementation_cost_rationale": "Prompts themselves cost nothing — they can be distributed and used asynchronously. The honest evidence picture: Schön (1983) is foundational but reflective practice is rarely tested as a discrete intervention. Reflection appears embedded across broader PD packages (Täschner et al. 2025 teacher self-efficacy g=0.47 includes reflective elements) but no standalone meta-analysis isolates the prompt-driven reflection effect for teachers. Student-facing reflection meta-analyses exist (Guo 2022 metacognitive prompts, used in our SRL domain) but target a different population. Include this card because reflection is central to teacher PD tradition; mark it unverified because the standalone intervention is not meta-analyzed.",
       "manning_label": "moderate",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/professional-learning/reflective-practice-prompt-generator/SKILL.md",
       "verification_status": "unverified"

@@ -55,7 +55,7 @@
       ],
       "prompt_brief": "Show two correct methods for the same task, each written as a fictional student's working. The methods differ in the first or main step and reach the same correct answer. Choose a case C where one method is clearly the better choice.",
       "example": {
-        "subject": "Maths",
+        "subject": "Math",
         "grade": 8,
         "level": "easier",
         "task": "Solve 3(x + 2) = 15.",
@@ -130,7 +130,7 @@
         "only_a": "Light through the clear box. The seedlings are short with green seed leaves.",
         "both": "Water, warmth, a box over the dish, the same windowsill and the same seeds. Both dishes have sprouted.",
         "only_b": "Darkness under the light-proof box. The seedlings are tall and thin with pale yellow seed leaves.",
-        "rule": "The cress seeds sprouted in both dishes, so cress seeds do not need light to sprout: the seed uses its own stored food. Light matters afterwards, for the green leaves that make new food.",
+        "rule": "The cress seeds sprouted in both dishes, so cress seeds do not need light to sprout: the seed uses its own stored food. Light matters afterward, for the green leaves that make new food.",
         "case_c": "Dish C is set up like the other two, with damp cotton wool, but it is left in a dark cupboard. Will the seeds sprout, and what will the seedlings look like on Friday?",
         "case_c_answer": "Yes, they will sprout, because cress seeds do not need light to sprout. Without light the seedlings will be tall, thin and pale, like those under the light-proof box.",
         "probe": "The two dishes look very different. Why is \"light makes seeds sprout\" still the wrong conclusion?",
@@ -188,7 +188,7 @@
         "level": "harder",
         "task": "Two accounts of the first morning of a strike at a cotton mill in 1912. Both were written for this task.",
         "a_label": "Diary, 1912",
-        "a": "Mary Dent, mill worker, private diary, 4 May 1912: \"Went to the gate at six. Perhaps two hundred of us. Mr Hale, the owner, came out and said the mill would close if we did not go in. Nobody moved. Rain all afternoon.\" (Written for this task.)",
+        "a": "Mary Dent, mill worker, private diary, May 4, 1912: \"Went to the gate at six. Perhaps two hundred of us. Mr Hale, the owner, came out and said the mill would close if we did not go in. Nobody moved. Rain all afternoon.\" (Written for this task.)",
         "b_label": "Memoir, 1950",
         "b": "Mary Dent, memoir published in 1950: \"I shall never forget the morning a thousand of us stood at the gates in brilliant sunshine, and the owner fled before our courage.\" (Written for this task.)",
         "only_a": "Written the same day, in a private diary. Small, plain details: the time, the rain, about two hundred people.",
@@ -232,7 +232,7 @@
     {
       "claim": "Comparing correct and incorrect solutions",
       "label": "promising",
-      "text": "Comparing a correct and an incorrect example helped primary students learn decimals and reduced misconceptions more than comparing two correct examples (Durkin & Rittle-Johnson 2012), and incorrect examples supported conceptual understanding in algebra classes (Booth et al. 2013). Results have not replicated consistently.",
+      "text": "Comparing a correct and an incorrect example helped elementary students learn decimals and reduced misconceptions more than comparing two correct examples (Durkin & Rittle-Johnson 2012), and incorrect examples supported conceptual understanding in algebra classes (Booth et al. 2013). Results have not replicated consistently.",
       "sources": [
         {
           "text": "Durkin & Rittle-Johnson 2012, Learning and Instruction",
@@ -247,7 +247,7 @@
     {
       "claim": "Contrasting cases with one change",
       "label": "promising",
-      "text": "Analysing contrasting cases before a lecture helped college students notice what matters and learn more from the explanation that followed (Schwartz & Bransford 1998).",
+      "text": "Analyzing contrasting cases before a lecture helped college students notice what matters and learn more from the explanation that followed (Schwartz & Bransford 1998).",
       "sources": [
         {
           "text": "Schwartz & Bransford 1998, Cognition and Instruction",
@@ -279,7 +279,7 @@
     }
   ],
   "context": {
-    "text": "In a video study of eighth-grade maths lessons, teachers in Hong Kong and Japan used analogies as often as US teachers but supported them more, for example by keeping both cases visible at the same time and using gestures to show what to compare (Richland, Zur & Holyoak 2007). Side by Side builds those supports into the sheet.",
+    "text": "In a video study of eighth-grade math lessons, teachers in Hong Kong and Japan used analogies as often as US teachers but supported them more, for example by keeping both cases visible at the same time and using gestures to show what to compare (Richland, Zur & Holyoak 2007). Side by Side builds those supports into the sheet.",
     "sources": [
       {
         "text": "Richland, Zur & Holyoak 2007, Science",

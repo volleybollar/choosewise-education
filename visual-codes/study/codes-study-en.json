@@ -13,7 +13,7 @@
           "slug": "quizmate",
           "status": "works",
           "addition": "A quiz sheet with 8 questions and empty answer lines. Answer key in small print at the bottom.",
-          "description": "A quiz sheet with empty answer lines. In maths it drew the triangles to solve.",
+          "description": "A quiz sheet with empty answer lines. In math it drew the triangles to solve.",
           "uses": ["print"],
           "subject": "the Pythagorean theorem",
           "note": "Tested in three subjects — the answer key was right every time.",
@@ -49,7 +49,7 @@
           "description": "A diagram with numbered, empty labels to fill in.",
           "uses": ["print", "wall"],
           "subject": "photosynthesis",
-          "note": "Clean on photosynthesis. In history the key named a painting from 1830 as a scene from 1789, and in maths the grid squares did not match the triangle.",
+          "note": "Clean on photosynthesis. In history the key named a painting from 1830 as a scene from 1789, and in math the grid squares did not match the triangle.",
           "source": "fotosyntes/labeltheimage-tillagg.png"
         },
         {
@@ -60,7 +60,7 @@
           "description": "Sentences with gaps to fill in, numbered against a key.",
           "uses": ["print"],
           "subject": "photosynthesis",
-          "note": "Two answers are missing from this key. In maths the model also blanked out the numbers the student needed, so the tasks could not be solved.",
+          "note": "Two answers are missing from this key. In math the model also blanked out the numbers the student needed, so the tasks could not be solved.",
           "source": "fotosyntes/clozecards-tillagg-v3.png"
         },
         {
@@ -71,7 +71,7 @@
           "description": "Multiple-choice questions, options A–D, no answer marked.",
           "uses": ["print", "digital"],
           "subject": "the French Revolution",
-          "note": "Work through every question before you trust the key: in maths it was wrong on two of five questions, and one question had two right answers. Note the typo in question 4.",
+          "note": "Work through every question before you trust the key: in math it was wrong on two of five questions, and one question had two right answers. Note the typo in question 4.",
           "source": "historia/mcq-tillagg-final.png"
         },
         {
@@ -82,7 +82,7 @@
           "description": "A mixed list and empty columns. The student sorts each item into a category.",
           "uses": ["print"],
           "subject": "the French Revolution",
-          "note": "The categories can be vague. In maths the key sorted false equations such as 2² + 3² = 4² as worked examples.",
+          "note": "The categories can be vague. In math the key sorted false equations such as 2² + 3² = 4² as worked examples.",
           "source": "historia/sortinggame-tillagg-final.png"
         }
       ]
@@ -121,7 +121,7 @@
       "id": "see-the-whole",
       "part": 2,
       "title": "See the whole topic",
-      "intro": "One page that holds the whole topic. Good for the wall, for revision — and as the thing to test yourself against.",
+      "intro": "One page that holds the whole topic. Good for the wall, for review — and as the thing to test yourself against.",
       "codes": [
         {
           "code": "/cheatsheet",
@@ -231,7 +231,7 @@
           "code": "/flowchart",
           "slug": "flowchart",
           "status": "works",
-          "description": "A method as decisions and steps. In maths: which side are you looking for?",
+          "description": "A method as decisions and steps. In math: which side are you looking for?",
           "active": "Solve a problem by following the chart, step by step.",
           "uses": ["wall", "digital"],
           "subject": "the Pythagorean theorem",
