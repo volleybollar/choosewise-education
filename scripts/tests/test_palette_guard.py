@@ -205,8 +205,8 @@ def test_no_forbidden_font_families_declared():
 # nedan), och den enda anledningen FONT_FAMILY_PATTERN inte gör det är
 # kravet på ett föregående "font-family:"/"font-family=".
 REAL_PROSE_FALSE_POSITIVE = (
-    "Sans-serif (e.g. Helvetica, Inter, Arial) is usually perceived as "
-    "easier to read from a distance; serif (e.g. Garamond, Fraunces, "
+    "Sans-serif (e.g., Helvetica, Inter, Arial) is usually perceived as "
+    "easier to read from a distance; serif (e.g., Garamond, Fraunces, "
     "Times) can feel heavier but adds character. Pick one family and "
     "stick with it."
 )
@@ -228,7 +228,7 @@ def test_font_family_pattern_ignores_prose():
         "Evidence you can interrogate in your own chatbot."
     )
     assert not FONT_FAMILY_PATTERN.search(
-        "An internationally recognised typeface."
+        "An internationally recognized typeface."
     )
     assert FONT_FAMILY_PATTERN.search('font-family: "Fraunces", Georgia, serif;')
     assert FONT_FAMILY_PATTERN.search("font-family='Work Sans', sans-serif")

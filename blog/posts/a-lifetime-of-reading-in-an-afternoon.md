@@ -26,7 +26,7 @@ Fed one book at a time, the result looks like this:
   <figcaption>Same books, same scale. The AI bars are 0.02 per cent as long as the human one.</figcaption>
 </figure>
 
-To keep the comparison honest, I am comparing actual reading time with processing time, not fifty calendar years with an afternoon. So: 18,250 hours for the human reader against about 4 hours for the AI. That is still a factor of around 5,000. If the human's reading were a 100-metre running track, the AI would be finished after two centimetres.
+To keep the comparison honest, I am comparing actual reading time with processing time, not fifty calendar years with an afternoon. So: 18,250 hours for the human reader against about 4 hours for the AI. That is still a factor of around 5,000. If the human's reading were a 100-meter running track, the AI would be finished after two centimetres.
 
 ## Reading on its own is worth nothing
 
@@ -41,8 +41,8 @@ That adds two things. The first is thinking time, which I have set at 10 extra s
 
 Reading plus a structured analysis of all 3,650 books comes to:
 
-- **GPT-6 Astra:** about 41 hours, i.e. under two days
-- **GPT-6 Luna:** about 26 hours, i.e. just over a day
+- **GPT-6 Astra:** about 41 hours, i.e., under two days
+- **GPT-6 Luna:** about 26 hours, i.e., just over a day
 
 Note one counter-intuitive detail: the expensive model is the slower one here, because it writes at half the speed. Higher capability does not automatically mean higher speed. It may well mean a better analysis, but that is a separate question.
 
@@ -50,7 +50,7 @@ Fifty years of reading, with an analysis of every book, in one to two days.
 
 ## Cost and pace: the part that should make us stop
 
-At OpenAI's list prices ($10 per million input tokens for Astra, $0.10 for Luna), reading and analysing all 3,650 books costs around $4,000 with Astra and around $40 with Luna.
+At OpenAI's list prices ($10 per million input tokens for Astra, $0.10 for Luna), reading and analyzing all 3,650 books costs around $4,000 with Astra and around $40 with Luna.
 
 Forty dollars.
 
@@ -69,13 +69,13 @@ That is what exponential development looks like in practice. Not a slightly bett
 
 There is a fair objection here. The AI has not experienced 3,650 books. It has not been moved by them, and it does not carry fifty years of reading with it the way a person does. Each book is processed separately, and drawing conclusions across all of them requires further steps.
 
-All true. But it is not my point. My point is the capacity: the sheer volume of information that can now be processed, analysed and summarised, quickly and cheaply. And the question that every school leader, education authority and ministry should be asking is where in education that capacity could create real value.
+All true. But it is not my point. My point is the capacity: the sheer volume of information that can now be processed, analyzed and summarized, quickly and cheaply. And the question that every school leader, education authority and ministry should be asking is where in education that capacity could create real value.
 
 ## Where it gets interesting for schools
 
 Here is one idea I keep coming back to.
 
-A teacher who stays in the profession for 40 years teaches roughly 30,000 lessons. That is an approximate figure: in Sweden a full-time teacher's starting point is around 18.5 hours of teaching a week, many lower-secondary teachers teach more than that, and lesson length varies with subject and with the age of the pupils. Whether the true figure is 10 per cent higher or lower makes no real difference, as the reasoning holds either way. Everything that teacher learns about what works (which explanations land, which tasks lift which pupils, which approaches quietly fail) comes from that one sample. A large sample by human standards. A tiny one by the standards of a school system.
+A teacher who stays in the profession for 40 years teaches roughly 30,000 lessons. That is an approximate figure: in Sweden a full-time teacher's starting point is around 18.5 hours of teaching a week, many lower-secondary teachers teach more than that, and lesson length varies with subject and with the age of the students. Whether the true figure is 10 per cent higher or lower makes no real difference, as the reasoning holds either way. Everything that teacher learns about what works (which explanations land, which tasks lift which students, which approaches quietly fail) comes from that one sample. A large sample by human standards. A tiny one by the standards of a school system.
 
 In Sweden, with around 141,000 full-time teaching posts (2024/25), far more lessons than that are taught every ordinary school morning.
 
@@ -86,7 +86,7 @@ In Sweden, with around 141,000 full-time teaching posts (2024/25), far more less
 
 Today almost all of that experience disappears when the bell rings. The knowledge that does reach teachers systematically comes through research: trials, evaluations and meta-analyses that take years to produce and even longer to reach the classroom (and often arrive in a form that is hard to turn into Monday's lesson).
 
-Now imagine that we broke teaching down into its components and continuously collected data on which ways of teaching lead to which learning, for which pupils. That data could be analysed at the scale we have just seen, compiled into something a teacher can actually use, and sent out to every teacher in the country.
+Now imagine that we broke teaching down into its components and continuously collected data on which ways of teaching lead to which learning, for which students. That data could be analyzed at the scale we have just seen, compiled into something a teacher can actually use, and sent out to every teacher in the country.
 
 A newly qualified teacher would then start their career with a knowledge bank weightier than anything a single teacher could build up over a whole working life.
 
@@ -96,14 +96,14 @@ I believe that could improve a country's school system more than anything else w
 
 There are hard problems to solve along the way, and I have no wish to play them down:
 
-- **Data:** how do we collect, store and protect data about pupils and teachers in a way that is lawful, secure and trusted?
+- **Data:** how do we collect, store and protect data about students and teachers in a way that is lawful, secure and trusted?
 - **Breaking down teaching:** what are the meaningful units of a lesson, and how do we capture them without reducing teaching to a checklist?
-- **Linking teaching to learning:** how do we connect what happened in the classroom to what pupils actually learned, not just what they scored on the next test?
+- **Linking teaching to learning:** how do we connect what happened in the classroom to what students actually learned, not just what they scored on the next test?
 - **Trust:** how do we build this as professional support for teachers rather than a surveillance system?
 
 None of these is trivial. But they are problems to investigate, not reasons to stand still. If we never begin to explore what this new capacity makes possible, we will never get there.
 
-The books are only an illustration. There are surely many more places in education where this kind of capacity could add real value for teachers and for pupils' learning.
+The books are only an illustration. There are surely many more places in education where this kind of capacity could add real value for teachers and for students' learning.
 
 Where would you start? What do you think?
 

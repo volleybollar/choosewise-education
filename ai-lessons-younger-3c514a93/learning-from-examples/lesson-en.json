@@ -128,8 +128,8 @@
   "language_swap": "Each card has one English word under a picture. Say the words in your class's language as you hand out pages 1 and 2, or write the translations on the cards before you cut them; do the same for the new cards on page 3. On page 4, write Land, Water and Air and the rule frame in your class's language, and say the closing question aloud or write it on the board.",
   "age_note": "If students mention apps or chatbots they use at home, most of them have a minimum age of 13 on a personal account.",
   "background": [
-    "Many AI systems are built from examples rather than from rules people write. To build a system that recognises vehicles in photos, people collect thousands of photos, label each one (car, boat, plane) and let a computer find patterns that separate the labels. The collection is called a dataset. The patterns work like the system's rules, although nobody writes them down.",
-    "What the system can do depends on the dataset. If trains are missing, the system has no train examples and will put a train in some other group. If a banana is labelled as a vehicle, that mistake becomes part of the patterns too. Checking a dataset for gaps and errors is ordinary work in AI, and people do it: nothing in the computer can tell that a label is wrong.",
+    "Many AI systems are built from examples rather than from rules people write. To build a system that recognizes vehicles in photos, people collect thousands of photos, label each one (car, boat, plane) and let a computer find patterns that separate the labels. The collection is called a dataset. The patterns work like the system's rules, although nobody writes them down.",
+    "What the system can do depends on the dataset. If trains are missing, the system has no train examples and will put a train in some other group. If a banana is labeled as a vehicle, that mistake becomes part of the patterns too. Checking a dataset for gaps and errors is ordinary work in AI, and people do it: nothing in the computer can tell that a label is wrong.",
     "A dataset that leaves out important examples, or has far more of one kind than another, is often called biased. The result is a system that works well for what it had many examples of and badly for the rest. Lesson 3 takes this a step further: what happens when the missing examples are people?",
     "Students' rules, such as \"it has wheels\", behave like the patterns a learning system finds: they work on the examples they came from and fail on new cases, such as a sleigh or a hovercraft. Real systems are tested on examples that were kept out of the training for exactly this reason. When they fail, people add more varied examples and test again; the work is never quite finished.",
     "The original activity uses about 70 picture cards over several lessons. This version uses 20 cards plus six new ones so that it fits 40 minutes, and the set is incomplete on purpose so that students find the gaps themselves."
@@ -145,11 +145,11 @@
       "url": "https://cdn.iste.org/www-root/Libraries/Documents%20%26%20Files/Artificial%20Intelligence/AIGDK5_1120.pdf"
     },
     {
-      "text": "Licence of the original: Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "text": "License of the original: Creative Commons Attribution 4.0 International (CC BY 4.0)",
       "url": "https://creativecommons.org/licenses/by/4.0/"
     },
     {
-      "text": "Card pictures: Tabler Icons (MIT licence)",
+      "text": "Card pictures: Tabler Icons (MIT license)",
       "url": "https://tabler.io/icons"
     }
   ],

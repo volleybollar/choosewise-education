@@ -196,10 +196,10 @@ P11 | en | Help improve our AI models | aktiv
 P11 | en | Privacy Settings | aktiv
 P11 | en | may be used for model training by default | borttaget
 P12 | en | simpler than ChatGPT's custom GPTs | borttaget
-P13 | en | 1 August 2024 | aktiv
-P13 | en | 2 August 2026 | aktiv
-P13 | en | 2 December 2027 | aktiv
-P13 | en | 2 February 2025 | aktiv
+P13 | en | August 1, 2024 | aktiv
+P13 | en | August 2, 2026 | aktiv
+P13 | en | December 2, 2027 | aktiv
+P13 | en | February 2, 2025 | aktiv
 P13 | en | Transparency risk | aktiv
 P13 | en | Minimal or no risk | aktiv
 P13 | en | phases in through 2026 and beyond | borttaget
@@ -226,7 +226,7 @@ P22 | en | extended thinking | borttaget
 # P13: ingressens självmotsägelse stängd i slutfixrundan — den pensionerade
 # satsen står kvar som `borttaget`, den nya som `aktiv`.
 P13 | en | One duty is already in force | borttaget
-P13 | en | The transparency obligations have applied since the Act itself became applicable on 2 August 2026 | aktiv
+P13 | en | The transparency obligations have applied since the Act itself became applicable on August 2, 2026 | aktiv
 # P23/P24: `aktiv`-raderna nedan vaktar den RÄTTADE cellen i sin helhet —
 # återinförs kvantifikatorn bryts strängen. Sedan förbudsvakten finns bevakas
 # kvantifikatorn dessutom direkt av `borttaget`-raden under varje par.

@@ -31,7 +31,7 @@
   var FORMAT_HEAD = 'Reply in plain text, no tables, with exactly these {count} parts:';
   var FORMAT_BEFORE_SECOND = [
     'CRITERIA: the criteria numbered, in words a Grade {grade} student understands.',
-    'FOR STUDENTS: the three samples labelled Sample A, Sample B and Sample C, in mixed order so that A is not the weakest, with no levels or comments. This part is handed out as it is.',
+    'FOR STUDENTS: the three samples labeled Sample A, Sample B and Sample C, in mixed order so that A is not the weakest, with no levels or comments. This part is handed out as it is.',
     'TEACHER KEY: for each sample, its level (weakest, middle or strongest), one or two lines on what it does and does not do against the criteria, and ONE LEVEL UP: the one change that would lift it a level. For the strongest, say what would make it even better.'
   ];
   var FORMAT_SECOND = 'SECOND STRONG ANSWER: another strong answer that meets all the criteria in a clearly different way, so that students see there is more than one way to do it well.';

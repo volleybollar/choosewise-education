@@ -23,21 +23,22 @@ _SPEC = importlib.util.spec_from_file_location(
 # omfångas. Töms och fylls om i varje ny runda — aldrig radvis tillägg,
 # för en lista som bara växer slutar vakta något.
 RECAPTURED_THIS_ROUND = [
-    # Fixvågen 2026-10-15, educators-rundan: helgranskningens ett Critical
-    # och åtta Important lagades i en vända, och fem av rättelserna står i
-    # printytans prosa (C1 — UNESCO/OECD-attributionen struken på sidorna
-    # 15 och 20; I2 — visibility gap-rubriken rättad s15; I1 —
-    # Grönlund-citatet märkt som översättning s14; I7 — GDPR-punkten
-    # omskriven utan produktnamn s12; M7 — ellipsen i OECD-citatet s4).
-    # Sidantalet står kvar på 22 och ingen avdelningssida har flyttat.
-    # Listan är TÖMD på Task 14:s post och fylld med EN — samma post, men
-    # av ett nytt skäl: en lista som bara växer slutar vakta något. Bara
-    # `ai-for-students-en.pdf` omfångas; den svenska filen
-    # (`ai-for-elever-sv.pdf`) kopierades undan före omrenderingen och
-    # återställdes efteråt, och är verifierat byte-identisk med
-    # bascommiten (spec §1, vaktat av test_guide_delivery.py:s
-    # `untouched`-rader).
+    # Amerikansk engelska 2026-12-02: alla engelska guide-PDF:er fick ny text
+    # (stavning, skolord, datum, komma efter e.g.) och omfångades med
+    # capture_guide_baseline.py --force --only. Listan är TÖMD på förra
+    # rundans post och fylld med den här rundans elva. De svenska PDF:erna
+    # byggdes om men återställdes ur main och är orörda.
     "_unpublished/assets/pdfs/guides/ai-for-students-en.pdf",
+    "_unpublished/assets/pdfs/guides/apple-intelligence-guide-en.pdf",
+    "_unpublished/assets/pdfs/guides/apple-intelligence-quick-start-en.pdf",
+    "_unpublished/assets/pdfs/guides/copilot-guide-en.pdf",
+    "_unpublished/assets/pdfs/guides/copilot-quick-start-en.pdf",
+    "_unpublished/assets/pdfs/guides/gemini-notebook-guide-en.pdf",
+    "_unpublished/assets/pdfs/guides/gemini-notebook-quick-start-en.pdf",
+    "assets/pdfs/guides/claude-guide-en.pdf",
+    "assets/pdfs/guides/claude-quick-start-en.pdf",
+    "assets/pdfs/presentation-skills-guide-en.pdf",
+    "assets/pdfs/presentation-skills-summary-en.pdf",
 ]
 
 

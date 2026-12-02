@@ -45,7 +45,7 @@ FIELDS_LINE = "Builder fields. All three: Subject, Grade, What is the lesson abo
 # Promptkortets tre rader som i byggaren sätts ihop av variabler. Testet
 # jämför de fasta delarna (utanför {klammer}) med assets/js/thinking-profile.js.
 OPENING = (
-    "You are helping a Grade {grade} {subject} teacher plan a {weeks}-week unit so that students practise one kind of thinking "
+    "You are helping a Grade {grade} {subject} teacher plan a {weeks}-week unit so that students practice one kind of thinking "
     "all the way through it, instead of handing their thinking to AI. Students do the tasks on paper, without AI. "
     "After each task they mark which step of a four-step ladder their answer reached. "
     "The ladder is for students' own self-check. It is never graded."

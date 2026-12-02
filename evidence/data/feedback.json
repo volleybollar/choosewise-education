@@ -105,7 +105,7 @@
       "id": "curriculum-assessment/gap-analysis-from-student-work",
       "manning_name": "gap-analysis-from-student-work",
       "display_title": "Gap Analysis from Student Work",
-      "description": "Analyse a set of student work for systematic gaps in understanding — patterns, not one-off errors — then translate the patterns into specific next-step teaching moves.",
+      "description": "Analyze a set of student work for systematic gaps in understanding — patterns, not one-off errors — then translate the patterns into specific next-step teaching moves.",
       "tags": ["gap-analysis", "diagnostic", "formative-assessment", "data-based-instruction", "responsive-teaching"],
       "effect_months": null,
       "effect_months_source": null,
@@ -141,7 +141,7 @@
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/self-regulated-learning/error-analysis-protocol/SKILL.md",
       "verification_status": "partial",
       "evidence_type": "indirect",
-      "evidence_note": "Prompts that make students explain to themselves, not error analysis. In maths, studying incorrect worked examples gave smaller effects than correct ones (Barbieri et al. 2023)."
+      "evidence_note": "Prompts that make students explain to themselves, not error analysis. In math, studying incorrect worked examples gave smaller effects than correct ones (Barbieri et al. 2023)."
     },
     {
       "id": "curriculum-assessment/learning-progression-builder",

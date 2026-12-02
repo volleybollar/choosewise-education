@@ -107,7 +107,7 @@
     <!-- 1.1 Hardware + language -->
     <h3 id="p1-hardware">Which devices run Apple Intelligence</h3>
     <p>As of October 2026, Apple Intelligence runs on a narrow slice of the Apple hardware you are likely to meet in a school. On iPad, you need an <strong>M1 chip or later</strong> — so an iPad Pro from 2021 onwards, or an iPad Air from 2022 onwards, or any recent iPad mini with Apple-silicon. On Mac, any machine with Apple-silicon (M1 or later) will run it. On iPhone, only iPhone 16 models or later, iPhone 15 Pro, iPhone 15 Pro Max, and iPhone Air are supported. The standard iPhone 15 is not.</p>
-    <p>The practical point for most school iPad fleets: the iPads most commonly found in one-to-one device programmes — the 9th and 10th generation standard iPads, and the older iPad Air with A-series chips — <strong>do not run Apple Intelligence</strong>. I say that at the front of this guide rather than in a footnote. If your fleet is in that group, this material is useful for policy and planning, but not something you can hand to staff to try this afternoon.</p>
+    <p>The practical point for most school iPad fleets: the iPads most commonly found in one-to-one device programs — the 9th and 10th generation standard iPads, and the older iPad Air with A-series chips — <strong>do not run Apple Intelligence</strong>. I say that at the front of this guide rather than in a footnote. If your fleet is in that group, this material is useful for policy and planning, but not something you can hand to staff to try this afternoon.</p>
     <p>Language support has expanded steadily since launch, with English available first and other languages added over time. Because Apple adds languages and regional features on a rolling basis, verify the current state on your own device — for the language you teach in — rather than trusting a document that is already a few months old. The simplest check: open <strong>Settings → Apple Intelligence &amp; Siri</strong>. If that menu item appears at all, your device is compatible and you can see which languages are currently available to you.</p>
 
     <!-- 1.2 First setup -->
@@ -118,7 +118,7 @@
       <li>Tap <strong>Apple Intelligence &amp; Siri</strong>.</li>
       <li>Toggle <strong>Apple Intelligence</strong> on and confirm.</li>
       <li>Leave the iPad connected to WiFi and power while the model downloads.</li>
-      <li>When "Preparing" disappears, Writing Tools is live. Siri AI is not, on an EU iPad — Apple blocks it there. And Mail categorisation is a separate matter: Apple's own documentation never ties it to Apple Intelligence at all. Part 2 takes up both.</li>
+      <li>When "Preparing" disappears, Writing Tools is live. Siri AI is not, on an EU iPad — Apple blocks it there. And Mail categorization is a separate matter: Apple's own documentation never ties it to Apple Intelligence at all. Part 2 takes up both.</li>
     </ol>
     <p>On Mac, the path is the same under <strong>System Settings → Apple Intelligence &amp; Siri</strong>, and you need <strong>up to 8 GB</strong> of free disk space on most supported Macs, or <strong>up to 14 GB</strong> on Mac models with M3 or later and at least 12 GB of unified memory. On iPhone, the path is identical to iPad: <strong>up to 8 GB</strong> on most models, or <strong>up to 14 GB</strong> on iPhone 17 Pro, iPhone 17 Pro Max, and iPhone Air. You do not need to sign into anything new: Apple Intelligence runs under the Apple Account you are already using on the device.</p>
     <p>One honest caveat before you proceed. The feature appears in Settings on any compatible device, but <strong>some sub-features are gated by region or by age</strong> — ChatGPT integration, for example, requires the user to be at least 13 (or the minimum age set by their own country) and sits behind a separate opt-in. The guide returns to these limits in Part 3, where they matter for school policy.</p>
@@ -134,23 +134,23 @@
       <p class="explainer-box__title">The distinction that matters</p>
       <p>Apple talks about Apple Intelligence as an "on-device" product, and for most of what you will do in a classroom that description is accurate. But not for all of it. There are three distinct places your request can be processed, and knowing which one is in play for a given task is the difference between an informed user and one who is trusting a slogan. One clarification before the three: Apple has said Siri AI is built "in collaboration with Google and its Gemini models" — Apple does not say where that partnership sits, and the most likely reading is that it runs through the first two tiers below rather than as a fourth path alongside them.</p>
 
-      <p><strong>1. On-device processing.</strong> The majority of everyday Apple Intelligence operations run entirely on the iPad, Mac, or iPhone in front of you. Most Writing Tools actions — rewrite, proofread, shorten — fall here, as do basic Siri requests and Notification summaries. Nothing leaves the device for these. Mail categorisation is usually assumed to run the same way, but Apple's own documentation doesn't say where it's processed — see Part 2. No request, no input, no output touches Apple's servers or anyone else's for the operations confirmed above. For the kind of quick parent-email rewrite a teacher does ten times a week, this is almost always what happens.</p>
+      <p><strong>1. On-device processing.</strong> The majority of everyday Apple Intelligence operations run entirely on the iPad, Mac, or iPhone in front of you. Most Writing Tools actions — rewrite, proofread, shorten — fall here, as do basic Siri requests and Notification summaries. Nothing leaves the device for these. Mail categorization is usually assumed to run the same way, but Apple's own documentation doesn't say where it's processed — see Part 2. No request, no input, no output touches Apple's servers or anyone else's for the operations confirmed above. For the kind of quick parent-email rewrite a teacher does ten times a week, this is almost always what happens.</p>
 
       <p><strong>2. Private Cloud Compute (PCC).</strong> When a request exceeds what the on-device model can handle — a long summary, a complex Writing Tools operation, Image Wand generation — the system reaches for a more capable model running on Apple-controlled servers. Apple's published architecture for PCC has several distinctive properties: the request is encrypted end-to-end from your device to a PCC node; the servers run a <strong>published, auditable software image</strong>; the server discards the request data after returning its response, a property Apple calls <em>stateless computation</em>; and Apple publishes the server binary so independent security researchers can verify that what runs in production matches what was described. The full technical whitepaper sits at <em>security.apple.com</em>.</p>
 
-      <p><strong>3. ChatGPT integration.</strong> This is a separate, opt-in path, and — unlike the Google partnership behind Siri described above — it is the one external provider Apple documents as something a user actually chooses to turn on. When a user enables it, specific requests can be forwarded to OpenAI's servers. Apple anonymises the request in transit, but <strong>OpenAI receives the actual content of what was sent</strong>. This is a fundamentally different privacy model from the first two tiers and it deserves its own treatment; Part 3 returns to it in detail.</p>
+      <p><strong>3. ChatGPT integration.</strong> This is a separate, opt-in path, and — unlike the Google partnership behind Siri described above — it is the one external provider Apple documents as something a user actually chooses to turn on. When a user enables it, specific requests can be forwarded to OpenAI's servers. Apple anonymizes the request in transit, but <strong>OpenAI receives the actual content of what was sent</strong>. This is a fundamentally different privacy model from the first two tiers and it deserves its own treatment; Part 3 returns to it in detail.</p>
 
       <p>Two qualifications belong here. First, PCC does have stronger architectural guarantees than a typical SaaS API call — the auditability story is real and it is unusual in the industry. Second, "Apple cannot inspect your request" is nevertheless a <strong>trust assertion</strong> that depends on Apple's implementation matching what they have published. The audit story is what makes that trust somewhat verifiable rather than purely reputational, but it is not the same as the data never leaving the device.</p>
 
-      <p>A useful rule of thumb: a quick rewrite of a two-sentence parent email almost certainly stays on the iPad. Asking Apple Intelligence to summarise a ten-page PDF almost certainly invokes Private Cloud Compute. Anything that touches ChatGPT is clearly signalled in the interface and requires an explicit tap.</p>
+      <p>A useful rule of thumb: a quick rewrite of a two-sentence parent email almost certainly stays on the iPad. Asking Apple Intelligence to summarize a ten-page PDF almost certainly invokes Private Cloud Compute. Anything that touches ChatGPT is clearly signaled in the interface and requires an explicit tap.</p>
     </div>
 
     <!-- 1.4 Värt att veta -->
     <aside class="sidenote">
       <p class="sidenote__title">Worth knowing (but outside this guide's scope)</p>
-      <p>Three features get a lot of attention in Apple's marketing but sit outside the pedagogical core of this guide. Mentioning them briefly so you can answer the inevitable staffroom questions.</p>
+      <p>Three features get a lot of attention in Apple's marketing but sit outside the pedagogical core of this guide. Mentioning them briefly so you can answer the inevitable questions from colleagues.</p>
       <p><strong>Image Playground</strong> generates images from a text description. The original three named styles are gone from Apple's own description: the current style picker shows examples such as Any Style and Illustration, lets you describe a style in free text, and adds ChatGPT as a style choice of its own inside the app. Apple's native styles still go through Private Cloud Compute. Classroom relevance is narrow — students mostly explore it on their own, and it's a weaker fit for teacher-prepared materials than dedicated image tools.</p>
-      <p><strong>Genmoji</strong> creates custom emoji from a short text description, also via PCC. Low day-to-day classroom utility, though some teachers use them as personalised stickers in feedback.</p>
+      <p><strong>Genmoji</strong> creates custom emoji from a short text description, also via PCC. Low day-to-day classroom utility, though some teachers use them as personalized stickers in feedback.</p>
       <p><strong>Clean Up</strong> in the Photos app removes unwanted objects from a photograph. This is genuinely practical for tidying classroom photos before sharing them with parents, and most Clean Up operations run on-device.</p>
       <p>The privacy profile of all three is the same as the analysis above: on-device where possible, PCC where the task demands more capacity, never ChatGPT unless the user explicitly invokes it.</p>
     </aside>
@@ -176,7 +176,7 @@
     <!-- 2.1 Writing Tools -->
     <article class="feature-card" id="p2-writing-tools">
       <h3>1. Writing Tools</h3>
-      <p class="feature-card__what">Writing Tools is the built-in rewrite, proofread, and summarise surface that appears wherever you can edit text on iPadOS — Mail, Notes, Pages, Safari text boxes, the Classroom app's messaging panel. It is not a separate app to open; it is a menu option that appears when you select text.</p>
+      <p class="feature-card__what">Writing Tools is the built-in rewrite, proofread, and summarize surface that appears wherever you can edit text on iPadOS — Mail, Notes, Pages, Safari text boxes, the Classroom app's messaging panel. It is not a separate app to open; it is a menu option that appears when you select text.</p>
 
       <div class="processing-callout">
         <p class="processing-callout__title">EU status unclear</p>
@@ -194,14 +194,14 @@
 
       <div class="processing-callout">
         <p class="processing-callout__title">Where it runs</p>
-        <p>Short operations — rewrite, proofread, brief summarise — run on-device. Longer summaries across multi-page documents invoke Private Cloud Compute. Nothing is sent to ChatGPT unless you explicitly choose the "Compose with ChatGPT" option in the menu.</p>
+        <p>Short operations — rewrite, proofread, brief summarize — run on-device. Longer summaries across multi-page documents invoke Private Cloud Compute. Nothing is sent to ChatGPT unless you explicitly choose the "Compose with ChatGPT" option in the menu.</p>
       </div>
 
       <h4>How to start</h4>
       <ol class="steps">
         <li>Select any text in any editable field on your iPad.</li>
         <li>Tap <strong>Writing Tools</strong> in the callout menu that appears above the selection.</li>
-        <li>Choose an action — Proofread, Rewrite, Friendly, Professional, Concise, Summarise, or Key Points.</li>
+        <li>Choose an action — Proofread, Rewrite, Friendly, Professional, Concise, Summarize, or Key Points.</li>
         <li>First use will ask you to confirm Apple Intelligence is enabled; after that it is a two-tap operation.</li>
       </ol>
 
@@ -220,7 +220,7 @@
 
       <h4>Classroom examples</h4>
       <ul class="example-list">
-        <li><strong>Context-aware scheduling:</strong> "Move the Year 9 parent meeting to next Thursday and email the parents." Siri updates Calendar and drafts the Mail message in one step.</li>
+        <li><strong>Context-aware scheduling:</strong> "Move the Grade 9 parent meeting to next Thursday and email the parents." Siri updates Calendar and drafts the Mail message in one step.</li>
         <li><strong>Cross-app retrieval:</strong> "Find the lesson plan I wrote about photosynthesis last term." Pulls the Notes document without you hunting through folders or searching manually.</li>
         <li><strong>Quick definitions in class:</strong> Ask a technical question mid-lesson; the answer arrives without you leaving your lesson slides or breaking the flow for students.</li>
         <li><strong>Morning briefing:</strong> "What meetings do I have today and are there any unread parent emails?" Returns both in one response, so the first five minutes of the day become a triage rather than a scramble.</li>
@@ -245,7 +245,7 @@
 
     <!-- 2.3 Mail categorisation + Priority -->
     <article class="feature-card" id="p2-mail">
-      <h3>3. Mail categorisation and Priority</h3>
+      <h3>3. Mail categorization and Priority</h3>
       <p class="feature-card__what">Apple Mail now sorts incoming messages into four categories — Primary, Transactions, Updates, and Promotions — and surfaces time-sensitive Primary messages at the top as Priority Mail. For a teacher with a flooded inbox after a field-trip announcement, the effect is immediate.</p>
 
       <h4>Classroom examples</h4>
@@ -259,14 +259,14 @@
 
       <div class="processing-callout">
         <p class="processing-callout__title">Where it runs</p>
-        <p>Apple doesn't document where this categorisation actually runs, and its support page never ties the feature to Apple Intelligence at all — the only caveat Apple states is that it "is not available in all countries or regions." Treat the processing location as unconfirmed rather than assuming it never leaves the device.</p>
+        <p>Apple doesn't document where this categorization actually runs, and its support page never ties the feature to Apple Intelligence at all — the only caveat Apple states is that it "is not available in all countries or regions." Treat the processing location as unconfirmed rather than assuming it never leaves the device.</p>
       </div>
 
       <h4>How to start</h4>
       <ol class="steps">
         <li>Open the <strong>Mail</strong> app on your iPad.</li>
         <li>Tap the category name at the top of the inbox (it defaults to "Primary") to browse other categories.</li>
-        <li>Categorisation isn't a Settings toggle — open an inbox in <strong>Mail</strong>, tap the icon at the top of the screen, and choose <strong>List View</strong> to turn it off entirely.</li>
+        <li>Categorization isn't a Settings toggle — open an inbox in <strong>Mail</strong>, tap the icon at the top of the screen, and choose <strong>List View</strong> to turn it off entirely.</li>
       </ol>
     </article>
 
@@ -278,8 +278,8 @@
       <h4>Classroom examples</h4>
       <ul class="example-list">
         <li><strong>Dawn catch-up:</strong> Open the iPad and see "5 messages from parents about tomorrow's trip" instead of five separate lines all demanding attention at once.</li>
-        <li><strong>After-assembly sweep:</strong> A run of Teams messages from the department gets summarised as "Three updates about Year 10 assessment dates" — enough to know whether you need to read now or at lunch.</li>
-        <li><strong>Weekend boundary:</strong> Monday-morning opening reveals "12 notifications, including 2 from the head teacher" — triage becomes obvious at a glance.</li>
+        <li><strong>After-assembly sweep:</strong> A run of Teams messages from the department gets summarized as "Three updates about Grade 10 assessment dates" — enough to know whether you need to read now or at lunch.</li>
+        <li><strong>Weekend boundary:</strong> Monday-morning opening reveals "12 notifications, including 2 from the principal" — triage becomes obvious at a glance.</li>
         <li><strong>Group chat awareness:</strong> A long group thread about staff party logistics becomes a one-liner, so you do not have to scroll through forty messages to confirm you are not needed.</li>
         <li><strong>What it can't do:</strong> Summaries occasionally read an urgent message as routine. Apple's own guidance is clear on this point: do not rely on summaries for safeguarding-sensitive categories. Open the messages themselves when the stakes are real.</li>
       </ul>
@@ -293,7 +293,7 @@
       <ol class="steps">
         <li>Open <strong>Settings → Notifications → Summarize Notifications</strong> and switch it on.</li>
         <li>Tap <strong>Choose Notifications to Summarize</strong> to choose which apps are included.</li>
-        <li>Toggle individual apps on or off depending on whether you want their notifications summarised or kept in their raw form.</li>
+        <li>Toggle individual apps on or off depending on whether you want their notifications summarized or kept in their raw form.</li>
       </ol>
 
       <p class="feature-card__mac-note"><strong>On Mac:</strong> Available but less prominent; macOS notifications are themselves a lower-visibility surface. Most teachers will feel the difference on iPad rather than on the Mac.</p>
@@ -308,7 +308,7 @@
       <ul class="example-list">
         <li><strong>Whiteboard diagrams:</strong> A rough circle-and-labels sketch becomes a clean vector-style diagram you can drop straight into a Keynote slide without redrawing it.</li>
         <li><strong>Handout illustrations:</strong> Describe "a friendly robot reading a book" and Image Wand generates a classroom-appropriate illustration in seconds. Useful when you need a consistent visual style across a set of materials.</li>
-        <li><strong>Worksheet headers:</strong> Generate a themed illustration for each week's worksheet pack without hunting through stock-image libraries or worrying about licences.</li>
+        <li><strong>Worksheet headers:</strong> Generate a themed illustration for each week's worksheet pack without hunting through stock-image libraries or worrying about licenses.</li>
         <li><strong>Visual anchors for a lesson:</strong> Quick, distinctive images make abstract concepts easier for students to reference during follow-up questions later in the unit.</li>
         <li><strong>Student-shared notes:</strong> When you share a Note with a colleague or a student, Image Wand-generated visuals travel with the document. No separate image files to manage.</li>
       </ul>
@@ -332,7 +332,7 @@
     <!-- 2.6 Visual Intelligence -->
     <article class="feature-card" id="p2-visual">
       <h3>6. Visual Intelligence</h3>
-      <p class="feature-card__what">Use the iPad camera — or, on newer iPhones, the Camera Control button — to point at real-world text, objects, or documents and get contextual actions. Translate, summarise, look up, identify. It is the feature that turns the camera into a research tool without you having to open a browser.</p>
+      <p class="feature-card__what">Use the iPad camera — or, on newer iPhones, the Camera Control button — to point at real-world text, objects, or documents and get contextual actions. Translate, summarize, look up, identify. It is the feature that turns the camera into a research tool without you having to open a browser.</p>
 
       <div class="processing-callout">
         <p class="processing-callout__title">Partly affected by the EU restriction</p>
@@ -342,23 +342,23 @@
       <h4>Classroom examples</h4>
       <ul class="example-list">
         <li><strong>Textbook page translations:</strong> Point at a paragraph in a geography textbook written in another language and get an English summary pitched for an EAL student in your class.</li>
-        <li><strong>Lab equipment identification:</strong> An unlabelled piece of science equipment in a shared-resources cupboard — point, get the name, and a short description of what it does.</li>
-        <li><strong>Museum-trip companion:</strong> Point at an exhibition panel during a school trip and get a summary in plain language pitched for Year 6 reading level.</li>
+        <li><strong>Lab equipment identification:</strong> An unlabeled piece of science equipment in a shared-resources cupboard — point, get the name, and a short description of what it does.</li>
+        <li><strong>Museum-trip companion:</strong> Point at an exhibition panel during a school trip and get a summary in plain language pitched for Grade 6 reading level.</li>
         <li><strong>Restaurant menu translation:</strong> Staff training day abroad — useful for personal use during travel, with the same on-device mechanics as the classroom cases.</li>
         <li><strong>What it doesn't do well:</strong> Faces, student ID cards, or anything that could constitute personal data — deliberately limited. The guide recommends not pointing Visual Intelligence at anything that contains student names or images.</li>
       </ul>
 
       <div class="processing-callout">
         <p class="processing-callout__title">Where it runs</p>
-        <p>Basic recognition and translation happen on-device. Longer summarisation invokes Private Cloud Compute. If you explicitly tap "Ask ChatGPT" for a deeper explanation, that specific query is forwarded to OpenAI with a confirmation screen. Part 3 addresses the privacy implications of each path.</p>
+        <p>Basic recognition and translation happen on-device. Longer summarization invokes Private Cloud Compute. If you explicitly tap "Ask ChatGPT" for a deeper explanation, that specific query is forwarded to OpenAI with a confirmation screen. Part 3 addresses the privacy implications of each path.</p>
       </div>
 
       <h4>How to start</h4>
       <ol class="steps">
         <li>On newer iPhones, hold the <strong>Camera Control</strong> button on the side of the device.</li>
-        <li>On iPad, open the <strong>Camera</strong> app and point it at recognisable content.</li>
-        <li>Look for the Visual Intelligence button that appears in the camera interface when recognisable text or an object is in frame.</li>
-        <li>Tap the button and choose an action — Summarise, Translate, Identify, or Ask.</li>
+        <li>On iPad, open the <strong>Camera</strong> app and point it at recognizable content.</li>
+        <li>Look for the Visual Intelligence button that appears in the camera interface when recognizable text or an object is in frame.</li>
+        <li>Tap the button and choose an action — summarize, Translate, Identify, or Ask.</li>
       </ol>
 
       <p class="feature-card__mac-note"><strong>On Mac:</strong> No direct equivalent — Visual Intelligence is a camera-first feature. Mac users get similar text-recognition through Live Text when images are imported, but the full Visual Intelligence surface is iPad and iPhone only.</p>
@@ -384,12 +384,12 @@
     <img src="assets/part-3-opener.webp" class="part-opener-image" alt="" loading="lazy" decoding="async">
 
     <h3 id="p3-stays">What stays on your device</h3>
-    <p>A meaningful share of Apple Intelligence runs without anything leaving the iPad or the Mac in front of you. <strong>Writing Tools</strong> operations on short text — proofreading, tone rewrites, a brief summary of a few hundred words — are handled by the on-device model. <strong>Notification summaries</strong> are entirely on-device. <strong>Mail categorisation</strong> is the exception: Apple hasn't said where it runs, and Part 2 has the detail. Most everyday <strong>Siri</strong> requests stay local. <strong>Visual Intelligence</strong> performs basic recognition — text detection, common-object identification — without a round-trip to Apple's servers.</p>
+    <p>A meaningful share of Apple Intelligence runs without anything leaving the iPad or the Mac in front of you. <strong>Writing Tools</strong> operations on short text — proofreading, tone rewrites, a brief summary of a few hundred words — are handled by the on-device model. <strong>Notification summaries</strong> are entirely on-device. <strong>Mail categorization</strong> is the exception: Apple hasn't said where it runs, and Part 2 has the detail. Most everyday <strong>Siri</strong> requests stay local. <strong>Visual Intelligence</strong> performs basic recognition — text detection, common-object identification — without a round-trip to Apple's servers.</p>
     <p>This matters under GDPR because the regulation defines <strong>processing</strong> very broadly — Article 4(2) covers almost any operation performed on personal data. But if personal data never leaves the controller's own systems (in practice, the teacher's iPad), the question of whether a third-party processor is involved narrows considerably. That does not exempt the operation from GDPR scrutiny, but it reduces the surface area of a Data Protection Impact Assessment (DPIA) in a way cloud-based AI services cannot.</p>
     <p>That said, "on-device" is not magic. The iPad is a controller-owned device, but it still backs up to iCloud unless the backup is disabled, still syncs across other devices signed into the same Apple Account, and still participates in the broader Apple ecosystem. On-device processing reduces exposure. It does not eliminate it, and a school's policy should treat it as one mitigation among several rather than as a clean answer.</p>
 
     <h3 id="p3-pcc-use">When Private Cloud Compute is used</h3>
-    <p>Some requests exceed the capacity of the on-device model. Rewriting multi-paragraph text, summarising a long document, generating an image with Image Wand, complex Visual Intelligence summarisation, and the more demanding Siri queries all invoke <strong>Private Cloud Compute (PCC)</strong>. Apple's own documentation — published at security.apple.com alongside a technical whitepaper on the PCC architecture — describes the path the data takes once the device decides to hand off.</p>
+    <p>Some requests exceed the capacity of the on-device model. Rewriting multi-paragraph text, summarizing a long document, generating an image with Image Wand, complex Visual Intelligence summarization, and the more demanding Siri queries all invoke <strong>Private Cloud Compute (PCC)</strong>. Apple's own documentation — published at security.apple.com alongside a technical whitepaper on the PCC architecture — describes the path the data takes once the device decides to hand off.</p>
     <p>Technically, the request is encrypted end-to-end to Apple's PCC servers. Those servers run a specific software image that Apple has published for independent audit, so researchers can verify that the code running in production matches the code Apple claims to run. The computation is performed, the response is returned, and — according to Apple's stated architecture — the request data is discarded once the response is delivered. There are no persistent server-side logs of request content, and Apple engineers have no privileged back door into live requests.</p>
     <p>Honestly framed: <strong>PCC is still a data transfer to a processor.</strong> The architectural guarantees are stronger than a typical SaaS API call — most SaaS APIs log requests and could be inspected by engineering staff — but from a GDPR perspective it is processing by Apple, and it is a transfer to Apple's infrastructure (Apple does not publish where its PCC nodes are located, so confirm current data-residency arrangements with your procurement contact before relying on anything specific in a DPIA). It should be referenced in the school's DPIA and lined up alongside the existing Apple Data Processing Addendum. One pragmatic sentence for your policy document: PCC is probably the strongest privacy architecture any major cloud-AI provider has deployed at scale — and it still isn't the same as nothing leaving the device.</p>
 
@@ -397,18 +397,18 @@
     <div class="warning-box">
       <p class="warning-box__title">This is where the on-device promise breaks</p>
       <p>The ChatGPT handoff is triggered when a user explicitly taps <strong>Ask ChatGPT</strong> — surfaced by Writing Tools, Visual Intelligence, or Siri when the request exceeds what Apple's own models will handle. By default, iPadOS holds the request behind a confirmation dialog, and nothing goes to OpenAI until the user accepts it there — a deliberate design choice by Apple. Apple also documents a setting, <strong>Confirm Requests</strong> under Settings → Siri → ChatGPT, that disables this confirmation for classic Siri — but that option isn't available when using Siri AI itself, so for Siri AI specifically the confirmation can't be disabled. Which case applies depends on which Siri the device is running, and a school shouldn't assume the stricter one without checking. It is also the point where the privacy architecture of the rest of Apple Intelligence stops applying.</p>
-      <p>What actually happens once the user accepts: the specific text or image is sent to OpenAI. Apple anonymises the request at the network and account level — OpenAI does not see the Apple Account identity — but OpenAI receives the content itself. OpenAI's own logging, retention, and training policies then govern that content, not Apple's. The protections described in the PCC whitepaper do not carry over to this path.</p>
-      <p>The GDPR dimension is significant. OpenAI is a US-based processor, and transfers of EU personal data to US processors require specific legal mechanisms — Standard Contractual Clauses, adequacy considerations, and the ongoing Schrems II analysis of US surveillance law. An opt-in dialog on an iPad does not substitute for the school's own legal analysis. The practical recommendation is therefore blunt: <strong>disable the ChatGPT integration on school-issued iPads by default through Apple School Manager or your MDM</strong>, and train staff to recognise the "Ask ChatGPT" prompt and decline it for anything student-related. This is the single most important configuration decision for any school rolling out Apple Intelligence.</p>
+      <p>What actually happens once the user accepts: the specific text or image is sent to OpenAI. Apple anonymizes the request at the network and account level — OpenAI does not see the Apple Account identity — but OpenAI receives the content itself. OpenAI's own logging, retention, and training policies then govern that content, not Apple's. The protections described in the PCC whitepaper do not carry over to this path.</p>
+      <p>The GDPR dimension is significant. OpenAI is a US-based processor, and transfers of EU personal data to US processors require specific legal mechanisms — Standard Contractual Clauses, adequacy considerations, and the ongoing Schrems II analysis of US surveillance law. An opt-in dialog on an iPad does not substitute for the school's own legal analysis. The practical recommendation is therefore blunt: <strong>disable the ChatGPT integration on school-issued iPads by default through Apple School Manager or your MDM</strong>, and train staff to recognize the "Ask ChatGPT" prompt and decline it for anything student-related. This is the single most important configuration decision for any school rolling out Apple Intelligence.</p>
     </div>
 
     <h3 id="p3-student-data">What this means for student data</h3>
-    <p>The working rule is simple: de-identify student data before any Apple Intelligence interaction, even when you believe the operation will run on-device. The distinction is between <strong>teacher-work data</strong> — planning documents without student names, generalised parent emails, your own meeting notes — and <strong>student data</strong>, which includes names, grades, behavioural notes, SEN plans, safeguarding concerns, and anything that could identify a child or their family. Teacher-work data is generally fine to process on-device. Student data should be de-identified or kept out of Apple Intelligence entirely.</p>
+    <p>The working rule is simple: de-identify student data before any Apple Intelligence interaction, even when you believe the operation will run on-device. The distinction is between <strong>teacher-work data</strong> — planning documents without student names, generalized parent emails, your own meeting notes — and <strong>student data</strong>, which includes names, grades, behavioral notes, SEN plans, safeguarding concerns, and anything that could identify a child or their family. Teacher-work data is generally fine to process on-device. Student data should be de-identified or kept out of Apple Intelligence entirely.</p>
     <p>Four reasons on-device processing alone does not make student data safe. First, <strong>iCloud Backup</strong> may include the document you just processed, and from that point on the data's journey is governed by iCloud's terms rather than the on-device model's architecture. Second, classroom iPads and cover-teacher devices are often shared, so material one teacher processed may be visible to another. Third, accidental dictation pickup during a lesson can send snippets of student discussion into a transcript you did not intend to create. Fourth, the on-device model does learn usage patterns locally — not a data breach, but something to be aware of when the same device moves between teachers or across a role change.</p>
     <p>A plain working heuristic for staff: if the document would be sensitive to send to a cloud service, apply the same discipline to Apple Intelligence interactions — even when you are told they run on-device. The habit is more reliable than a feature-by-feature mental model.</p>
 
     <h3 id="p3-ai-act">A short word on the EU AI Act</h3>
-    <p>GDPR isn't the only EU law that applies here. The AI Act became applicable on 2 August 2026, and it groups AI systems into four risk tiers: Unacceptable risk, High risk, Transparency risk, and Minimal or no risk. One duty already applies regardless of tier: Article 4 of the AI Act's AI-literacy obligation has bound every school that deploys an AI system since 2 February 2025. The tier that would actually reach a school — Annex III's high-risk category, which names education by name — isn't due yet: through the AI Omnibus, that obligation was pushed back to 2 December 2027.</p>
-    <p>If a school ever put an AI system to one of the Annex III uses — deciding who gets access to education, or scoring exams, are the Commission's own examples — the pre-market obligations that come with it sit with the provider under Article 16, not with the school. From 2 December 2027, what would fall to a school as the deployer is Article 26 of the AI Act, which includes these five duties. Follow the instructions for use. Assign human oversight to staff with the competence, training, authority and support to exercise it. Retain the logs the school controls for at least six months. Inform staff and their representatives before putting the system to work. Tell the people subject to it that it is in use. Article 27 adds a fundamental-rights impact assessment before first deployment, and it applies whether the school is publicly run or an independent provider of a public service.</p>
+    <p>GDPR isn't the only EU law that applies here. The AI Act became applicable on August 2, 2026, and it groups AI systems into four risk tiers: Unacceptable risk, High risk, Transparency risk, and Minimal or no risk. One duty already applies regardless of tier: Article 4 of the AI Act's AI-literacy obligation has bound every school that deploys an AI system since February 2, 2025. The tier that would actually reach a school — Annex III's high-risk category, which names education by name — isn't due yet: through the AI Omnibus, that obligation was pushed back to December 2, 2027.</p>
+    <p>If a school ever put an AI system to one of the Annex III uses — deciding who gets access to education, or scoring exams, are the Commission's own examples — the pre-market obligations that come with it sit with the provider under Article 16, not with the school. From December 2, 2027, what would fall to a school as the deployer is Article 26 of the AI Act, which includes these five duties. Follow the instructions for use. Assign human oversight to staff with the competence, training, authority and support to exercise it. Retain the logs the school controls for at least six months. Inform staff and their representatives before putting the system to work. Tell the people subject to it that it is in use. Article 27 adds a fundamental-rights impact assessment before first deployment, and it applies whether the school is publicly run or an independent provider of a public service.</p>
     <p>To be clear: none of this claims Apple Intelligence is a high-risk system. That's a question about how a tool gets used, not about the tool itself, and nothing Apple or the Commission has published settles it either way. Knowing the shape of the obligations now means a staff rollout doesn't get caught out by them later.</p>
 
     <h3 id="p3-policy">Five policy decisions for your school</h3>
@@ -416,7 +416,7 @@
       <li><strong>Disable "Compose with ChatGPT" by default via MDM.</strong> On school-managed iPads and Macs, use Apple School Manager or your MDM provider to set the default for the ChatGPT Extension to off. Staff can be trained to enable it deliberately for specific personal-device use cases, but the default should never be on.</li>
       <li><strong>Document Apple Intelligence in your school's DPIA.</strong> Most processing is on-device, but Private Cloud Compute constitutes a data transfer to Apple and should be referenced alongside your existing Apple Data Processing Addendum. Cite Apple's published PCC architecture — the security.apple.com documentation and the PCC whitepaper — as a risk-mitigation factor, not as a replacement for your own analysis.</li>
       <li><strong>Produce a one-page staff guideline on what to paste.</strong> Teacher-work content is fine; student data should be de-identified or avoided. Include three worked examples of acceptable prompts and three of prompts to avoid, with names and specifics drawn from your own school context. Pin it to your shared staff wiki and reference it in onboarding. This guideline is also a concrete step toward Article 4's AI-literacy obligation, described earlier in this Part.</li>
-      <li><strong>Make iCloud Backup settings an onboarding topic.</strong> Staff should understand that the iPad's iCloud Backup may include documents processed by Apple Intelligence. For personal devices that also handle school work, this is legitimately a matter of per-teacher judgement — but the default should be conscious, not accidental, and the school should offer a clear recommendation.</li>
+      <li><strong>Make iCloud Backup settings an onboarding topic.</strong> Staff should understand that the iPad's iCloud Backup may include documents processed by Apple Intelligence. For personal devices that also handle school work, this is legitimately a matter of per-teacher judgment — but the default should be conscious, not accidental, and the school should offer a clear recommendation.</li>
       <li><strong>Build in a termly review.</strong> EU feature availability shifts, and ChatGPT integration mechanics may evolve. A thirty-minute calendar entry each term for the digital-lead to skim Apple's release notes and update the staff guideline is enough to stop the policy drifting out of date.</li>
     </ol>
 
@@ -448,21 +448,21 @@
     <details class="faq-item">
       <summary>Should I turn on the ChatGPT integration?</summary>
       <div class="faq-body">
-        <p>For personal, adult-only use, it's a judgement call. For school-issued iPads with any student-facing use, disable it by default through your MDM. The reason is straightforward: the ChatGPT integration sends specific requests to OpenAI, a US-based processor whose retention and training policies are different from Apple's — and not covered by Apple's Data Processing Addendum. It isn't inherently dangerous for general writing tasks, but it is a separate legal analysis your school should have made before enabling it. Start with it off. Enable it consciously, not accidentally. Part 3 walks through the policy implications in more depth.</p>
+        <p>For personal, adult-only use, it's a judgment call. For school-issued iPads with any student-facing use, disable it by default through your MDM. The reason is straightforward: the ChatGPT integration sends specific requests to OpenAI, a US-based processor whose retention and training policies are different from Apple's — and not covered by Apple's Data Processing Addendum. It isn't inherently dangerous for general writing tasks, but it is a separate legal analysis your school should have made before enabling it. Start with it off. Enable it consciously, not accidentally. Part 3 walks through the policy implications in more depth.</p>
       </div>
     </details>
 
     <details class="faq-item">
       <summary>Can I use Apple Intelligence with student data?</summary>
       <div class="faq-body">
-        <p>The working rule is the same one that applies to any AI tool: de-identify first. Even on-device processing deserves the same discipline you'd apply to a cloud service when the content involves student names, grades, behavioural notes, SEN plans, or safeguarding concerns. The reasons are practical — iCloud Backup may include the document, shared or substitute-teacher access means material doesn't always stay with you, and accidental dictation pickup can capture things you never meant to record. Teacher-work data — your planning documents, generalised parent communications, your own meeting notes — is generally fine to process on-device. Part 3 covers this in more depth.</p>
+        <p>The working rule is the same one that applies to any AI tool: de-identify first. Even on-device processing deserves the same discipline you'd apply to a cloud service when the content involves student names, grades, behavioral notes, SEN plans, or safeguarding concerns. The reasons are practical — iCloud Backup may include the document, shared or substitute-teacher access means material doesn't always stay with you, and accidental dictation pickup can capture things you never meant to record. Teacher-work data — your planning documents, generalized parent communications, your own meeting notes — is generally fine to process on-device. Part 3 covers this in more depth.</p>
       </div>
     </details>
 
     <details class="faq-item">
       <summary>How does this compare to Claude or Gemini?</summary>
       <div class="faq-body">
-        <p>Different tool class. Claude and Gemini are general-purpose chatbots built for open-ended thinking work — drafting, analysis, research, longer conversations where you're reasoning through something with the model. Apple Intelligence is an ambient assistant built into the device: Writing Tools, Mail categorisation, Siri-driven actions, Visual Intelligence. Choose based on the task. Claude or Gemini for "help me think through this". Apple Intelligence for "do this small polishing or retrieval thing quickly without leaving my flow". They're complementary rather than competitors, and most teachers end up using both — the chatbot on a laptop for the hard thinking, Apple Intelligence on the iPad for the in-context nudges.</p>
+        <p>Different tool class. Claude and Gemini are general-purpose chatbots built for open-ended thinking work — drafting, analysis, research, longer conversations where you're reasoning through something with the model. Apple Intelligence is an ambient assistant built into the device: Writing Tools, Mail categorization, Siri-driven actions, Visual Intelligence. Choose based on the task. Claude or Gemini for "help me think through this". Apple Intelligence for "do this small polishing or retrieval thing quickly without leaving my flow". They're complementary rather than competitors, and most teachers end up using both — the chatbot on a laptop for the hard thinking, Apple Intelligence on the iPad for the in-context nudges.</p>
       </div>
     </details>
 
@@ -490,7 +490,7 @@
     <details class="faq-item">
       <summary>Can I turn off specific features while keeping Writing Tools?</summary>
       <div class="faq-body">
-        <p>Yes. Each feature has its own toggle, which matters for a staff rollout where you want the master switch on but the noisier or less familiar features off. Mail categorisation isn't a Settings toggle at all — turn it off inside Mail, by tapping the icon at the top of an inbox and choosing List View. Notification summaries live under Settings → Notifications → Summarize Notifications, with per-app control under Choose Notifications to Summarize. Writing Tools itself is tied to the master Apple Intelligence toggle, but the specific ChatGPT-adjacent behaviour — "Compose with ChatGPT" and similar — has its own setting under Settings → Siri → ChatGPT Extension. A sensible default for a staff rollout: master switch on, Writing Tools on, Mail categorisation off, ChatGPT Extension off.</p>
+        <p>Yes. Each feature has its own toggle, which matters for a staff rollout where you want the master switch on but the noisier or less familiar features off. Mail categorization isn't a Settings toggle at all — turn it off inside Mail, by tapping the icon at the top of an inbox and choosing List View. Notification summaries live under Settings → Notifications → Summarize Notifications, with per-app control under Choose Notifications to Summarize. Writing Tools itself is tied to the master Apple Intelligence toggle, but the specific ChatGPT-adjacent behavior — "Compose with ChatGPT" and similar — has its own setting under Settings → Siri → ChatGPT Extension. A sensible default for a staff rollout: master switch on, Writing Tools on, Mail categorization off, ChatGPT Extension off.</p>
       </div>
     </details>
 

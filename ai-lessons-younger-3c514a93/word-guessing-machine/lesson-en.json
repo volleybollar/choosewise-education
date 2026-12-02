@@ -64,12 +64,12 @@
     },
     {
       "minutes": 5, "mode": "All", "title": "Run the machine",
-      "do": "The class is now the machine. Say a first word: \"My\" works best; \"The\" often stops after two words. The pair with that cup draws one slip without looking, reads it aloud and puts it back. The pair whose cup is labelled with that word draws next. Stop at a full stop, or at a word that has no cup. A volunteer writes the sentence on the board. If a sentence stops after two words, start again. Make three sentences and number them 1 to 3.",
+      "do": "The class is now the machine. Say a first word: \"My\" works best; \"The\" often stops after two words. The pair with that cup draws one slip without looking, reads it aloud and puts it back. The pair whose cup is labeled with that word draws next. Stop at a full stop, or at a word that has no cup. A volunteer writes the sentence on the board. If a sentence stops after two words, start again. Make three sentences and number them 1 to 3.",
       "say": "Draw without looking, read it out, put it back. Listen for your word!"
     },
     {
       "minutes": 2, "mode": "Pairs", "title": "Check the sentences",
-      "do": "On page 4, pairs tick for each sentence on the board: was it in the training text, or is it new? Is it true, false, or can't we tell?"
+      "do": "On page 4, pairs check for each sentence on the board: was it in the training text, or is it new? Is it true, false, or can't we tell?"
     },
     {
       "minutes": 4, "mode": "All", "title": "Sounds right, but is it true?",
@@ -89,7 +89,7 @@
     },
     {
       "minutes": 3, "mode": "Individual", "title": "Closing question",
-      "do": "Pairs tear off the closing questions at the bottom of page 4, one for each student. Each student answers on their own before leaving. Read the answers afterwards: who can explain why a sentence that sounds sure can still be false, and name a way to check?"
+      "do": "Pairs tear off the closing questions at the bottom of page 4, one for each student. Each student answers on their own before leaving. Read the answers afterward: who can explain why a sentence that sounds sure can still be false, and name a way to check?"
     }
   ],
   "gather": [
@@ -154,7 +154,7 @@
       },
       {
         "title": "Our machine's sentences",
-        "instruction": "Look at the board. Tick for each sentence.",
+        "instruction": "Look at the board. Check for each sentence.",
         "blocks": [
           {"kind": "checklist", "items": 3, "checks": ["In the text", "New", "True", "False", "Can't tell"]},
           {"kind": "tickets", "question": "A chatbot writes an answer that sounds very sure. Does that mean it is true? How could you check?", "count": 2}

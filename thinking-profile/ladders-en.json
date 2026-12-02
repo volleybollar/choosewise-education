@@ -1,6 +1,6 @@
 {
   "intro": {
-    "what": "Thinking Profile helps you plan a whole unit around one kind of thinking, so students practise it in four to six tasks and can see for themselves that they are getting better.",
+    "what": "Thinking Profile helps you plan a whole unit around one kind of thinking, so students practice it in four to six tasks and can see for themselves that they are getting better.",
     "why_unit": "A single task shows that students can do their own thinking with AI in the room. A whole unit shows them that they are getting better at it: they meet the same ladder four to six times and watch themselves climb.",
     "retell": "I followed Causes and systems through our ecosystems unit, and my students climbed from step 1 to step 3."
   },
@@ -63,7 +63,7 @@
       "in_class": "Students set criteria or say what evidence would convince them before they decide, then defend their choice against the other side.",
       "steps": [
         {
-          "text": "I make a choice or a judgement and give one reason for it.",
+          "text": "I make a choice or a judgment and give one reason for it.",
           "shows": "Point to your choice and the one reason."
         },
         {
@@ -75,8 +75,8 @@
           "shows": "Point to where you answer the other side and the sentence that says which reason weighs most."
         },
         {
-          "text": "I test my judgement on a new case or a new piece of evidence, and say how sure I am.",
-          "shows": "Point to the new case or evidence, whether your judgement held, and the words that say how sure you are."
+          "text": "I test my judgment on a new case or a new piece of evidence, and say how sure I am.",
+          "shows": "Point to the new case or evidence, whether your judgment held, and the words that say how sure you are."
         }
       ],
       "tasks": [
@@ -275,13 +275,13 @@
         "week": 3,
         "tool": "thinking-moves",
         "task": "then-what",
-        "what": "Harder inputs: a farmer spreads extra fertiliser next to a lake. Students follow the chain into the water and find the delayed side effect: algae bloom, die and rot, and the fish run short of oxygen.",
+        "what": "Harder inputs: a farmer spreads extra fertilizer next to a lake. Students follow the chain into the water and find the delayed side effect: algae bloom, die and rot, and the fish run short of oxygen.",
         "step": 3,
         "inputs": [
           "Thinking move: Then what?",
           "Subject: Biology",
           "Grade: 8",
-          "What is the lesson about?: Nutrients in a lake ecosystem: a farmer spreads extra fertiliser on a field next to a lake to grow more wheat",
+          "What is the lesson about?: Nutrients in a lake ecosystem: a farmer spreads extra fertilizer on a field next to a lake to grow more wheat",
           "What do students already know?: Food webs, photosynthesis, and that decomposers break down dead material"
         ],
         "url": "/thinking-moves/?move=then-what"
@@ -333,7 +333,7 @@
         "url": "/thinking-moves/?move=map-the-loop"
       }
     ],
-    "tell_students": "For six weeks we practise one kind of thinking: causes and systems. After every task you check your answer against the same four-step ladder, point to the words that show your step, and write your next step. Nobody grades the ladder. It is there so you can see yourself climb.",
+    "tell_students": "For six weeks we practice one kind of thinking: causes and systems. After every task you check your answer against the same four-step ladder, point to the words that show your step, and write your next step. Nobody grades the ladder. It is there so you can see yourself climb.",
     "students_note": "Fictional examples: two Grade 8 answers to the week 4 task, each with the student's own self-check.",
     "students": [
       {
@@ -358,7 +358,7 @@
     {
       "claim": "Metacognition and self-regulation",
       "label": "strong",
-      "text": "Teaching students to plan, monitor and evaluate their own learning adds +8 months of progress on average in the EEF Teaching and Learning Toolkit, based on 355 studies, with 4 of 5 padlocks for the strength of the evidence. The EEF adds that this impact can be hard to realise in practice: teachers need to teach the strategies explicitly and build them into lessons.",
+      "text": "Teaching students to plan, monitor and evaluate their own learning adds +8 months of progress on average in the EEF Teaching and Learning Toolkit, based on 355 studies, with 4 of 5 padlocks for the strength of the evidence. The EEF adds that this impact can be hard to realize in practice: teachers need to teach the strategies explicitly and build them into lessons.",
       "sources": [
         {
           "text": "EEF Teaching and Learning Toolkit: Metacognition and self-regulation",
@@ -369,7 +369,7 @@
     {
       "claim": "Self-assessment against concrete criteria",
       "label": "promising",
-      "text": "In a meta-analysis of classrooms from Grade 3 to Grade 12, students who scored their own work did better on later tests than students who did not (Sanchez et al. 2017, g = 0.34), though 12 of the 44 effects were negative. Students' own ratings agree only partly with other measures of their work, with correlations from about 0.2 to 0.8 (as summarised by Andrade 2019). There is some evidence they agree more when the criteria are concrete and task-specific and students are trained to use them (Andrade 2019), which is why every step names something students can point to.",
+      "text": "In a meta-analysis of classrooms from Grade 3 to Grade 12, students who scored their own work did better on later tests than students who did not (Sanchez et al. 2017, g = 0.34), though 12 of the 44 effects were negative. Students' own ratings agree only partly with other measures of their work, with correlations from about 0.2 to 0.8 (as summarized by Andrade 2019). There is some evidence they agree more when the criteria are concrete and task-specific and students are trained to use them (Andrade 2019), which is why every step names something students can point to.",
       "sources": [
         {
           "text": "Sanchez, Atkinson, Koenka, Moshontz & Cooper 2017, Journal of Educational Psychology",

@@ -8,7 +8,7 @@
       "id": "literacy-critical-thinking/reading-comprehension-strategy-selector",
       "manning_name": "reading-comprehension-strategy-selector",
       "display_title": "Reading Comprehension Strategy Selector",
-      "description": "Pick the right reading comprehension strategy for the text and the class — reciprocal teaching, summarisation, prediction, questioning, text structure mapping, monitoring — and combine them so students have a small, well-rehearsed toolkit instead of a long list of one-off tricks.",
+      "description": "Pick the right reading comprehension strategy for the text and the class — reciprocal teaching, summarization, prediction, questioning, text structure mapping, monitoring — and combine them so students have a small, well-rehearsed toolkit instead of a long list of one-off tricks.",
       "tags": [
         "reading",
         "comprehension",
@@ -24,7 +24,7 @@
       "effect_d_journal": "Educational Psychology Review",
       "effect_d_year": 2018,
       "implementation_cost": "low",
-      "implementation_cost_rationale": "EEF rates this Very low. Teachers need PD on a small set of strategies (reciprocal teaching, summarisation, prediction, monitoring), but no materials change and no structural reorganisation. The harder part is fidelity over time — strategies have to be modelled, practised, then released to students gradually — not the up-front investment.",
+      "implementation_cost_rationale": "EEF rates this Very low. Teachers need PD on a small set of strategies (reciprocal teaching, summarization, prediction, monitoring), but no materials change and no structural reorganization. The harder part is fidelity over time — strategies have to be modeled, practiced, then released to students gradually — not the up-front investment.",
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/literacy-critical-thinking/reading-comprehension-strategy-selector/SKILL.md",
       "verification_status": "verified",
@@ -34,7 +34,7 @@
       "id": "literacy-critical-thinking/text-complexity-analyser",
       "manning_name": "text-complexity-analyser",
       "display_title": "Text Complexity Analyser & Scaffold Designer",
-      "description": "Analyse what makes a text hard for your students — vocabulary, sentence structure, background knowledge, text structure — and design targeted scaffolds (pre-teaching, graphic organisers, signal-word work, chunking) so students can climb a challenging text instead of being filtered out by it.",
+      "description": "Analyze what makes a text hard for your students — vocabulary, sentence structure, background knowledge, text structure — and design targeted scaffolds (pre-teaching, graphic organizers, signal-word work, chunking) so students can climb a challenging text instead of being filtered out by it.",
       "tags": [
         "text-complexity",
         "reading",
@@ -50,12 +50,12 @@
       "effect_d_journal": "Reading Research Quarterly",
       "effect_d_year": 2021,
       "implementation_cost": "medium",
-      "implementation_cost_rationale": "Teachers need PD in recognising text structures (cause-effect, compare-contrast, problem-solution), signal-words, and how to design graphic organisers and pre-teaching that fit the specific text. No materials cost but real lesson-design work — and Bogaerds-Hazenberg's delayed-posttest finding (effects faded without sustained practice) means scaffolds have to be revisited across the year, not deployed once.",
+      "implementation_cost_rationale": "Teachers need PD in recognizing text structures (cause-effect, compare-contrast, problem-solution), signal-words, and how to design graphic organizers and pre-teaching that fit the specific text. No materials cost but real lesson-design work — and Bogaerds-Hazenberg's delayed-posttest finding (effects faded without sustained practice) means scaffolds have to be revisited across the year, not deployed once.",
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/literacy-critical-thinking/text-complexity-analyser/SKILL.md",
       "verification_status": "verified",
       "evidence_type": "indirect",
-      "evidence_note": "Text structure instruction in grades 4-6. The study gives no single pooled effect: immediate effects ranged from 0.25 (comprehension questions) to 0.57 (summarising) and were gone at delayed tests."
+      "evidence_note": "Text structure instruction in grades 4-6. The study gives no single pooled effect: immediate effects ranged from 0.25 (comprehension questions) to 0.57 (summarizing) and were gone at delayed tests."
     },
     {
       "id": "literacy-critical-thinking/disciplinary-writing-scaffold",
@@ -88,7 +88,7 @@
       "id": "literacy-critical-thinking/critical-thinking-task-designer",
       "manning_name": "critical-thinking-task-designer",
       "display_title": "Critical Thinking Task Designer",
-      "description": "Design tasks that make students actually do the cognitive work — analyse competing claims, evaluate evidence, weigh tradeoffs, justify a position — instead of recall dressed up as 'higher-order thinking'. Domain-specific framing built in: tasks sit inside the subject, though the evidence shows both generic and subject-embedded teaching of critical thinking work.",
+      "description": "Design tasks that make students actually do the cognitive work — analyze competing claims, evaluate evidence, weigh tradeoffs, justify a position — instead of recall dressed up as 'higher-order thinking'. Domain-specific framing built in: tasks sit inside the subject, though the evidence shows both generic and subject-embedded teaching of critical thinking work.",
       "tags": [
         "critical-thinking",
         "analysis",
@@ -104,7 +104,7 @@
       "effect_d_journal": "Review of Educational Research",
       "effect_d_year": 2015,
       "implementation_cost": "medium",
-      "implementation_cost_rationale": "No materials cost and no structural change, but real PD lift — teachers need domain-specific evaluation criteria, modelling of expert reasoning, and the ability to give feedback on the reasoning itself, not just the answer. Abrami et al. found generic and content-specific approaches both work, but dialogue and authentic problems are the active ingredients — not worksheet 'critical thinking exercises'.",
+      "implementation_cost_rationale": "No materials cost and no structural change, but real PD lift — teachers need domain-specific evaluation criteria, modeling of expert reasoning, and the ability to give feedback on the reasoning itself, not just the answer. Abrami et al. found generic and content-specific approaches both work, but dialogue and authentic problems are the active ingredients — not worksheet 'critical thinking exercises'.",
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/literacy-critical-thinking/critical-thinking-task-designer/SKILL.md",
       "verification_status": "verified-partial",

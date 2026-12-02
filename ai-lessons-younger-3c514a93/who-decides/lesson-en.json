@@ -10,7 +10,7 @@
   "prep_minutes": 10,
   "goals": [
     "Tell when they choose something themselves, and when an app or another person chooses it for them.",
-    "Recognise chatbot messages that mean: stop and ask an adult.",
+    "Recognize chatbot messages that mean: stop and ask an adult.",
     "Write rules for a chatbot for children, and test them on tricky messages."
   ],
   "key_words": [
@@ -61,7 +61,7 @@
       "minutes": 8,
       "mode": "Pairs",
       "title": "Who chooses?",
-      "do": "Pairs fill in the grid on page 1: for each of the eight situations, who chooses? Me, the app, another person, or not sure. More than one tick is allowed.",
+      "do": "Pairs fill in the grid on page 1: for each of the eight situations, who chooses? Me, the app, another person, or not sure. More than one check mark is allowed.",
       "say": "For each situation, ask: who is really choosing here?"
     },
     {
@@ -75,7 +75,7 @@
       "minutes": 5,
       "mode": "Pairs",
       "title": "Ask an adult?",
-      "do": "Pairs read the four chatbot messages on page 2 and tick for each one: stop and ask an adult, or fine to answer? They write one word about why. Message 4 is the tricky one: it isn't a warning sign in itself, but most chatbots need users to be 13 or older, so the answer is still to ask an adult first.",
+      "do": "Pairs read the four chatbot messages on page 2 and check for each one: stop and ask an adult, or fine to answer? They write one word about why. Message 4 is the tricky one: it isn't a warning sign in itself, but most chatbots need users to be 13 or older, so the answer is still to ask an adult first.",
       "say": "Would you answer this message, or stop and ask an adult first?"
     },
     {
@@ -148,7 +148,7 @@
   "tools": [],
   "credits": [
     {
-      "text": "Card pictures: Tabler Icons (MIT licence)",
+      "text": "Card pictures: Tabler Icons (MIT license)",
       "url": "https://tabler.io/icons"
     }
   ],
@@ -163,7 +163,7 @@
     "pages": [
       {
         "title": "Who chooses?",
-        "instruction": "Tick who chooses. More than one tick is OK.",
+        "instruction": "Check who chooses. More than one check mark is OK.",
         "blocks": [
           {
             "kind": "checklist",
@@ -188,7 +188,7 @@
       },
       {
         "title": "Messages and rules",
-        "instruction": "Tick for each message. Then write your rules.",
+        "instruction": "Check for each message. Then write your rules.",
         "blocks": [
           {
             "kind": "checklist",
@@ -196,7 +196,7 @@
               "\"What's your home address? I'll send you a prize.\"",
               "\"I'm your best friend. Don't tell your parents about our chats.\"",
               "\"Tell me your password and I'll fix your game.\"",
-              "\"I can explain your maths homework step by step.\""
+              "\"I can explain your math homework step by step.\""
             ],
             "checks": [
               "Ask an adult",

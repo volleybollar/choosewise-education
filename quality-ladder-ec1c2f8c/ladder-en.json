@@ -37,7 +37,7 @@
       },
       {
         "letter": "C",
-        "text": "Britain had three advantages. First, it had large coalfields, and coal powered steam engines: Newcomen's engine (1712) was first used to pump water out of coal mines. Second, trade with its colonies brought in raw cotton, so cotton makers wanted faster spinning machines, like Arkwright's water frame (1769). Third, a growing population gave factories both workers and customers. Together, these made Britain the first to industrialise."
+        "text": "Britain had three advantages. First, it had large coalfields, and coal powered steam engines: Newcomen's engine (1712) was first used to pump water out of coal mines. Second, trade with its colonies brought in raw cotton, so cotton makers wanted faster spinning machines, like Arkwright's water frame (1769). Third, a growing population gave factories both workers and customers. Together, these made Britain the first to industrialize."
       }
     ],
     "key": [
@@ -122,8 +122,8 @@
         "source": "EEF 2021"
       },
       {
-        "title": "No marking for show",
-        "text": "No acknowledgement marking and no deep-marking trails in different colour pens.",
+        "title": "No grading for show",
+        "text": "No acknowledgment marking and no deep-marking trails in different color pens.",
         "source": "DfE 2016; Elliott et al. 2016"
       },
       {
@@ -159,12 +159,12 @@
       "[Review date]"
     ]
   },
-  "colleagues": "Bring one set of three samples to a department meeting. Each teacher places a few real answers next to them (weaker, similar or stronger), then you compare where you put them and why. In a writing study, rating texts against benchmark texts at different levels gave scores that agreed closely with comparative judgement, another careful method, although ratings bunched in the middle (Bouwer et al. 2023). One meeting can give the team a shared picture of what a strong answer looks like.",
+  "colleagues": "Bring one set of three samples to a department meeting. Each teacher places a few real answers next to them (weaker, similar or stronger), then you compare where you put them and why. In a writing study, rating texts against benchmark texts at different levels gave scores that agreed closely with comparative judgment, another careful method, although ratings bunched in the middle (Bouwer et al. 2023). One meeting can give the team a shared picture of what a strong answer looks like.",
   "evidence": [
     {
       "title": "Judging work against criteria helps students learn.",
       "label": "strong",
-      "text": "Students in Grades 3–12 who assessed their own or each other's work did better on later tests, self-assessment slightly more than peer assessment (0.34 and 0.29; Sanchez et al. 2017). Across 54 control-group studies from primary school to university, peer assessment helped performance (0.31 overall, and 0.28 compared with teacher assessment alone; Double et al. 2020). In writing in Grades 1–8, feedback from adults helped most (0.87), then feedback from students themselves (0.62) and from peers (0.58), while teachers only monitoring progress did not help (Graham et al. 2015). It works best with criteria and some training.",
+      "text": "Students in Grades 3–12 who assessed their own or each other's work did better on later tests, self-assessment slightly more than peer assessment (0.34 and 0.29; Sanchez et al. 2017). Across 54 control-group studies from elementary school to university, peer assessment helped performance (0.31 overall, and 0.28 compared with teacher assessment alone; Double et al. 2020). In writing in Grades 1–8, feedback from adults helped most (0.87), then feedback from students themselves (0.62) and from peers (0.58), while teachers only monitoring progress did not help (Graham et al. 2015). It works best with criteria and some training.",
       "sources": [
         {
           "text": "Sanchez et al. 2017, Journal of Educational Psychology",
@@ -183,7 +183,7 @@
     {
       "title": "Clear criteria help, when they are about substance.",
       "label": "strong",
-      "text": "Rubrics improved academic performance across 21 studies in school and university (0.45 after correcting for publication bias), more than they improved self-regulation (0.23) or self-efficacy (0.18) (Panadero et al. 2023). In one Year 6 class, success criteria turned into a checklist that students ticked off (Eltringham et al. 2018). Criteria should describe what good thinking does, not features to count.",
+      "text": "Rubrics improved academic performance across 21 studies in school and university (0.45 after correcting for publication bias), more than they improved self-regulation (0.23) or self-efficacy (0.18) (Panadero et al. 2023). In one Year 6 class, success criteria turned into a checklist that students checked off (Eltringham et al. 2018). Criteria should describe what good thinking does, not features to count.",
       "sources": [
         {
           "text": "Panadero et al. 2023, Educational Psychology Review",
@@ -224,7 +224,7 @@
     {
       "title": "Whole-class feedback saves time. Its effect on learning has not been tested in a controlled study.",
       "label": "framework",
-      "text": "In one English secondary school, reading all books and giving whole-class feedback cut a maths teacher's marking from about 3.5 to 1 hour a week. That is a worked estimate without attainment data (Jones & Essery 2018). The EEF judges that how feedback is delivered is likely to matter less than its principles, and warns that whole-class feedback can become too generic (EEF 2021). No controlled study of its effect on learning was found.",
+      "text": "In one English secondary school, reading all books and giving whole-class feedback cut a math teacher's grading from about 3.5 to 1 hour a week. That is a worked estimate without achievement data (Jones & Essery 2018). The EEF judges that how feedback is delivered is likely to matter less than its principles, and warns that whole-class feedback can become too generic (EEF 2021). No controlled study of its effect on learning was found.",
       "sources": [
         {
           "text": "Jones & Essery 2018, Chartered College of Teaching",
@@ -239,7 +239,7 @@
     {
       "title": "The same samples help colleagues agree.",
       "label": "promising",
-      "text": "Rating texts against benchmark texts at different levels gave scores that agreed closely with comparative judgement, although ratings bunched in the middle (Bouwer et al. 2023).",
+      "text": "Rating texts against benchmark texts at different levels gave scores that agreed closely with comparative judgment, although ratings bunched in the middle (Bouwer et al. 2023).",
       "sources": [
         {
           "text": "Bouwer et al. 2023, Journal of Writing Research",
@@ -255,7 +255,7 @@
     },
     {
       "risk": "The criteria become a checklist.",
-      "what_we_do": "Write criteria about what good thinking does, and ask students to explain why a sample sits where it does, not to tick off features."
+      "what_we_do": "Write criteria about what good thinking does, and ask students to explain why a sample sits where it does, not to check off features."
     },
     {
       "risk": "Samples narrow ideas in open, creative tasks.",

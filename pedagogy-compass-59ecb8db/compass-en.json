@@ -232,7 +232,7 @@
       "origin": "The Learning Scientists; Roediger & Karpicke",
       "category": "strong",
       "one_liner": "Students pull what they have learned out of memory, instead of reading it again.",
-      "tuesday": "The lesson opens with five quick questions answered from memory, no notes. Students check their answers afterwards, and the teacher notes which question most of the class missed. Homework is three closed-book questions instead of re-reading notes.",
+      "tuesday": "The lesson opens with five quick questions answered from memory, no notes. Students check their answers afterward, and the teacher notes which question most of the class missed. Homework is three closed-book questions instead of re-reading notes.",
       "ai_helps": "AI can draft a bank of short recall questions from your unit plan in minutes, including questions on content from weeks ago, so you only need to check and pick.",
       "ai_harms": "If students ask a chatbot for a summary to re-read, or look up the answer before trying, the recall step disappears and so does most of the benefit.",
       "evidence": "Practice testing is one of two strategies rated high utility in the best-known review of study techniques (Dunlosky et al. 2013). Meta-analyses of classroom studies confirm it improves learning in school (Yang et al. 2021; Ruitenburg et al. 2026).",
@@ -324,7 +324,7 @@
       "origin": "Hattie & Timperley",
       "category": "strong",
       "one_liner": "Feedback tells students where they are going, how they are doing and what to do next, and they act on it.",
-      "tuesday": "Marked essays come back without the grade at first. Students get 15 minutes to rewrite one paragraph using the comment on it. The teacher picks the most common weakness across the class and models one fix.",
+      "tuesday": "Graded essays come back without the grade at first. Students get 15 minutes to rewrite one paragraph using the comment on it. The teacher picks the most common weakness across the class and models one fix.",
       "ai_helps": "AI can sort a stack of student work by common weaknesses, so you can give whole-class feedback on the one or two things most students need next.",
       "ai_harms": "AI can write long, polished comments for every student, which adds text but not time to act on it. If students let AI fix their work, the feedback improves the text, not the student.",
       "evidence": "Feedback is among the best-evidenced approaches in the EEF Teaching and Learning Toolkit. A 2020 meta-analysis finds a medium average effect with large variation: feedback that carries rich information about the task and how to improve works much better than praise, rewards or punishment (Wisniewski, Zierer & Hattie 2020).",
@@ -457,7 +457,7 @@
       "tuesday": "After students have learned area of triangles, circles and rectangles separately, the practice set mixes all three. Students first name the shape and the formula, then solve.",
       "ai_helps": "AI can turn three blocked worksheets into one mixed set and add a 'which method?' step before each problem.",
       "ai_harms": "If students ask AI which method to use, they skip the exact choice that interleaving is meant to train.",
-      "evidence": "A meta-analysis finds a moderate overall benefit from mixing categories during practice. The benefit is strongest for paintings and other visual material, small for maths and unclear for texts, and blocking worked better for learning words (Brunmair & Richter 2019). A 2026 meta-analysis of school classroom studies finds a similar average benefit (Ruitenburg et al. 2026).",
+      "evidence": "A meta-analysis finds a moderate overall benefit from mixing categories during practice. The benefit is strongest for paintings and other visual material, small for math and unclear for texts, and blocking worked better for learning words (Brunmair & Richter 2019). A 2026 meta-analysis of school classroom studies finds a similar average benefit (Ruitenburg et al. 2026).",
       "sources": [
         {
           "text": "Brunmair & Richter 2019, Psychological Bulletin",
@@ -499,7 +499,7 @@
       "tuesday": "To teach opportunity cost, the teacher gives three examples from different settings and asks what they have in common. Students then judge a new case: is this opportunity cost or not?",
       "ai_helps": "AI can generate many varied examples and near-misses for a concept quickly, so you can choose the ones that best show the shared idea.",
       "ai_harms": "AI examples can be wrong, generic or all from the same setting, which teaches the surface instead of the principle. Check them before use.",
-      "evidence": "Experiments with college students show that studying several illustrative examples, rather than re-reading definitions, helps them recognise new cases of a concept (Rawson, Thomas & Jacoby 2015). The Learning Scientists include concrete examples among six strategies from cognitive science (Weinstein, Madan & Sumeracki 2018), but classroom evidence is still limited.",
+      "evidence": "Experiments with college students show that studying several illustrative examples, rather than re-reading definitions, helps them recognize new cases of a concept (Rawson, Thomas & Jacoby 2015). The Learning Scientists include concrete examples among six strategies from cognitive science (Weinstein, Madan & Sumeracki 2018), but classroom evidence is still limited.",
       "sources": [
         {
           "text": "Rawson, Thomas & Jacoby 2015, Educational Psychology Review",
@@ -592,7 +592,7 @@
       "tuesday": "The teacher asks an open question, gives a minute of silent thinking and a minute in pairs, then chooses speakers. The next speaker starts with 'I agree with … because' or 'I see it differently from … because'.",
       "ai_helps": "AI can draft open questions with more than one reasonable answer, and follow-up moves that push students to give reasons.",
       "ai_harms": "If students bring AI-written arguments to the discussion, they repeat ready-made points instead of reasoning together.",
-      "evidence": "An EEF trial of Dialogic Teaching found positive effects in English, science and maths, though a follow-up found no effect on later national tests. A large classroom study links participation and elaborated reasoning in whole-class talk to better outcomes (Howe et al. 2019). Results vary with how well it is done.",
+      "evidence": "An EEF trial of Dialogic Teaching found positive effects in English, science and math, though a follow-up found no effect on later national tests. A large classroom study links participation and elaborated reasoning in whole-class talk to better outcomes (Howe et al. 2019). Results vary with how well it is done.",
       "sources": [
         {
           "text": "EEF: Dialogic Teaching evaluation",
@@ -652,14 +652,14 @@
     },
     {
       "id": "prior-knowledge",
-      "name": "Prior knowledge and advance organisers",
+      "name": "Prior knowledge and advance organizers",
       "origin": "Ausubel",
       "category": "framework",
       "one_liner": "New learning is built on what students already know, so find out what that is before you build on it.",
       "tuesday": "Open a new topic with three quick questions on what the unit depends on, answered from memory. Before new content, give a short overview that links it to something students already know. Fix the gaps you find before the first real task.",
       "ai_helps": "AI can draft a short diagnostic quiz on the knowledge a unit depends on, with wrong options built on common misconceptions, for you to check and trim.",
       "ai_harms": "If students look up the answers to a prior-knowledge check, the check shows what the tool knows, not what they know, and the gaps stay hidden.",
-      "evidence": "What students know before a unit strongly predicts what they know after it. But a meta-analysis of 8,776 effect sizes found that, on average, prior knowledge does not predict how much students gain, and that this varies widely between studies (Simonsmeier et al. 2022). An early meta-analysis found small positive effects of advance organisers (Luiten, Ames & Ackerson 1980); checking prior knowledge early is a planning step, not a tested method.",
+      "evidence": "What students know before a unit strongly predicts what they know after it. But a meta-analysis of 8,776 effect sizes found that, on average, prior knowledge does not predict how much students gain, and that this varies widely between studies (Simonsmeier et al. 2022). An early meta-analysis found small positive effects of advance organizers (Luiten, Ames & Ackerson 1980); checking prior knowledge early is a planning step, not a tested method.",
       "sources": [
         {
           "text": "Simonsmeier, Flaig, Deiglmayr, Schalk & Schneider 2022, Educational Psychologist",
@@ -676,10 +676,10 @@
       "name": "Bloom's taxonomy",
       "origin": "Bloom; Anderson & Krathwohl",
       "category": "framework",
-      "one_liner": "Sorts goals and questions by kind of thinking: remember, understand, apply, analyse, evaluate, create.",
-      "tuesday": "Look at your questions for a lesson and check which levels they ask for. If every question is recall, add one that asks students to apply or judge. Do not skip remembering: students cannot analyse what they do not know.",
+      "one_liner": "Sorts goals and questions by kind of thinking: remember, understand, apply, analyze, evaluate, create.",
+      "tuesday": "Look at your questions for a lesson and check which levels they ask for. If every question is recall, add one that asks students to apply or judge. Do not skip remembering: students cannot analyze what they do not know.",
       "ai_helps": "AI can turn one topic into a set of questions at different levels, which you then pick from and sharpen for your class.",
-      "ai_harms": "A task labelled \"create\" or \"evaluate\" is easy to hand to AI, so students can produce higher-level work without doing the thinking the label promises.",
+      "ai_harms": "A task labeled \"create\" or \"evaluate\" is easy to hand to AI, so students can produce higher-level work without doing the thinking the label promises.",
       "evidence": "Bloom's revised taxonomy (Krathwohl 2002) is widely used to plan and judge the depth of questions and tasks. It is a language for planning, not a method tested in intervention studies.",
       "sources": [
         {
@@ -761,10 +761,10 @@
       "origin": "Rosenshine",
       "category": "framework",
       "one_liner": "Ten principles of effective teaching, drawn from research and from what the most effective teachers do.",
-      "tuesday": "Start with a short review, present new material in small steps, ask many questions, and check understanding before students practise alone. Aim for a high success rate in guided practice before you let go.",
+      "tuesday": "Start with a short review, present new material in small steps, ask many questions, and check understanding before students practice alone. Aim for a high success rate in guided practice before you let go.",
       "ai_helps": "AI can draft the daily review questions and the checks for understanding, which saves time on the parts of the lesson that are easy to skip.",
       "ai_harms": "Students who get answers from AI during independent practice show a high success rate that is not theirs, so you move on too early.",
-      "evidence": "Rosenshine's principles summarise the wider research on explicit instruction for classroom use (Rosenshine 2012). They are a synthesis of strong evidence, never tested as a package. A meta-analysis of 328 studies found consistently positive effects of Direct Instruction, a highly structured form of explicit teaching (Stockard et al. 2018).",
+      "evidence": "Rosenshine's principles summarize the wider research on explicit instruction for classroom use (Rosenshine 2012). They are a synthesis of strong evidence, never tested as a package. A meta-analysis of 328 studies found consistently positive effects of Direct Instruction, a highly structured form of explicit teaching (Stockard et al. 2018).",
       "sources": [
         {
           "text": "Rosenshine 2012, American Educator",
@@ -933,10 +933,10 @@
       "origin": "Diamond",
       "category": "framework",
       "one_liner": "The mental skills that steer learning: working memory, self-control and flexible thinking. They keep developing through the teens.",
-      "tuesday": "Be the external executive function: break tasks into steps, show the plan on the board, give checklists and time cues. Then hand more of the planning to students as they cope. Skip brain-training programmes.",
+      "tuesday": "Be the external executive function: break tasks into steps, show the plan on the board, give checklists and time cues. Then hand more of the planning to students as they cope. Skip brain-training programs.",
       "ai_helps": "AI can turn a big assignment into a step-by-step checklist with time estimates, which helps students who struggle to plan.",
-      "ai_harms": "If AI always plans and organises the work, students do not practise planning themselves, and the support never fades.",
-      "evidence": "Executive functions are a valid, well-studied construct (Diamond 2013). Training programmes are contested: a meta-analysis found working memory training improves trained tasks but does not transfer to other skills or school learning (Melby-Lervåg, Redick & Hulme 2016).",
+      "ai_harms": "If AI always plans and organizes the work, students do not practice planning themselves, and the support never fades.",
+      "evidence": "Executive functions are a valid, well-studied construct (Diamond 2013). Training programs are contested: a meta-analysis found working memory training improves trained tasks but does not transfer to other skills or school learning (Melby-Lervåg, Redick & Hulme 2016).",
       "sources": [
         {
           "text": "Diamond 2013, Annual Review of Psychology",
@@ -957,7 +957,7 @@
       "tuesday": "Borrow the message, not a method: ability grows with practice, so build in repeated, spaced practice and tell students why it works. Practice strengthens the networks involved, partly through more connections and possibly more myelination of the pathways used.",
       "ai_helps": "AI can generate the many varied practice questions that repeated, spaced practice needs.",
       "ai_harms": "The brain changes through what students do themselves, so practice that AI does for them builds little in their own brains.",
-      "evidence": "Brain imaging shows learning changes both grey and white matter (Zatorre, Fields & Johansen-Berg 2012). White-matter changes involve myelin, which wraps axons (the brain's connecting fibres), not synapses. Neuroscience gives no direct classroom prescription, and many brain claims in education are myths (Howard-Jones 2014).",
+      "evidence": "Brain imaging shows learning changes both gray and white matter (Zatorre, Fields & Johansen-Berg 2012). White-matter changes involve myelin, which wraps axons (the brain's connecting fibers), not synapses. Neuroscience gives no direct classroom prescription, and many brain claims in education are myths (Howard-Jones 2014).",
       "sources": [
         {
           "text": "Zatorre, Fields & Johansen-Berg 2012, Nature Neuroscience",
@@ -1202,7 +1202,7 @@
       "origin": "Célestin Freinet",
       "category": "school",
       "one_liner": "Students learn through meaningful work for a real audience, like printing their own school newspaper.",
-      "tuesday": "Borrow the real audience: let students write, record or present for readers outside the classroom, such as another class, parents or the local community. Knowing someone will read it raises the bar for revision.",
+      "tuesday": "Borrow the real audience: let students write, record or present for readers outside the classroom, such as another class, parents or the local community. Knowing someone will read it raises the bar for review.",
       "ai_helps": "AI can help students check a draft for clarity before it goes to a real reader, as long as they decide what to change.",
       "ai_harms": "If AI writes the article, the real audience reads the machine, not the student. The point of the audience disappears.",
       "evidence": "We found little controlled evidence on Freinet pedagogy as a whole (Legrand 1993 gives an overview). Its idea of a real audience for student work lives on in many classrooms.",
@@ -1254,7 +1254,7 @@
     {
       "id": "brain-training",
       "name": "Brain and working-memory training",
-      "origin": "Various commercial programmes",
+      "origin": "Various commercial programs",
       "category": "contested",
       "one_liner": "Computer games and drills meant to boost working memory or general brain power, with gains expected to spread to school learning.",
       "tuesday": "Instead of training working memory in isolation, reduce the load in your lessons: smaller steps, worked examples, and clear written instructions students can look back at. Practice the actual subject skills you want to improve.",

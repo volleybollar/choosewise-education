@@ -10,7 +10,7 @@ An extinction event should be visible in the market. Here is Adobe's closing pri
 
 <figure class="data-table">
   <table class="adbe-table">
-    <caption>Adobe (ADBE), daily close, 1–9 October 2026</caption>
+    <caption>Adobe (ADBE), daily close, October 1–9, 2026</caption>
     <thead>
       <tr>
         <th scope="col">Date</th>
@@ -48,7 +48,7 @@ That repricing happened before seven free clones existed. The market had already
 
 ## The short run, for the individual and the school
 
-For someone who needs to crop a photograph, redact a PDF or cut a two-minute video, the arithmetic is attractive. No licence, no account, no renewal, and no cancellation fee (the specific grievance Thomas has said set him off in the first place).
+For someone who needs to crop a photograph, redact a PDF or cut a two-minute video, the arithmetic is attractive. No license, no account, no renewal, and no cancellation fee (the specific grievance Thomas has said set him off in the first place).
 
 But free at the point of download isn't the same thing as free. PhotoCraft had 792 open issues on 12 October, a week after launch, and reviewers call the apps capable and glitchy at once, an early alpha that feels startlingly close to the real thing until it doesn't. None of that is scandalous for a one-week-old project. It is, however, the part of the cost that never appears on an invoice, and in a school the person absorbing it is usually an IT coordinator who didn't choose the tool and a teacher who loses the lesson.
 
@@ -64,7 +64,7 @@ Adobe's problem isn't that PhotoCraft has layers and masks. It's that the clones
 
 Kenneth Arrow set up the problem in 1962: an innovator invests only if the returns can be captured, and information is unusually hard to capture because it is cheap to copy. The empirical anchor came in Mansfield, Schwartz and Wagner's 1981 study in *The Economic Journal*, which found that around 60% of patented innovations were imitated within four years, at a cost of somewhere between 40% and 90% of the original development.
 
-That ratio decides everything. At 0.9, copying barely pays. At 0.1, the innovator's payback window shuts before it opens. What AI agents do is push the ratio down hard for one class of product: software whose behaviour is fully observable from the outside. Nobody needs Adobe's source code to rebuild a gradient tool; they need to watch what it does. That is why these are *clean-room* reimplementations and why they are probably lawful, since functionality isn't what copyright protects and *Google v. Oracle* (2021) established that even verbatim copying of interface code can be fair use.
+That ratio decides everything. At 0.9, copying barely pays. At 0.1, the innovator's payback window shuts before it opens. What AI agents do is push the ratio down hard for one class of product: software whose behavior is fully observable from the outside. Nobody needs Adobe's source code to rebuild a gradient tool; they need to watch what it does. That is why these are *clean-room* reimplementations and why they are probably lawful, since functionality isn't what copyright protects and *Google v. Oracle* (2021) established that even verbatim copying of interface code can be fair use.
 
 The pessimistic reading is that nobody will fund the next Photoshop. I think that's probably wrong, for a reason David Teece set out in 1986: when imitation is easy, the returns flow to whoever controls the complementary assets, meaning distribution, brand, installed base, service and data. Innovation carries on; it just changes address.
 
@@ -76,7 +76,7 @@ If that pattern holds, cheap copying gives us not a smaller software industry bu
 
 Writing software has become dramatically cheaper. Maintaining it hasn't, and that gap is where I'd put my attention over the next few years.
 
-GitClear's analysis of 211 million changed lines found duplicated code blocks rising sharply while refactoring, the work that keeps a codebase maintainable, fell from 25% of changed lines in 2021 to under 10% in 2024. METR's randomised trial in 2025 found experienced open-source developers working 19% *slower* with AI tools while believing they were 20% faster, though METR now says that result is outdated. Treat the direction as uncertain. We are producing code faster than we are producing evidence about what it costs to keep.
+GitClear's analysis of 211 million changed lines found duplicated code blocks rising sharply while refactoring, the work that keeps a codebase maintainable, fell from 25% of changed lines in 2021 to under 10% in 2024. METR's randomized trial in 2025 found experienced open-source developers working 19% *slower* with AI tools while believing they were 20% faster, though METR now says that result is outdated. Treat the direction as uncertain. We are producing code faster than we are producing evidence about what it costs to keep.
 
 The commons all this depends on is already stretched. Hoffmann, Nagle and Zhou at Harvard Business School put the demand-side value of widely used open-source software at $8.8 trillion against a supply-side replacement cost of $4.15 billion, and that leverage rests on a small number of maintainers, most of them unpaid. Adding seven large Rust applications to the pile in a week is a gift. It is also 792 open issues looking for a volunteer.
 
@@ -90,7 +90,7 @@ That is a fast and real increase in practical AI competence, distributed far mor
 
 ## What schools should take from this
 
-**Teaching.** If a credible clone of a professional tool can be produced in a week, tool-specific instruction depreciates faster than it used to. The durable content was never the menu structure anyway. It's the concept underneath: non-destructive editing, what a mask actually is, why colour management exists, how a timeline behaves. Teach those and the student can sit down in front of Photoshop, PhotoCraft or whatever replaces both. This is the *I — Inspect what the subject requires* step of [the WISE Framework](/wise/) doing real work.
+**Teaching.** If a credible clone of a professional tool can be produced in a week, tool-specific instruction depreciates faster than it used to. The durable content was never the menu structure anyway. It's the concept underneath: non-destructive editing, what a mask actually is, why color management exists, how a timeline behaves. Teach those and the student can sit down in front of Photoshop, PhotoCraft or whatever replaces both. This is the *I — Inspect what the subject requires* step of [the WISE Framework](/wise/) doing real work.
 
 **Careers advice.** We have spent a decade telling students that employability runs through tool proficiency. The tool is now the cheapest input in the chain. What stayed scarce is the judgment about what is worth making and whether the result is any good, which is, inconveniently for everyone designing a curriculum, also the hardest thing to assess.
 

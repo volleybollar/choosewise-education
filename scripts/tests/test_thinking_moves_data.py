@@ -30,7 +30,7 @@ CLUSTERS = {"generating": ["many-ways"],
 ORIGINAL_13 = {"divergent", "convergent", "lateral", "systems", "associative", "critical",
                "analogical", "abductive", "first principles", "inversion", "second-order",
                "janusian", "metacognitive"}
-MATHS_SCIENCE = {"Maths", "Physics", "Chemistry", "Biology", "Science"}
+MATHS_SCIENCE = {"Math", "Physics", "Chemistry", "Biology", "Science"}
 EXAMPLE_FIELDS = ["subject", "grade", "task", "look_for", "probe", "think_back"]
 ICON_COLOURS = {"#0B3A6F", "#C2793A", "#0C1A2E"}
 

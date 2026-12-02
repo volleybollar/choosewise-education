@@ -29,7 +29,7 @@ TOOLKIT = {"retrieval-practice": "/evidence/memory/", "spacing": "/evidence/memo
            "metacognition": "/evidence/self-regulated-learning/",
            "dialogic-discussion": "/evidence/questioning-discussion/",
            "belonging": "/evidence/wellbeing-motivation-agency/"}
-MATHS_SCIENCE = {"Maths", "Physics", "Chemistry", "Biology", "Science"}
+MATHS_SCIENCE = {"Math", "Physics", "Chemistry", "Biology", "Science"}
 
 
 def data():

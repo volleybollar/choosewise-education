@@ -11,7 +11,7 @@
   "goals": [
     "Check a claim the way fact-checkers do: leave the page, find out who says what, and trace the claim to its original source.",
     "Use AI to find the other side of a claim, and check that the sources it names exist and say what it claims.",
-    "Judge a claim as true, wrong or impossible to confirm, and give the source for that judgement."
+    "Judge a claim as true, wrong or impossible to confirm, and give the source for that judgment."
   ],
   "key_words": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "word": "original source",
-      "meaning": "Where a claim first came from, such as the study, the report or the organisation itself."
+      "meaning": "Where a claim first came from, such as the study, the report or the organization itself."
     },
     {
       "word": "can't confirm",
@@ -48,7 +48,7 @@
       "minutes": 4,
       "mode": "Individual",
       "title": "First impression",
-      "do": "Hand out page 1. Students read the article and tick Believe, Not sure or Doubt for each numbered claim, going on their gut feeling. No searching yet."
+      "do": "Hand out page 1. Students read the article and check Believe, Not sure or Doubt for each numbered claim, going on their gut feeling. No searching yet."
     },
     {
       "minutes": 4,
@@ -61,7 +61,7 @@
       "minutes": 12,
       "mode": "Pairs",
       "title": "Check the claims",
-      "do": "Hand out page 2. Each pair checks the two claims you gave them with a search engine and writes who says so and a verdict: true, wrong or can't confirm. Tips: search for the organisation's name on its own; look for official health or research bodies; follow a number back to where it first appeared."
+      "do": "Hand out page 2. Each pair checks the two claims you gave them with a search engine and writes who says so and a verdict: true, wrong or can't confirm. Tips: search for the organization's name on its own; look for official health or research bodies; follow a number back to where it first appeared."
     },
     {
       "minutes": 8,
@@ -79,7 +79,7 @@
       "minutes": 9,
       "mode": "All",
       "title": "Claim by claim",
-      "do": "Go through the six claims. Ask the pairs who checked each one for their verdict and source, then give the answer (see Background). Claim 1: true, CDC. Claim 2: true, a CDC report from 2015. Claim 3: wrong number: fewer than one in three US high-school students sleep at least 8 hours on school nights, so more than two in three sleep less. Claim 4: can't confirm, and almost certainly made up: no organisation of that name can be found. Claim 5: true, the American Academy of Pediatrics in 2014. Claim 6: can't confirm: many websites repeat it, but none points to a source from Einstein's lifetime. Then ask where AI helped and where it misled.",
+      "do": "Go through the six claims. Ask the pairs who checked each one for their verdict and source, then give the answer (see Background). Claim 1: true, CDC. Claim 2: true, a CDC report from 2015. Claim 3: wrong number: fewer than one in three US high-school students sleep at least 8 hours on school nights, so more than two in three sleep less. Claim 4: can't confirm, and almost certainly made up: no organization of that name can be found. Claim 5: true, the American Academy of Pediatrics in 2014. Claim 6: can't confirm: many websites repeat it, but none points to a source from Einstein's lifetime. Then ask where AI helped and where it misled.",
       "say": "AI can point you to a source. What counts is the source itself, and only once you've opened it."
     },
     {
@@ -129,9 +129,9 @@
   "language_swap": "Pages 1 and 2 have English text. Read the article on page 1 aloud in your class's language, or write your own version about a topic in your country with six claims of the same kinds, using sources you have checked. Write the column headings on page 2 in your language. The prompts work in any language, and students can search in the language that has the best sources for each claim.",
   "age_note": "In step 4, students use the AI tool your school has approved for their age. Check the table: Claude is for 18 and over, and ChatGPT needs a parent's or guardian's permission under 18. Step 4 works without AI, with the answer you saved before class.",
   "background": [
-    "Professional fact-checkers judge a page by leaving it. Instead of reading a site from top to bottom, they open new tabs and check who is behind it, what others say and where a claim first came from: this is called lateral reading. Earlier Stanford research found that fact-checkers were much less easily fooled by questionable websites than historians and undergraduates. In a randomised study with about 500 high-school students, six 50-minute lessons made students twice as likely to spot questionable websites, although by the end of the semester they still earned only half of the possible points (Stanford Graduate School of Education, 2022). The skill takes practice, so expect pairs to be slow at first.",
+    "Professional fact-checkers judge a page by leaving it. Instead of reading a site from top to bottom, they open new tabs and check who is behind it, what others say and where a claim first came from: this is called lateral reading. Earlier Stanford research found that fact-checkers were much less easily fooled by questionable websites than historians and undergraduates. In a randomized study with about 500 high-school students, six 50-minute lessons made students twice as likely to spot questionable websites, although by the end of the semester they still earned only half of the possible points (Stanford Graduate School of Education, 2022). The skill takes practice, so expect pairs to be slow at first.",
     "A chatbot's answer is like a page without an author: it can mix true and wrong claims in the same confident tone. AI can help find counter-arguments and places to look, but a source it names only counts once you have opened it and seen that it exists and says what the answer claims. Research on lateral reading of chatbot answers is still thin; the habit is the same.",
-    "The article's claims, with sources. 1: true. The CDC (US Centers for Disease Control and Prevention), citing the American Academy of Sleep Medicine, recommends 8–10 hours of sleep for teens aged 13–17. 2: true. A CDC report from 2015 says that in puberty, biological rhythms commonly shift so that adolescents become sleepy later at night. 3: wrong number. The same report says that fewer than one in three US high-school students sleep at least 8 hours on school nights, so more than two in three sleep less, not one in three. 4: can't confirm. When we searched in November 2026, we found no organisation with that name and nothing behind the 20 percent figure; treat it as made up. 5: true. In 2014 the American Academy of Pediatrics recommended that middle and high schools start no earlier than 8:30 a.m., as cited in the CDC report. 6: can't confirm. Many websites repeat it, but none we found pointed to a letter, interview or biography from Einstein's lifetime."
+    "The article's claims, with sources. 1: true. The CDC (US Centers for Disease Control and Prevention), citing the American Academy of Sleep Medicine, recommends 8–10 hours of sleep for teens aged 13–17. 2: true. A CDC report from 2015 says that in puberty, biological rhythms commonly shift so that adolescents become sleepy later at night. 3: wrong number. The same report says that fewer than one in three US high-school students sleep at least 8 hours on school nights, so more than two in three sleep less, not one in three. 4: can't confirm. When we searched in November 2026, we found no organization with that name and nothing behind the 20 percent figure; treat it as made up. 5: true. In 2014 the American Academy of Pediatrics recommended that middle and high schools start no earlier than 8:30 a.m., as cited in the CDC report. 6: can't confirm. Many websites repeat it, but none we found pointed to a letter, interview or biography from Einstein's lifetime."
   ],
   "frameworks": {
     "AILit": "Engage with AI, competence 3 (evaluate whether AI outputs should be accepted, revised or rejected: checking them against trusted sources and justifying the decision), advanced level",
@@ -165,7 +165,7 @@
     "pages": [
       {
         "title": "The article",
-        "instruction": "This article was written for this lesson. Some claims are wrong. Read it, then tick one box for each claim.",
+        "instruction": "This article was written for this lesson. Some claims are wrong. Read it, then check one box for each claim.",
         "blocks": [
           {
             "kind": "text",

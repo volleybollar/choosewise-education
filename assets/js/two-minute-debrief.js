@@ -125,10 +125,10 @@
   var KEY = 'choosewise.debrief.v1';
   var KEEP_MS = 14 * 24 * 3600 * 1000;
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-  var HINT_NO_BATCH = 'No unanalysed debriefs saved today.';
+  var HINT_NO_BATCH = 'No unanalyzed debriefs saved today.';
   var HINT_SAVE_FAILED = "Couldn't save in this browser. Copy the prompt now instead.";
   var CONFIRM_DELETE_ALL = 'Delete all saved debriefs from this browser?';
-  var HINT_ROLLUP_EMPTY = 'Tick saved debriefs or paste rows from your unit journal.';
+  var HINT_ROLLUP_EMPTY = 'Check saved debriefs or paste rows from your unit journal.';
   var WEEK_MS = 7 * 24 * 3600 * 1000;
   var EVIDENCE_PLACEHOLDER = 'On the exit ticket, 11 of 27 forgot to divide the + 5.';
   var FOLLOWUP_PLACEHOLDER = 'Check: 20 of 27 right, up from 16. Most now divide the whole side.';

@@ -259,7 +259,7 @@ def test_young_lessons_work_for_children_who_cant_read_yet():
 def test_younger_track_covers_5_8():
     t = track(YOUNGER)
     assert any("senses" in o and "sensors" in o for o in t["objectives"])
-    assert "when a page needs colour" in t["what_you_need"][0]
+    assert "when a page needs color" in t["what_you_need"][0]
 
 
 def test_no_anthropomorphic_wording():
@@ -461,7 +461,7 @@ def test_learning_from_examples_keeps_the_new_cards_apart():
 def test_lessons_with_a_photo_say_how_to_print_it():
     for lesson in lessons():
         if _blocks(lesson, "image") or _blocks(lesson, "images"):
-            assert any("colour" in line for line in lesson["before"]), lesson["id"]
+            assert any("color" in line for line in lesson["before"]), lesson["id"]
 
 
 def test_who_decides_tricky_messages_come_from_a_child():
@@ -657,7 +657,7 @@ def test_prefilled_rows_have_one_cell_per_column():
 
 # ───── 16–19 (planen 2026-11-12-ai-lessons-16-19) ─────
 
-TRADE_OFF = ("What does it make me worse at?", "If that matters, when do I practise it?",
+TRADE_OFF = ("What does it make me worse at?", "If that matters, when do I practice it?",
              "If it doesn't, it's fine to get worse at it.")
 
 
@@ -815,7 +815,7 @@ def test_does_ai_help_me_learn_lets_students_guess_about_the_same():
     """Tutorgruppen klarade provet ungefär lika bra; gissningen får inte bara erbjuda upp eller ned."""
     lesson = _lesson("does-ai-help-me-learn", OLDER)
     page = lesson["student_pdf"]["pages"][0]
-    step = next(s for s in lesson["steps"] if s["title"] == "The maths study")
+    step = next(s for s in lesson["steps"] if s["title"] == "The math study")
     assert "the same" in page["instruction"] and "the same" in step["do"]
     assert all("same?" in c for c in _blocks(lesson, "table")[0]["columns"][1:])
 
@@ -842,7 +842,7 @@ def test_older_track_overview_covers_16_19():
     """Översikten beskriver båda banden: färgutskrift, projektorn utan AI och trådarna för 16–19."""
     t = track(OLDER)
     needs = " ".join(t["what_you_need"])
-    assert "print well in black and white." not in needs and "colour" in needs
+    assert "print well in black and white." not in needs and "color" in needs
     assert "without AI" in next(line for line in t["what_you_need"] if "projector" in line)
     threads = {th["name"]: th["line"] for th in t["threads"]}
     assert "when to say that AI was used" in threads["AI-made content"]

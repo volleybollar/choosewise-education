@@ -278,7 +278,7 @@ def _page(lesson: dict, page: dict, n: int, total: int, rights: str) -> str:
     blocks = "".join(BLOCKS[b["kind"]](b) for b in page["blocks"])
     rights_line = ""
     if n == 1:  # användningsraden, och krediten för kortbilderna (MIT) när PDF:en har sådana
-        credit = " Card pictures: Tabler Icons (MIT licence)." if _uses_icons(lesson) else ""
+        credit = " Card pictures: Tabler Icons (MIT license)." if _uses_icons(lesson) else ""
         rights_line = f'<p class="rights">{escape(rights)}{credit}</p>'
     return (
         f'<section class="page">'

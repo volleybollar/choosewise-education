@@ -28,7 +28,7 @@
       "id": "memory-learning-science/cognitive-load-analyser",
       "manning_name": "cognitive-load-analyser",
       "display_title": "Cognitive Load Analyser",
-      "description": "Analyse a learning task for cognitive load problems and recommend specific design improvements.",
+      "description": "Analyze a learning task for cognitive load problems and recommend specific design improvements.",
       "tags": ["cognitive-load", "task-design", "scaffolding", "instructional-design", "working-memory"],
       "effect_months": null,
       "effect_months_source": null,
@@ -83,13 +83,13 @@
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/memory-learning-science/elaborative-interrogation-generator/SKILL.md",
       "verification_status": "partial",
-      "evidence_note": "Mostly undergraduates and short, surface-level tests. Primary school: 0.38."
+      "evidence_note": "Mostly undergraduates and short, surface-level tests. Elementary school: 0.38."
     },
     {
       "id": "memory-learning-science/feedback-quality-analyser",
       "manning_name": "feedback-quality-analyser",
       "display_title": "Feedback Quality Analyser & Rewriter",
-      "description": "Analyse existing written feedback for quality, specificity, actionability, and impact on student learning.",
+      "description": "Analyze existing written feedback for quality, specificity, actionability, and impact on student learning.",
       "tags": ["feedback", "formative-assessment", "metacognition", "writing", "assessment"],
       "effect_months": 6,
       "effect_months_source": "EEF Toolkit — Feedback strand",
@@ -122,7 +122,7 @@
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/memory-learning-science/interleaving-unit-planner/SKILL.md",
       "verification_status": "partial",
-      "evidence_note": "Mostly learning to tell categories apart, such as painting styles. Maths tasks: 0.34; word learning favoured blocked practice."
+      "evidence_note": "Mostly learning to tell categories apart, such as painting styles. Math tasks: 0.34; word learning favored blocked practice."
     },
     {
       "id": "memory-learning-science/retrieval-practice-generator",
@@ -162,7 +162,7 @@
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/memory-learning-science/worked-example-fading-designer/SKILL.md",
       "verification_status": "partial",
-      "evidence_note": "Worked examples in mathematics, primary school to university. Fading was not tested separately, and adding self-explanation prompts to worked examples lowered the effect."
+      "evidence_note": "Worked examples in mathematics, elementary school to university. Fading was not tested separately, and adding self-explanation prompts to worked examples lowered the effect."
     }
   ]
 }

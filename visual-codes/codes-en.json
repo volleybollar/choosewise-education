@@ -128,7 +128,7 @@
         },
         {
           "code": "/forceanalysis",
-          "description": "Visualises the forces at play — pressure, weight, lift, stress.",
+          "description": "Visualizes the forces at play — pressure, weight, lift, stress.",
           "before": "images/airplane-before.webp",
           "after": "images/airplane-forceanalysis.webp"
         },
@@ -283,7 +283,7 @@
           "description": "Identifies which material each part is made of.",
           "before": "images/bicycle-before.webp",
           "after": "images/bicycle-materialmap.webp",
-          "addition": "colour-code every region by the material it is made of — steel, aluminium, rubber, leather, plastic — with a colour key, not by part name"
+          "addition": "color-code every region by the material it is made of — steel, aluminum, rubber, leather, plastic — with a color key, not by part name"
         }
       ]
     },

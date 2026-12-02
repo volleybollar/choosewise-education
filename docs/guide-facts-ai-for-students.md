@@ -537,7 +537,7 @@ skriptet ovan — ingen tabell i det här avsnittet får någonsin fyllas i för
 # `borttaget` om en legitim förekomst kvarstår) — skillnaden här är att
 # undantaget gäller ANKRINGEN av samma post, inte att posten saknar vaktrad
 # helt.
-S01 | en | teachers and school leaders who want to choose tools with judgement, not hype | borttaget
+S01 | en | teachers and school leaders who want to choose tools with judgment, not hype | borttaget
 S01 | en | for educators | aktiv
 #
 # S02 — datumstämpeln, samma klass som Apples A13. Satt om från `April 2026`
@@ -632,9 +632,9 @@ S34 | en | affective-motivational states | aktiv
 # ankare utan undantag (regel 3's huvudfall, inte dess undantag).
 S29 | en | minimal risk | borttaget
 S29 | en | Minimal or no risk | aktiv
-S28 | en | 2 February 2025 | aktiv
+S28 | en | February 2, 2025 | aktiv
 S28 | en | Article 4 | aktiv
-S28 | en | 2 December 2027 | aktiv
+S28 | en | December 2, 2027 | aktiv
 S28 | en | Article 16 | aktiv
 S28 | en | Article 26 | aktiv
 #

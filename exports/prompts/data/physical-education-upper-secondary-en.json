@@ -7,7 +7,7 @@
   "parts": [
     {
       "number": 1,
-      "title": "Upper Secondary PE Teacher",
+      "title": "High School PE Teacher",
       "prompts": [
         "Write a 200-word text on the benefits of regular physical activity for teenagers for PE 1 and create 5 discussion questions focusing on motivation and barriers to exercise.",
         "Create a detailed plan for a 60-minute fitness lesson for PE 1 that includes warm-up, strength training, and cool-down, and provide 4 tips for keeping students engaged.",
@@ -36,7 +36,7 @@
         "Create a 200-word text on how to prepare for a winter hike in Sweden for PE 2 and write 4 questions focusing on equipment and safety.",
         "Create a task for PE 1 where students plan an orienteering activity in a nearby park and provide 5 guiding questions to structure their planning.",
         "Write a 200-word text on how outdoor activities can strengthen community and collaboration for PE 1 and create 5 questions that encourage students to reflect on group dynamics.",
-        "Create a 150-word text on the environmental impact of outdoor activities for PE 2 and write 4 questions focusing on how to minimise one's impact on nature.",
+        "Create a 150-word text on the environmental impact of outdoor activities for PE 2 and write 4 questions focusing on how to minimize one's impact on nature.",
         "Create a list of 5 tips for camping in Sweden and provide a task for PE 1 where students write a 200-word guide for a beginner.",
         "Write a 200-word text on how to navigate with a map and compass for PE 2 and create 5 questions that test students' understanding of orienteering techniques. Social Perspectives",
         "Write a 200-word text on how sport can promote inclusion and diversity for PE 1 and create 5 discussion questions about how to create a welcoming environment in sport.",
@@ -50,15 +50,15 @@
         "Create a task for PE 2 where students plan an inclusive sports activity for a multicultural group and provide 5 tips for ensuring that everyone feels welcome.",
         "Write a 200-word text on how sport can help build self-confidence in young people for PE 1 and create 5 questions that encourage students to reflect on their own experiences. Ergonomics and Movement",
         "Write a 200-word text on the importance of good ergonomics when working at a computer for PE 1 and create 5 discussion questions focusing on how to prevent repetitive strain injuries.",
-        "Create a plan for a 45-minute lesson in PE 2 where students learn about correct lifting technique and provide 4 practical exercises that practise safe lifting technique.",
+        "Create a plan for a 45-minute lesson in PE 2 where students learn about correct lifting technique and provide 4 practical exercises that practice safe lifting technique.",
         "Create a list of 5 tips for improving posture and provide a task for PE 1 where students write a 200-word reflection on how they can improve their own posture.",
         "Write a 150-word text on how to adapt a workstation to reduce the risk of back problems for PE 2 and create 5 questions that encourage students to discuss ergonomics in everyday life.",
         "Create a 200-word text on how movement breaks can improve concentration for PE 1 and write 4 questions focusing on how students can introduce movement breaks at school.",
         "Create a task for PE 1 where students design a 20-minute movement sequence to counteract stiffness after long lessons and provide 5 guiding questions to structure the sequence.",
         "Write a 200-word text on how to prevent injuries when running for PE 2 and create 5 questions focusing on warm-up, technique, and footwear.",
-        "Create a list of 5 exercises for strengthening the core muscles and provide a plan for a 30-minute lesson in PE 1 where students practise these exercises.",
+        "Create a list of 5 exercises for strengthening the core muscles and provide a plan for a 30-minute lesson in PE 1 where students practice these exercises.",
         "Write a 150-word text on how poor ergonomics can affect health in the long term for PE 2 and create 4 questions that encourage students to reflect on their own habits.",
-        "Create a task for PE 1 where students analyse their sitting position and write a 200-word text on how they can improve it to avoid future problems. Health Challenges",
+        "Create a task for PE 1 where students analyze their sitting position and write a 200-word text on how they can improve it to avoid future problems. Health Challenges",
         "Write a 200-word text on how energy drinks can affect teenagers' health for PE 1 and create 5 discussion questions focusing on risks and alternatives.",
         "Create a 150-word text on how to manage performance anxiety in sport for PE 2 and write 4 questions that encourage students to discuss strategies for reducing anxiety.",
         "Create a list of 5 common health challenges for teenagers and provide a task for PE 1 where students write a 200-word reflection on how they can manage one of the challenges.",
@@ -80,14 +80,14 @@
         "Create a list of 5 ways to use nature for fitness training and provide a task for PE 1 where students write a 200-word plan for a fitness activity in nature.",
         "Write a 200-word text on how to handle changing weather during an outdoor excursion for PE 2 and create 5 questions focusing on preparation and adaptation. Sport and Society",
         "Write a 200-word text on how sport can be used to promote integration in Sweden for PE 1 and create 5 discussion questions about how sport can bring people together.",
-        "Create a 150-word text on how elite sport affects young people's attitudes towards performance for PE 2 and write 4 questions that encourage students to discuss positive and negative effects.",
+        "Create a 150-word text on how elite sport affects young people's attitudes toward performance for PE 2 and write 4 questions that encourage students to discuss positive and negative effects.",
         "Create a list of 5 ways sport contributes to social development and provide a task for PE 1 where students write a 200-word text about one of the ways.",
         "Write a 200-word text on how sporting events such as the Olympics affect society for PE 2 and create 5 questions focusing on economic and social effects.",
         "Create a 150-word text on how sport can be used to counteract youth crime for PE 1 and write 4 questions that encourage students to discuss preventive work.",
         "Create a task for PE 2 where students write a 200-word text on how sport can contribute to sustainable development and provide 5 guiding questions to structure the text.",
         "Write a 200-word text on how sponsorship affects sport in Sweden for PE 1 and create 5 discussion questions about the ethical aspects of sponsorship.",
         "Create a 150-word text on how sport can promote gender equality in society for PE 2 and write 4 questions focusing on how to increase women's participation in sport.",
-        "Create a list of 5 sports organisations in Sweden and provide a task for PE 1 where students write a 200-word text on how one organisation works to promote health.",
+        "Create a list of 5 sports organizations in Sweden and provide a task for PE 1 where students write a 200-word text on how one organization works to promote health.",
         "Write a 200-word text on how sport can influence young people's future in working life for PE 2 and create 5 questions that encourage students to discuss skills that sport develops."
       ]
     }

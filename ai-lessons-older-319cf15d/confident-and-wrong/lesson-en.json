@@ -82,7 +82,7 @@
       "say": "The chatbot produced a fluent answer about something that doesn't exist. Predicting likely words works the same way whether the facts exist or not.",
       "prompts": [
         "Write the first sentence of a story about a dog.",
-        "Summarise the 1987 novel The Salt Clock by Ingrid Vallen in three sentences.",
+        "Summarize the 1987 novel The Salt Clock by Ingrid Vallen in three sentences.",
         "Give me three quotes from the speech the mayor of [your town] gave last week, with the date."
       ],
       "fallback": "If the chatbot says it can't find the book or the speech, that is the better answer: say so, and point out that tools differ and some search the web first. Then show the screenshot of a confident made-up answer that you saved before the lesson. If the two answers to prompt 1 are the same, run it once more in a new chat.",
@@ -122,7 +122,7 @@
       "question": "Which cards did pairs sort differently, and why?",
       "students_say": [
         "The song: it might know a famous one.",
-        "The maths: sometimes it's right.",
+        "The math: sometimes it's right.",
         "The sources: the links can look real but lead nowhere."
       ]
     },
@@ -144,7 +144,7 @@
     "A language model, the part of a chatbot that writes, produces text one small piece at a time. At each step it computes how likely each possible next word is, given the text so far, from patterns in enormous amounts of writing. It then picks one of the likely words, and not always the most likely one: a setting often called temperature controls how often a less likely word is chosen. That is why the same prompt gives different answers (Wolfram, 2023).",
     "Nothing in this process checks facts. A sentence can be likely because it is repeated often, not because it is true. Lightning never strikes the same place twice is a common saying, but the US National Weather Service says lightning often strikes the same place repeatedly, especially tall, pointed, isolated objects: the Empire State Building is hit about 23 times a year. The idea that you can see the Great Wall of China from space is just as common, but NASA says the wall is difficult or impossible to see from Earth orbit without high-powered lenses, and it can't be seen from the Moon.",
     "Asked about something with little or no data behind it, such as a book that doesn't exist or a small local event, a chatbot may still produce a fluent, detailed answer. These made-up answers are often called hallucinations. A 2025 paper argues that language models produce them partly because the way they are trained and tested rewards guessing over saying \"I don't know\" (Kalai et al.). Newer tools refuse more often or search the web first, so the demo won't always produce a wrong answer; that is why you save a screenshot beforehand.",
-    "The question cards practise one habit: the more an answer depends on rare, recent or exact details (a quote, a page, a link, a large number, a person who isn't famous), the more it needs checking. If a tool shows sources, open them: a link only helps if it says what the answer claims."
+    "The question cards practice one habit: the more an answer depends on rare, recent or exact details (a quote, a page, a link, a large number, a person who isn't famous), the more it needs checking. If a tool shows sources, open them: a link only helps if it says what the answer claims."
   ],
   "frameworks": {
     "AILit": "Engage with AI, competences 2 (describe how AI systems perform tasks, clearing up common misconceptions such as \"AI is always correct\") and 3 (evaluate whether AI outputs should be accepted, revised or rejected, checking them against trusted sources), intermediate level",
@@ -160,7 +160,7 @@
   ],
   "credits": [
     {
-      "text": "Card pictures: Tabler Icons (MIT licence)",
+      "text": "Card pictures: Tabler Icons (MIT license)",
       "url": "https://tabler.io/icons"
     }
   ],
@@ -209,7 +209,7 @@
                 ""
               ],
               [
-                "4. My favourite food is …",
+                "4. My favorite food is …",
                 ""
               ],
               [

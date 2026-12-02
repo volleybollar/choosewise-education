@@ -18,7 +18,7 @@
     {
       "id": "maths-equations",
       "title": "Two-step equations",
-      "group": "8B maths",
+      "group": "8B math",
       "grade": 8,
       "goal": "Solve two-step equations such as 3x + 5 = 20.",
       "evidence": "On question 2 of the exit ticket, 11 of 27 divided by 3 first but left the + 5 unchanged. Several wrote x + 5 = 20 ÷ 3.",
@@ -38,11 +38,11 @@
       "grade": 6,
       "goal": "Explain why we have day and night: the Earth turns on its axis.",
       "evidence": "Only a feeling. When I asked, many said the Sun goes round the Earth, and the nods looked unsure.",
-      "surprise": "The globe-and-torch demonstration took longer than planned, so there was no time for students to explain it back.",
+      "surprise": "The globe-and-flashlight demonstration took longer than planned, so there was no time for students to explain it back.",
       "next": "The seasons, Monday.",
       "reply": {
         "likely_causes": "1. A common misconception: everyday experience says the Sun moves across the sky, and one demonstration is not enough to replace that idea. If this is the cause, students say “the Sun moves” even right after the demonstration.\n2. Students watched but never had to explain: the demonstration ran out of time, so nobody put the idea into their own words. If this is the cause, students can repeat “the Earth spins” but cannot use it to explain why it is night in another country.",
-        "next_lesson": "Before the seasons, pairs use a torch and a ball to show day and night to each other, and each pair writes one sentence that starts “It is night when…” (7 min).",
+        "next_lesson": "Before the seasons, pairs use a flashlight and a ball to show day and night to each other, and each pair writes one sentence that starts “It is night when…” (7 min).",
         "check_first": "On your mini whiteboard: When it is day here, it is night in Australia. Why?\nMove on if about 4 in 5 mention the Earth turning, not the Sun moving. To turn your feeling into evidence, count how many boards say the Sun goes away.",
         "one_question": "Which part of the seasons lesson depends on students already picturing the Earth turning?"
       }
@@ -57,7 +57,7 @@
       "surprise": "Students who talked well in pairs wrote much weaker sentences.",
       "next": "Paragraph writing on the same story, Wednesday.",
       "reply": {
-        "likely_causes": "1. Students do not yet know what “explain the effect” looks like on paper: retelling and naming a technique feel like analysis to them. If this is the cause, a model sentence will change the answers quickly.\n2. The talk did not carry over into writing: in pairs they analysed, but nobody turned the talk into a written sentence before the exit ticket. If this is the cause, students can say the effect aloud but still write a retelling.",
+        "likely_causes": "1. Students do not yet know what “explain the effect” looks like on paper: retelling and naming a technique feel like analysis to them. If this is the cause, a model sentence will change the answers quickly.\n2. The talk did not carry over into writing: in pairs they analyzed, but nobody turned the talk into a written sentence before the exit ticket. If this is the cause, students can say the effect aloud but still write a retelling.",
         "next_lesson": "Show three sentences about the same quotation: one that retells, one that names a technique and one that explains the effect. Students rank them and say why, then rewrite their own exit ticket sentence (10 min).",
         "check_first": "“The door creaked open, slowly.” In one sentence, explain how this line builds tension.\nMove on to paragraphs if about 4 in 5 say what the reader feels or expects, not only what happens.",
         "one_question": "What do your strongest pair talkers do differently when they write?"
@@ -73,7 +73,7 @@
       "surprise": "The six who missed the check had all been absent from the first lesson on the Treaty.",
       "next": "Source analysis on the Treaty, Friday.",
       "reply": {
-        "likely_causes": "1. Students know the terms but not the link to resentment: they list war guilt, reparations and lost land without saying why Germans felt humiliated. If this is the cause, answers improve once students practise adding “because” after each term.\n2. Missing prior knowledge for the six who were absent: they never met the terms, so they cannot explain them. If this is the cause, those six will also struggle with the sources on Friday.",
+        "likely_causes": "1. Students know the terms but not the link to resentment: they list war guilt, reparations and lost land without saying why Germans felt humiliated. If this is the cause, answers improve once students practice adding “because” after each term.\n2. Missing prior knowledge for the six who were absent: they never met the terms, so they cannot explain them. If this is the cause, those six will also struggle with the sources on Friday.",
         "next_lesson": "Give everyone a “term, because, so” frame for two terms, and give the six who were absent a short summary card of the terms to read first (8 min).",
         "check_first": "Complete the sentence: The war guilt clause caused resentment in Germany because … so …\nMove on to the sources if about 4 in 5 explain why, not only what.",
         "one_question": "How will you know on Friday whether the six who were absent have caught up?"
@@ -84,7 +84,7 @@
     "debriefs": [
       {
         "date": "2026-10-26",
-        "group": "8B maths",
+        "group": "8B math",
         "goal": "Solve two-step equations.",
         "evidence": "11 of 27 forgot to divide the + 5.",
         "surprise": "Practice started with 8 minutes left.",
@@ -92,7 +92,7 @@
       },
       {
         "date": "2026-10-27",
-        "group": "8B maths",
+        "group": "8B math",
         "goal": "Solve two-step equations.",
         "evidence": "Check: 20 of 27 right, up from 16.",
         "surprise": "None.",
@@ -116,8 +116,8 @@
       }
     ],
     "reply": {
-      "patterns": "1. Time ran out at the end of three of four lessons: practice or the exit ticket was squeezed into the last minutes (26 Oct 8B maths, 28 Oct 9D science, 30 Oct 10B English).\n2. The one lesson with no timing problem had the strongest check (27 Oct 8B maths: 20 of 27 right).",
-      "what_worked": "Opening 8B maths with worked examples: the check rose from 16 to 20 of 27 right (26 and 27 Oct).",
+      "patterns": "1. Time ran out at the end of three of four lessons: practice or the exit ticket was squeezed into the last minutes (26 Oct 8B math, 28 Oct 9D science, 30 Oct 10B English).\n2. The one lesson with no timing problem had the strongest check (27 Oct 8B math: 20 of 27 right).",
+      "what_worked": "Opening 8B math with worked examples: the check rose from 16 to 20 of 27 right (26 and 27 Oct).",
       "one_change": "Set a timer for the end of your explanation and protect the last 15 minutes for practice, even if the demonstration is not finished.",
       "one_question": "Which part of your explanations could students read or watch instead, so that practice starts earlier?"
     }
@@ -151,7 +151,7 @@
       "student_text": "Exit ticket\n[One question] A … B … C … D …\nExample: Where does most of the mass of a dry log come from?\nA the soil  B water  C the air  D sunlight",
       "forms_steps": [
         "Go to forms.office.com and choose New Quiz, so Forms can mark the right answer.",
-        "Add a Choice question and paste the question and options. Tick the correct option.",
+        "Add a Choice question and paste the question and options. Check the correct option.",
         "In Settings, untick “Record name”.",
         "Share the link or show the QR code at the end of the lesson.",
         "Open the Responses tab: it shows how many chose each option."

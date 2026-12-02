@@ -167,7 +167,7 @@ def render_section(sec: dict) -> str:
     out.append('<p class="pp-prompts__note">' + escape(PROMPTS_NOTE) + "</p>")
     out.append(
         '<p class="tm-privacy"><strong>Do not include student names or student work.</strong> '
-        "Fill in the brackets afterwards, outside AI.</p>"
+        "Fill in the brackets afterward, outside AI.</p>"
     )
     out.append('<div class="pp-prompts">' + "".join(_render_prompt(p) for p in sec["prompts"]) + "</div>")
     if sec.get("links"):

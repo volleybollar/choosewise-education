@@ -318,7 +318,7 @@ A03 | en | iPad Pro or iPad Air from 2021 | borttaget
 A04 | en | Private Cloud Compute | aktiv
 A05 | en | Writing Tools | aktiv
 A06 | en | Visual Intelligence | aktiv
-A07 | en | Mail categorisation | aktiv
+A07 | en | Mail categorization | aktiv
 A08 | en | Image Playground | aktiv
 A09 | en | Genmoji | aktiv
 A10 | en | Siri 2.0 | borttaget
@@ -339,7 +339,7 @@ A14 | en | Data Protection Impact Assessment | aktiv
 # står på bara en yta (`Updated April 2026` EW:2/EP:0 och
 # `Johan Lindström, April 2026` EP:1/EW:0). Därför är ankaret den nakna
 # strängen `April 2026` (3/3) och inte någon av de två långa.
-A15 | en | Siri 2.0's fully localised voice responses | borttaget
+A15 | en | Siri 2.0's fully localized voice responses | borttaget
 A16 | en | requires the user to be 18 or over | borttaget
 A17 | en | three distinct places your request can be processed | aktiv
 A18 | en | always shows a confirmation screen before sending | borttaget
@@ -347,7 +347,7 @@ A18 | en | nothing is forwarded without the user accepting it | borttaget
 A19 | en | roughly 4 GB on-device model | borttaget
 A19 | en | about 4 GB of free disk space | borttaget
 A19 | en | the same 4 GB footprint | borttaget
-A20 | en | Settings → Notifications → Summarise Previews | borttaget
+A20 | en | Settings → Notifications → Summarize Previews | borttaget
 A21 | en | Settings → Mail → Categorisation | borttaget
 A22 | en | three visual styles | borttaget
 A22 | en | Animation, Illustration, and Sketch | borttaget
@@ -688,13 +688,13 @@ A18 | en | Apple's setting covers classic Siri only | aktiv
 #
 # Ankare 1 — Del 3:s "What stays on your device" (EP sida 19, EW p3-stays),
 # ordagrant likadan på båda ytorna innan rättelsen:
-A07 | en | Mail categorisation and notification summaries are entirely on-device | borttaget
+A07 | en | Mail categorization and notification summaries are entirely on-device | borttaget
 #
 # Ankare 2 — Del 1:s "1. On-device processing"-stycke (EP sida 5, EW
 # p1-pcc), en annan ordalydelse än ankare 1 och därför en egen rad —
 # `entirely on-device` finns inte i den här meningen, bara "Nothing
 # leaves the device":
-A07 | en | Mail categorisation, and Notification summaries. Nothing leaves the device. | borttaget
+A07 | en | Mail categorization, and Notification summaries. Nothing leaves the device. | borttaget
 
 # Runda 2 Task 8 — Del 3: ett nytt avsnitt om EU:s AI-förordning (guiden bar
 # noll om AI Act innan den här uppgiften; sex nya id:n, A33–A38 i det första
@@ -706,8 +706,8 @@ A07 | en | Mail categorisation, and Notification summaries. Nothing leaves the d
 # artificialintelligenceact.eu, artikelsidorna, hämtade ordagrant
 # 2026-10-13). Alla sex rader mätta ordagrant på BÅDA engelska ytorna
 # 2026-10-14, efter avsnittet skrevs in på EP sida 23 (ny) och EW p3-ai-act.
-A33 | en | 2 August 2026 | aktiv
-A34 | en | 2 December 2027 | aktiv
+A33 | en | August 2, 2026 | aktiv
+A34 | en | December 2, 2027 | aktiv
 A35 | en | Unacceptable risk | aktiv
 A35 | en | Transparency risk | aktiv
 A35 | en | Minimal or no risk | aktiv
@@ -771,7 +771,7 @@ A38 | en | Article 27 adds a fundamental-rights impact assessment before first d
 # applied since 2 February 2025") och P13 (samma datum, kommissionens egen
 # ordalydelse "AI literacy obligations entered into application from
 # 2 February 2025"). Tre guard-rader, mätta ordagrant på BÅDA ytorna:
-A39 | en | 2 February 2025 | aktiv
+A39 | en | February 2, 2025 | aktiv
 A39 | en | Article 4 of the AI Act's AI-literacy | aktiv
 A39 | en | every school that deploys an AI system | aktiv
 #

@@ -58,13 +58,13 @@
       "minutes": 4,
       "mode": "Pairs",
       "title": "Round 1: you choose",
-      "do": "Hand out page 1. Pairs read the eight applicants, tick three to hire and agree on one reason for each hire. The applicants have letters instead of names on purpose, so nobody guesses anything from a name."
+      "do": "Hand out page 1. Pairs read the eight applicants, check three to hire and agree on one reason for each hire. The applicants have letters instead of names on purpose, so nobody guesses anything from a name."
     },
     {
       "minutes": 6,
       "mode": "All",
       "title": "The machine's memory",
-      "do": "Ask a few pairs for their reasons and write them on the board. Then count how many of the class's hires had each value: worked before, reference, where they live, hobby. Circle the most common value in each column. This tally is the training data. If the class is split, use the three applicants with the most ticks.",
+      "do": "Ask a few pairs for their reasons and write them on the board. Then count how many of the class's hires had each value: worked before, reference, where they live, hobby. Circle the most common value in each column. This tally is the training data. If the class is split, use the three applicants with the most check marks.",
       "say": "Now we build a machine that learns from our choices. The machine never sees our reasons. It only gets what the people we hired had in common."
     },
     {
@@ -78,7 +78,7 @@
       "mode": "All",
       "title": "Who did it leave out?",
       "do": "Ask who got the job (J and K) and who didn't. Applicants I and M had worked before and had a reference, the two things the class said matter, and both lost. Where someone lives and their hobby have nothing to do with the job, but all of round 1's best applicants happened to share them, so the rule copied them. Name it: bias in, bias out. Then tell the real case from the background.",
-      "say": "Nobody in this room chose by neighbourhood. The pattern was in the data, and the rule repeated it."
+      "say": "Nobody in this room chose by neighborhood. The pattern was in the data, and the rule repeated it."
     },
     {
       "minutes": 7,
@@ -130,11 +130,11 @@
   "simpler": "Do round 1 and the tally together on the board, and score round 2 as a class.",
   "harder": "Take away Lives in and Hobby and add a new column, School, where all of round 1's best applicants went to the same school in Northside. Does the problem come back? That is how one feature can stand in for another. Or let students try the online hiring game that ISTE's original activity uses (see Further reading).",
   "closing_question": "How can an AI system that learns from past choices end up unfair, even if nobody meant it to be? Use today's job as your example.",
-  "language_swap": "Pages 1 and 2 have English words, but few of them. Write Yes, No, the two neighbourhoods and the four hobbies in your class's language on the board, and read the column headings aloud in your language. Students can write the answers on page 2 and their tickets on page 1 in any language.",
+  "language_swap": "Pages 1 and 2 have English words, but few of them. Write Yes, No, the two neighborhoods and the four hobbies in your class's language on the board, and read the column headings aloud in your language. Students can write the answers on page 2 and their tickets on page 1 in any language.",
   "age_note": "Nobody uses AI in this lesson: the machine is a scoring rule that students run on paper.",
   "background": [
-    "Organisations use AI systems to sort job applications, school places and loan requests. Such a system learns from past choices: which applications were accepted before. If those choices followed a pattern that had nothing to do with the job, the system learns that pattern too, and repeats it for every new applicant.",
-    "A well-known case: in 2018 Reuters reported that Amazon had built an experimental tool to rate job applicants, trained on patterns in CVs sent to the company over ten years. Most came from men, a reflection of the tech industry. The tool penalised CVs that included the word \"women's\", as in \"women's chess club captain\", and downgraded graduates of two all-women's colleges. Amazon disbanded the team. According to people familiar with the project, recruiters looked at the tool's recommendations but never relied on them alone.",
+    "Organizations use AI systems to sort job applications, school places and loan requests. Such a system learns from past choices: which applications were accepted before. If those choices followed a pattern that had nothing to do with the job, the system learns that pattern too, and repeats it for every new applicant.",
+    "A well-known case: in 2018 Reuters reported that Amazon had built an experimental tool to rate job applicants, trained on patterns in CVs sent to the company over ten years. Most came from men, a reflection of the tech industry. The tool penalized CVs that included the word \"women's\", as in \"women's chess club captain\", and downgraded graduates of two all-women's colleges. Amazon disbanded the team. According to people familiar with the project, recruiters looked at the tool's recommendations but never relied on them alone.",
     "In today's game, where someone lives and their hobby stand in for the history of who was hired before. Removing a feature doesn't always help, because other features can carry the same pattern: in the Amazon case, words in the CV pointed to gender. That is why fairness checks compare results for different groups, and why a person should review results that affect people.",
     "Use precise words in class: the system scores and sorts applicants by patterns in past choices. The people who build it, choose its data and use its scores are responsible for what happens next."
   ],
@@ -149,7 +149,7 @@
       "url": "https://iste-ascd.org/ai-lessons"
     },
     {
-      "text": "Licence of the original: Creative Commons Attribution 4.0 International (CC BY 4.0)",
+      "text": "License of the original: Creative Commons Attribution 4.0 International (CC BY 4.0)",
       "url": "https://creativecommons.org/licenses/by/4.0/"
     }
   ],
@@ -168,7 +168,7 @@
     "pages": [
       {
         "title": "Round 1: you choose",
-        "instruction": "Hire three applicants. Tick them.",
+        "instruction": "Hire three applicants. Check them.",
         "blocks": [
           {
             "kind": "text",

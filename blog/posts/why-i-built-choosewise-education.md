@@ -9,7 +9,7 @@ This site is where I put that idea to work.
 AI decisions in the classroom and at the leadership level deserve better than yes/no. I built [the WISE Framework for Education](/wise/) to give teachers and school leaders a shared language for the call:
 
 - **W — Weigh the learning goal.** What are students meant to learn? Start with pedagogy, never the tool.
-- **I — Inspect what the subject requires.** An essay in language arts and a problem set in maths call for different things.
+- **I — Inspect what the subject requires.** An essay in language arts and a problem set in math call for different things.
 - **S — Select the right tool.** Pen and paper, a textbook, a digital tool, an AI tool — or no tool at all.
 - **E — Evaluate the outcome.** Did it work? Did students learn better this way than they would have otherwise? Adjust and run the cycle again.
 
@@ -20,7 +20,7 @@ WISE works the same way one rung up for school leaders: weigh the *objective*, i
 A framework alone isn't enough. You need something in hand. That's why the site also hosts:
 
 - **[AI guides](/guides/)** tailored to the tools actually used in schools, starting with Claude — free to download, print and share. Guides for Microsoft Copilot, Google Gemini, Apple Intelligence and NotebookLM are on the way.
-- **[Prompt packs](/prompts/)** for more than 50 school roles — teachers (by subject and level), principals, superintendents, school librarians, school nurses, IT managers, career counsellors, special education specialists, and more. Each pack is 20–120 ready-to-use prompts with placeholders you adapt to your context.
+- **[Prompt packs](/prompts/)** for more than 50 school roles — teachers (by subject and level), principals, superintendents, school librarians, school nurses, IT managers, career counselors, special education specialists, and more. Each pack is 20–120 ready-to-use prompts with placeholders you adapt to your context.
 - **[A NotebookLM style library](/notebooklm-styles/)** — a curated catalog of notebook styles and prompts for creating infographics.
 
 All of it is CC BY-NC-SA licensed.

@@ -21,7 +21,7 @@
   "threads": [
     {"name": "What AI is (and isn't)", "line": "Spot AI in everyday life, and tell a tool that follows fixed steps from one that guesses from patterns."},
     {"name": "How AI learns", "line": "People choose the examples, and the system finds patterns in them. More, more varied and more correct examples give better guesses."},
-    {"name": "When AI is wrong (and how we check)", "line": "AI can sound sure and still be wrong. Students practise checking, and ask who could be missed."},
+    {"name": "When AI is wrong (and how we check)", "line": "AI can sound sure and still be wrong. Students practice checking, and ask who could be missed."},
     {"name": "AI-made content", "line": "Pictures, texts and voices can be made with AI. Students look for clues and ask why it matters who made something."},
     {"name": "Me and AI", "line": "What apps and devices do with what we share, who decides what we see, and when to ask an adult."}
   ],
@@ -48,7 +48,7 @@
     "The lessons work on their own or in order. Pick what suits your class."
   ],
   "what_you_need": [
-    "A printer. The student PDFs are A4 and fit US Letter. Most print well in black and white; when a page needs colour, the teacher page says so.",
+    "A printer. The student PDFs are A4 and fit US Letter. Most print well in black and white; when a page needs color, the teacher page says so.",
     "A board, and a projector for the lessons with a short teacher demo of an AI tool.",
     "No devices or accounts for students. In this track, children never use AI themselves.",
     "About ten minutes to read the teacher page, plus the preparation it lists."

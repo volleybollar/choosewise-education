@@ -11,7 +11,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from conftest_debrief import browser, fill, page, site  # noqa: E402,F401
 
-D = {"group": "8B maths", "grade": "8", "goal": "Solve two-step equations.",
+D = {"group": "8B math", "grade": "8", "goal": "Solve two-step equations.",
      "evidence": "11 of 27 forgot to divide the + 5.", "surprise": "", "next": "Word problems, Thursday."}
 
 DEBRIEF_FORMAT = """Reply in plain text, no tables, in exactly this format:
@@ -22,7 +22,7 @@ ONE QUESTION: one question back to the teacher, to think further."""
 
 EXPECTED_DEBRIEF = """Do not include student names or student results in this conversation.
 
-You are helping a Grade 8 teacher think through a lesson with 8B maths that did not go as planned. Base everything on what the teacher writes below, and tie every point to this lesson's content.
+You are helping a Grade 8 teacher think through a lesson with 8B math that did not go as planned. Base everything on what the teacher writes below, and tie every point to this lesson's content.
 
 Goal: Solve two-step equations.
 Evidence: 11 of 27 forgot to divide the + 5.
@@ -84,7 +84,7 @@ def test_batch_prompt_numbers_each_debrief(page):
     text = call(page, "buildBatchPrompt", [D, dict(D, group="10A English", grade="10")])
     assert text.startswith("Do not include student names or student results in this conversation.\n\n")
     assert "You are helping a teacher think through 2 lessons from today that did not go as planned." in text
-    assert "DEBRIEF 1: 8B maths, Grade 8\nGoal: Solve two-step equations." in text
+    assert "DEBRIEF 1: 8B math, Grade 8\nGoal: Solve two-step equations." in text
     assert "DEBRIEF 2: 10A English, Grade 10" in text
     assert "Reply in plain text, no tables. For each debrief, write its number and group as a heading, then exactly this format:" in text
     assert text.count("LIKELY CAUSES:") == 1 and text.count("ONE QUESTION:") == 1
@@ -97,11 +97,11 @@ def test_rollup_prompt_is_exact(page):
 def test_hinge_prompt_needs_group_and_goal(page):
     assert page.input_value("#td-hinge-prompt") == ""
     assert page.is_disabled("#td-hinge-copy")
-    page.fill("#td-group", "8B maths")
+    page.fill("#td-group", "8B math")
     page.fill("#td-goal", "Solve two-step equations.")
     text = page.input_value("#td-hinge-prompt")
-    assert text == call(page, "buildHingePrompt", {"group": "8B maths", "grade": "8", "goal": "Solve two-step equations."})
-    assert "Write one hinge question for a Grade 8 lesson with 8B maths. The goal of the lesson: Solve two-step equations." in text
+    assert text == call(page, "buildHingePrompt", {"group": "8B math", "grade": "8", "goal": "Solve two-step equations."})
+    assert "Write one hinge question for a Grade 8 lesson with 8B math. The goal of the lesson: Solve two-step equations." in text
     assert "Give four options, A to D, of about the same length." in text
     assert not page.is_disabled("#td-hinge-copy")
     assert page.get_attribute("#td-hinge-copy", "data-copy") == text
@@ -113,14 +113,14 @@ def test_journal_row_has_eight_columns_even_with_tabs_and_newlines(page):
     cols = row.split("\t")
     assert len(cols) == 8
     assert cols[0] == "2026-11-02"
-    assert cols[1] == "Grade 8 · 8B maths"
+    assert cols[1] == "Grade 8 · 8B math"
     assert cols[2] == "Line one line two"
     assert cols[6] == "" and cols[7] == ""
     assert "\n" not in row
 
 
 def test_normalize_group(page):
-    assert call(page, "normalizeGroup", "  8B   Maths ") == "8b maths"
+    assert call(page, "normalizeGroup", "  8B   Math ") == "8b math"
 
 
 def test_user_text_is_never_html(page):

@@ -30,11 +30,11 @@ MARKERS = ["hero-example", "meetings", "admin", "parents", "evidence", "care"]
 LABEL_NAMES = {"strong": "Strong", "promising": "Promising", "framework": "Framework",
                "choosewise": "Choosewise"}
 PRIVACY_PAGE = "Do not include student names or student work."
-BRACKETS = "Fill in the brackets afterwards, outside AI."
+BRACKETS = "Fill in the brackets afterward, outside AI."
 PRIVACY_COPY = "Do not include student names or student work in this conversation."
 HERO_LEDE = ("One-page templates for meetings, administration and messages home, and a few prompts "
-             "to make your own. Cut first, then standardise what is left. Names, grades and details "
-             "go in afterwards, outside AI.")
+             "to make your own. Cut first, then standardize what is left. Names, grades and details "
+             "go in afterward, outside AI.")
 EVIDENCE_LEDE = ("Meetings about one problem and short messages home have promising evidence. "
                  "Cutting administration rests on expert guidance, not trials. We have found no "
                  "controlled study of AI for report writing or parent communication by school teachers.")

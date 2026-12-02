@@ -20,7 +20,7 @@
       "name": "Mix",
       "one_liner": "A different format each lesson, so the week does not feel the same every day.",
       "minutes": 5,
-      "prompt_brief": "Use a different format for each lesson, chosen from these five: starter quiz (short questions from memory, each with one clear answer); brain dump (students write everything they remember about one earlier topic for three minutes; the KEY lists the key points); retrieval grid (nine questions in three labelled lines, counting back from the newest entry: the newest week 1 point, one to three weeks before it 2 points, older 3 points); multiple choice with misconceptions (options A to D of about the same length, where every wrong option is a common misconception; the KEY names it); two things I remember (students write two things from one named earlier lesson and one question they still have).",
+      "prompt_brief": "Use a different format for each lesson, chosen from these five: starter quiz (short questions from memory, each with one clear answer); brain dump (students write everything they remember about one earlier topic for three minutes; the KEY lists the key points); retrieval grid (nine questions in three labeled lines, counting back from the newest entry: the newest week 1 point, one to three weeks before it 2 points, older 3 points); multiple choice with misconceptions (options A to D of about the same length, where every wrong option is a common misconception; the KEY names it); two things I remember (students write two things from one named earlier lesson and one question they still have).",
       "steps": [
         "Monday might be a quiz, Tuesday a brain dump, Thursday a grid.",
         "Students meet the same content in different ways.",
@@ -52,8 +52,8 @@
       "prompt_brief": "Name one earlier topic from the log. Students write everything they remember about it for three minutes, then compare with a partner. The KEY lists the key points to look for.",
       "steps": [
         "Name the topic. Students write everything they remember for three minutes.",
-        "Pairs compare and add one thing they missed in a different colour.",
-        "Show the key points. Students tick what they had."
+        "Pairs compare and add one thing they missed in a different color.",
+        "Show the key points. Students check what they had."
       ],
       "example": {
         "lesson": 2,
@@ -66,7 +66,7 @@
       "name": "Retrieval grid",
       "one_liner": "Nine questions from different weeks, worth more points the further back they go.",
       "minutes": 7,
-      "prompt_brief": "A grid of nine questions in three labelled lines, counting back from the newest entry in the log: the newest week (1 point), one to three weeks before it (2 points) and older (3 points). Write it as three labelled lines, not as a table.",
+      "prompt_brief": "A grid of nine questions in three labeled lines, counting back from the newest entry in the log: the newest week (1 point), one to three weeks before it (2 points) and older (3 points). Write it as three labeled lines, not as a table.",
       "steps": [
         "Students answer as many questions as they can, in any order.",
         "Older content earns more points, so it is worth trying the hard row.",
@@ -75,7 +75,7 @@
       "example": {
         "lesson": 3,
         "starter": "Newest week (1 point each): What does DORA stand for? | Name one thing DORA allowed the government to censor. | What were recruitment posters meant to do?\n1–3 weeks before (2 points each): When did conscription begin in Britain? | What was one aim of the Battle of the Somme? | Why did the Western Front become a stalemate?\nOlder (3 points each): What does MAIN stand for? | Which countries made up the Triple Alliance? | What did Austria-Hungary do after Serbia did not accept all of its ultimatum?",
-        "key": "Newest week: Defence of the Realm Act. Newspapers or letters. Persuade men to volunteer for the army.\n1–3 weeks before: 1916. To relieve pressure on the French at Verdun (or to break through the German lines). Machine guns and artillery made defending much easier than attacking.\nOlder: militarism, alliances, imperialism, nationalism. Germany, Austria-Hungary and Italy. It declared war on Serbia (28 July 1914)."
+        "key": "Newest week: Defence of the Realm Act. Newspapers or letters. Persuade men to volunteer for the army.\n1–3 weeks before: 1916. To relieve pressure on the French at Verdun (or to break through the German lines). Machine guns and artillery made defending much easier than attacking.\nOlder: militarism, alliances, imperialism, nationalism. Germany, Austria-Hungary and Italy. It declared war on Serbia (July 28, 1914)."
       }
     },
     {
@@ -162,7 +162,7 @@
       "id": "interleaving",
       "name": "Interleaving",
       "label": "promising",
-      "evidence": "A meta-analysis finds a moderate overall benefit from mixing categories during practice. The benefit is strongest for paintings and other visual material, small for maths and unclear for texts, and blocking actually worked better for learning words (Brunmair & Richter 2019). A 2026 meta-analysis of school classroom studies finds a similar average benefit (Ruitenburg et al. 2026). Mixing helps most when students must tell similar things apart.",
+      "evidence": "A meta-analysis finds a moderate overall benefit from mixing categories during practice. The benefit is strongest for paintings and other visual material, small for math and unclear for texts, and blocking actually worked better for learning words (Brunmair & Richter 2019). A 2026 meta-analysis of school classroom studies finds a similar average benefit (Ruitenburg et al. 2026). Mixing helps most when students must tell similar things apart.",
       "sources": [
         {
           "text": "Brunmair & Richter 2019, Psychological Bulletin",
@@ -201,7 +201,7 @@
     {
       "date": "2026-09-15",
       "topic": "The July Crisis 1914",
-      "key_points": "Franz Ferdinand assassinated in Sarajevo, 28 June 1914; Austria-Hungary's ultimatum to Serbia; declarations of war"
+      "key_points": "Franz Ferdinand assassinated in Sarajevo, June 28, 1914; Austria-Hungary's ultimatum to Serbia; declarations of war"
     },
     {
       "date": "2026-09-22",
@@ -216,7 +216,7 @@
     {
       "date": "2026-10-13",
       "topic": "The Battle of the Somme",
-      "key_points": "Began 1 July 1916; aim to relieve Verdun and break through; very heavy British losses on the first day"
+      "key_points": "Began July 1, 1916; aim to relieve Verdun and break through; very heavy British losses on the first day"
     },
     {
       "date": "2026-10-20",

@@ -48,7 +48,7 @@ Write everything in English.
 
 Reply in plain text, no tables, with exactly these five parts:
 CRITERIA: the criteria numbered, in words a Grade 8 student understands.
-FOR STUDENTS: the three samples labelled Sample A, Sample B and Sample C, in mixed order so that A is not the weakest, with no levels or comments. This part is handed out as it is.
+FOR STUDENTS: the three samples labeled Sample A, Sample B and Sample C, in mixed order so that A is not the weakest, with no levels or comments. This part is handed out as it is.
 TEACHER KEY: for each sample, its level (weakest, middle or strongest), one or two lines on what it does and does not do against the criteria, and ONE LEVEL UP: the one change that would lift it a level. For the strongest, say what would make it even better.
 SECOND STRONG ANSWER: another strong answer that meets all the criteria in a clearly different way, so that students see there is more than one way to do it well.
 QUESTIONS: three questions for the class discussion after students have ranked the samples."""

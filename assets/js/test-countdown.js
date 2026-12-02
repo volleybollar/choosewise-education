@@ -42,8 +42,8 @@
   var MSG_TOO_MANY = 'Use at most six areas. Combine some, for example by chapter.';
   var MSG_NO_START = 'Pick a start date.';
   var MSG_NOT_AFTER = 'The test date must be after the start date.';
-  var MSG_NO_DAY = 'Tick at least one day you can study.';
-  var MSG_NO_STUDY_DAY = 'There are no study days before the test. Tick more days or start earlier.';
+  var MSG_NO_DAY = 'Check at least one day you can study.';
+  var MSG_NO_STUDY_DAY = 'There are no study days before the test. Check more days or start earlier.';
 
   /* ---------- Datum ---------- */
 
@@ -307,7 +307,7 @@
 
   /* Den sista raden i planen, på provdagen. Inga minuter. */
   function testRow() {
-    return { label: 'Test', text: 'Test day. You have practised for it.' };
+    return { label: 'Test', text: 'Test day. You have practiced for it.' };
   }
 
   /* Rubriken över planen: "Your plan: 6 sessions before the test on Fri 20 Nov". */

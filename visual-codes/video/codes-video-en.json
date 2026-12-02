@@ -181,7 +181,7 @@
       "id": "film-language",
       "part": 1,
       "title": "Film language for art class",
-      "intro": "Light, focus, colour and style change how a picture feels. Each code isolates one tool from the film-maker's kit.",
+      "intro": "Light, focus, color and style change how a picture feels. Each code isolates one tool from the film-maker's kit.",
       "codes": [
         {
           "code": "/lightshift",
@@ -209,8 +209,8 @@
           "slug": "selectivecolor",
           "status": "partial",
           "prompt": "/selectivecolor Everything except the red umbrella slowly loses its color.",
-          "description": "Drains the colour from everything except one object, so colour itself carries the meaning.",
-          "note": "The umbrella stays red, but the colour drains almost at once instead of evenly over the clip.",
+          "description": "Drains the color from everything except one object, so color itself carries the meaning.",
+          "note": "The umbrella stays red, but the color drains almost at once instead of evenly over the clip.",
           "spot_the_error": false,
           "source_clip": "57-selectivecolor",
           "source_start": "umbrella.webp"
@@ -292,7 +292,7 @@
           "status": "works",
           "prompt": "/sketchtolife The drawing comes alive and moves, still in the same crayon style.",
           "description": "Lets a drawing come alive without losing its style.",
-          "note": "Subtle: the cat and the sun move a little. Try it on a pupil's own drawing.",
+          "note": "Subtle: the cat and the sun move a little. Try it on a student's own drawing.",
           "spot_the_error": false,
           "source_clip": "27-sketchtolife",
           "source_start": "crayondrawing.webp"
@@ -478,7 +478,7 @@
           "slug": "watercolor",
           "status": "works",
           "prompt": "/watercolor The whole scene turns into a moving watercolor painting with soft washes and visible paper texture.",
-          "description": "Turns the photo into a moving watercolour painting.",
+          "description": "Turns the photo into a moving watercolor painting.",
           "spot_the_error": false,
           "source_clip": "46-watercolor",
           "source_start": "castle.webp"
@@ -500,7 +500,7 @@
           "status": "partial",
           "prompt": "/vhs Make it look like it was filmed on a 1980s VHS camcorder: soft picture, color bleed and scan lines.",
           "description": "A retro home-video look.",
-          "note": "The picture gets softer, but no scan lines or colour bleed appear.",
+          "note": "The picture gets softer, but no scan lines or color bleed appear.",
           "spot_the_error": false,
           "source_clip": "45-vhs",
           "source_start": "newbike.webp"
@@ -510,8 +510,8 @@
           "slug": "colorize",
           "status": "partial",
           "prompt": "/colorize",
-          "description": "Gives a black-and-white photo its colours.",
-          "note": "Only a faint sepia tone. Add a sentence describing the colours you expect — and remember that colour added to an old photo is an interpretation, not evidence.",
+          "description": "Gives a black-and-white photo its colors.",
+          "note": "Only a faint sepia tone. Add a sentence describing the colors you expect — and remember that color added to an old photo is an interpretation, not evidence.",
           "spot_the_error": false,
           "source_clip": "62-colorize",
           "source_start": "bwphoto.webp"

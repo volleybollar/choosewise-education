@@ -50,7 +50,7 @@ pre-baked answer.
     where the intervention is most or least cost-effective.
 12. End with a concrete picture of what this would look like in a real
     classroom next Monday — and what would NOT count as this intervention
-    even if it's labelled that way.
+    even if it's labeled that way.
 
 // Output format
 Use a structured response that is easy for a busy teacher to scan.

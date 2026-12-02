@@ -61,7 +61,7 @@
     {
       "id": "solve",
       "name": "Solve problems",
-      "description": "Tasks with steps, in maths, science and other subjects.",
+      "description": "Tasks with steps, in math, science and other subjects.",
       "moves": [
         "study-a-solved-example",
         "mix-it-up"
@@ -187,7 +187,7 @@
       },
       "teacher_ai": {
         "card": "Your teacher gets a two-week plan of four short sessions, each starting with questions on what came before.",
-        "brief": "A two-week plan of four short study sessions of 10 to 15 minutes, labelled Day 1, Day 3, Day 7 and Day 14. Day 1 has five new questions. Each later session has two questions on content from earlier sessions, asked in a new way rather than the same question again, and three new questions. Questions on earlier sessions may only test what an earlier session's questions or answers covered."
+        "brief": "A two-week plan of four short study sessions of 10 to 15 minutes, labeled Day 1, Day 3, Day 7 and Day 14. Day 1 has five new questions. Each later session has two questions on content from earlier sessions, asked in a new way rather than the same question again, and three new questions. Questions on earlier sessions may only test what an earlier session's questions or answers covered."
       },
       "student_ai": {
         "card": "The AI helps you plan short sessions before your test, and starts each session with questions on earlier parts.",
@@ -232,16 +232,16 @@
         "solve"
       ],
       "one_liner": "Mix different types of problems or topics in one session, so that you have to choose the method yourself.",
-      "feels": "Mixing feels messier, and you will be slower and make more mistakes while you practise. That is because you have to decide which method to use, which is exactly what a test asks of you.",
+      "feels": "Mixing feels messier, and you will be slower and make more mistakes while you practice. That is because you have to decide which method to use, which is exactly what a test asks of you.",
       "label": "promising",
       "steps": [
         "Learn each type on its own first.",
-        "Then practise with the types mixed in a random order, not all of one type in a row.",
+        "Then practice with the types mixed in a random order, not all of one type in a row.",
         "Before you solve each one, say which type it is and how you can tell.",
         "Check your answers when you have done the whole set, and note which types you mixed up."
       ],
       "example": {
-        "subject": "Maths",
+        "subject": "Math",
         "grade": 9,
         "text": "Instead of 20 area problems followed by 20 volume problems, mix them: the area of a circle, the volume of a cylinder, the area of a triangle, the volume of a box. Before each one, write 'area' or 'volume' and the formula you need."
       },
@@ -253,8 +253,8 @@
         "card": "The AI gives you a mixed set of questions one at a time, asks which type each one is, and goes through your answers at the end.",
         "brief": "First name, in one line, the three or four types from this topic that I need to tell apart. Then give me six practice questions that mix them in a random order, one at a time. For each one, first ask me which type it is and how I can tell, then ask me to solve it. Do not tell me whether I was right until I have done all six. If I do not know one, ask me to guess and save the answer for the review. Then go through them with me one at a time."
       },
-      "watch_out": "Only mix things you have already learned once. Check your answers after the whole set, not after each question: in classroom studies the benefit disappeared when every answer was checked straight away. For learning new words, practising them in blocks works better.",
-      "evidence": "In a large trial, Grade 7 maths classes that mixed their practice scored 61% on a surprise test a month later, against 38% for classes that practised one type at a time (Rohrer et al. 2020). A 2026 review of classroom studies also found a benefit, but from only ten studies, almost all in maths (Ruitenburg et al. 2026). Outside maths, mixing helps most with telling similar things apart, such as painting styles (Brunmair & Richter 2019).",
+      "watch_out": "Only mix things you have already learned once. Check your answers after the whole set, not after each question: in classroom studies the benefit disappeared when every answer was checked straight away. For learning new words, practicing them in blocks works better.",
+      "evidence": "In a large trial, Grade 7 math classes that mixed their practice scored 61% on a surprise test a month later, against 38% for classes that practiced one type at a time (Rohrer et al. 2020). A 2026 review of classroom studies also found a benefit, but from only ten studies, almost all in math (Ruitenburg et al. 2026). Outside math, mixing helps most with telling similar things apart, such as painting styles (Brunmair & Richter 2019).",
       "sources": [
         {
           "text": "Rohrer et al. 2020, Journal of Educational Psychology",
@@ -289,7 +289,7 @@
       "feels": "You will find gaps you did not know you had, and that is uncomfortable. Finding them now is much better than finding them in the test.",
       "label": "promising",
       "steps": [
-        "Decide before you study that you will explain it afterwards.",
+        "Decide before you study that you will explain it afterward.",
         "Close the book. Explain the topic out loud or on paper as if to a ten-year-old, without difficult words.",
         "Mark where you got stuck or used a word you could not explain. Go back to the book for just those parts.",
         "Explain it again, shorter and clearer."
@@ -308,7 +308,7 @@
         "brief": "Play a curious ten-year-old who knows nothing about the topic. Ask me to explain it. Then ask 'but why?' or 'what does that word mean?' about the parts I explain vaguely. Never explain the topic yourself: if I am stuck, ask a simpler 'but why?' instead of giving a hint. If I am still stuck, tell me which part to look up in my notes and ask me to come back and try again. When I say I am done, tell me which part of my explanation was least clear, and anything I said that may be wrong."
       },
       "watch_out": "Decide before you start studying that you will explain it: that is when the gain showed up in the research. Check your explanation against the book, because a confident explanation can still be wrong.",
-      "evidence": "No good study has tested the Feynman technique by name. Research on two things close to it finds real gains: explaining to yourself while you study (Bisra et al. 2018), and learning something in order to teach it (Kobayashi 2024). The gain from teaching showed up when students knew before they studied that they would explain it afterwards.",
+      "evidence": "No good study has tested the Feynman technique by name. Research on two things close to it finds real gains: explaining to yourself while you study (Bisra et al. 2018), and learning something in order to teach it (Kobayashi 2024). The gain from teaching showed up when students knew before they studied that they would explain it afterward.",
       "sources": [
         {
           "text": "Bisra et al. 2018, Educational Psychology Review",
@@ -390,7 +390,7 @@
       "label": "promising",
       "steps": [
         "Read a section, then close the book.",
-        "Draw it: a labelled diagram, a timeline, a flowchart or a map of how the ideas connect.",
+        "Draw it: a labeled diagram, a timeline, a flowchart or a map of how the ideas connect.",
         "Explain your drawing in words, out loud or in two sentences.",
         "Compare with the book and fix what is missing or wrong."
       ],
@@ -401,14 +401,14 @@
       },
       "teacher_ai": {
         "card": "Your teacher gets a drawing task: which kind of diagram fits the topic, what it must show, and a model to compare with.",
-        "brief": "A drawing task: which kind of drawing fits this topic best (labelled diagram, timeline, flowchart or concept map) and which ideas it must cover, without giving away the labels. Students draw it from memory and explain it in two sentences. In ANSWERS, describe a model drawing in words and list what a complete drawing shows."
+        "brief": "A drawing task: which kind of drawing fits this topic best (labeled diagram, timeline, flowchart or concept map) and which ideas it must cover, without giving away the labels. Students draw it from memory and explain it in two sentences. In ANSWERS, describe a model drawing in words and list what a complete drawing shows."
       },
       "student_ai": {
         "card": "The AI tells you what to draw, asks you to describe your drawing and points out what is missing, without drawing it for you.",
         "brief": "Suggest which kind of drawing fits the topic (diagram, timeline, flowchart or concept map) and ask me to draw it on paper from memory. Then ask me to describe my drawing in words. Point out one thing that is missing or wrongly connected at a time, and let me fix it before the next. Do not draw it, list everything it should contain, or give me the full answer."
       },
-      "watch_out": "The drawing must show how things connect: decoration and colours do not help on their own. Comparing your drawing with the diagram in your book is the step that seems to matter most.",
-      "evidence": "A meta-analysis of drawing-to-learn studies found clear gains from making your own drawings, largest for remembering facts and smaller for using ideas in new problems (Cromley, Du & Dane 2020). Comparing your drawing with the diagram in your book afterwards seems to help the most (Leutner & Biele 2025).",
+      "watch_out": "The drawing must show how things connect: decoration and colors do not help on their own. Comparing your drawing with the diagram in your book is the step that seems to matter most.",
+      "evidence": "A meta-analysis of drawing-to-learn studies found clear gains from making your own drawings, largest for remembering facts and smaller for using ideas in new problems (Cromley, Du & Dane 2020). Comparing your drawing with the diagram in your book afterward seems to help the most (Leutner & Biele 2025).",
       "sources": [
         {
           "text": "Cromley, Du & Dane 2020, Journal of Science Education and Technology",
@@ -445,7 +445,7 @@
         "understand"
       ],
       "one_liner": "Collect concrete examples of an abstract idea, from the book and from your own life, and work out what they have in common.",
-      "feels": "Linking an idea to examples takes longer than learning the definition by heart. That effort is what helps you recognise the idea when it turns up somewhere new.",
+      "feels": "Linking an idea to examples takes longer than learning the definition by heart. That effort is what helps you recognize the idea when it turns up somewhere new.",
       "label": "promising",
       "steps": [
         "Take an abstract idea, such as 'opportunity cost' or 'irony'.",
@@ -514,14 +514,14 @@
       },
       "teacher_ai": {
         "card": "Your teacher gets solved examples with every step explained, each followed by a similar problem for you to solve.",
-        "brief": "Two worked examples, labelled A and B, with every step explained in one line, each followed by a similar problem for students to solve on their own. Then two problems with no example. Number only the students' problems, Q1 to Q4, and give full solutions in ANSWERS."
+        "brief": "Two worked examples, labeled A and B, with every step explained in one line, each followed by a similar problem for students to solve on their own. Then two problems with no example. Number only the students' problems, Q1 to Q4, and give full solutions in ANSWERS."
       },
       "student_ai": {
         "card": "The AI shows one solved example, gives you a similar problem and points to your first wrong step without fixing it for you.",
         "brief": "Show me one worked example of a typical task from this topic, in at most four steps, with one line on why each step is done. Then give me a similar task to solve on my own. Check my solution, point to my first wrong step and ask me one question about it, without telling me the right step. When I get one right, give me a new task without an example."
       },
-      "watch_out": "This helps most when a topic is new. As you get better, solving problems on your own helps more than studying examples. Most of the research is in maths, and asking students to explain each step on top of the example lowered the benefit there.",
-      "evidence": "When a topic is new, studying solved examples helps more than going straight to solving problems on your own: a meta-analysis of 55 maths studies, from primary school to university, found a medium-sized benefit (Barbieri et al. 2023). The benefit is largest for beginners, so switch to practising on your own once you can (Sweller, van Merriënboer & Paas 2019).",
+      "watch_out": "This helps most when a topic is new. As you get better, solving problems on your own helps more than studying examples. Most of the research is in math, and asking students to explain each step on top of the example lowered the benefit there.",
+      "evidence": "When a topic is new, studying solved examples helps more than going straight to solving problems on your own: a meta-analysis of 55 math studies, from elementary school to university, found a medium-sized benefit (Barbieri et al. 2023). The benefit is largest for beginners, so switch to practicing on your own once you can (Sweller, van Merriënboer & Paas 2019).",
       "sources": [
         {
           "text": "Barbieri et al. 2023, Educational Psychology Review",
@@ -608,7 +608,7 @@
         "Before a new chapter or lesson, find questions on it: the questions at the end of the chapter, or ones your teacher gives you.",
         "Answer them all, even if you have to guess. Do not look anything up.",
         "Then read the chapter or follow the lesson, and look for the answers.",
-        "Check your guesses afterwards."
+        "Check your guesses afterward."
       ],
       "example": {
         "subject": "Science",
@@ -623,7 +623,7 @@
         "card": "The AI asks you questions on a topic you have not learned yet and keeps the answers until after you have studied.",
         "brief": "I have not studied this topic yet. Ask me five questions about its key ideas, one at a time, and tell me that guessing is fine. If I say I do not know, ask me to guess anyway. Do not give hints or tell me the answers yet. At the end, list the five questions so I can look for the answers when I study."
       },
-      "watch_out": "It mostly helps with the questions you tried, so always check the right answers afterwards. Answering, even with a guess, helps more than just reading the questions.",
+      "watch_out": "It mostly helps with the questions you tried, so always check the right answers afterward. Answering, even with a guess, helps more than just reading the questions.",
       "evidence": "Two recent meta-analyses found a moderate benefit for the questions people tried before learning, larger when they wrote down a guess than when they only read the questions (St. Hilaire, Chan & Ahn 2024; King-Shepard et al. 2025). The benefit is mainly for those questions, and most studies were with adults: for school-age children the evidence is not yet clear.",
       "sources": [
         {

@@ -222,9 +222,9 @@ HTML_INTRO = """
   <p class="eyebrow">About this library</p>
   <h2>How to use these prompts</h2>
   <p>Each numbered entry below is a complete, stand-alone prompt. Copy the prompt in full and paste it into the image-generation field of your chosen tool. The numbering matches the Swedish library, so the same number produces the same style across languages — useful when you want to A/B the two wordings.</p>
-  <p>The prompts intentionally preserve English terms that were already anglicised in the Swedish source (glassmorphism, cel-shading, bokeh, HUD, bento grid, etc.) and all colour codes, font sizes, and proportions are kept as-is.</p>
+  <p>The prompts intentionally preserve English terms that were already anglicized in the Swedish source (glassmorphism, cel-shading, bokeh, HUD, bento grid, etc.) and all color codes, font sizes, and proportions are kept as-is.</p>
   <div class="notes">
-    <p><strong>Licence.</strong> These prompts are © Johan Lindström, shared under CC BY-NC-SA 4.0. You may use, share, and adapt them for non-commercial purposes with attribution.</p>
+    <p><strong>License.</strong> These prompts are © Johan Lindström, shared under CC BY-NC-SA 4.0. You may use, share, and adapt them for non-commercial purposes with attribution.</p>
     <p><strong>Tip.</strong> If a generator truncates long prompts, split the prompt at a sentence boundary and send it in two paragraphs — the style tends to survive the split.</p>
   </div>
 </section>
@@ -348,13 +348,13 @@ doc.add_paragraph(
 )
 doc.add_paragraph(
     "The prompts intentionally preserve English terms that were already "
-    "anglicised in the Swedish source (glassmorphism, cel-shading, bokeh, "
-    "HUD, bento grid, etc.) and all colour codes, font sizes, and "
+    "anglicized in the Swedish source (glassmorphism, cel-shading, bokeh, "
+    "HUD, bento grid, etc.) and all color codes, font sizes, and "
     "proportions are kept as-is."
 )
 
 p = doc.add_paragraph()
-r = p.add_run("Licence. ")
+r = p.add_run("License. ")
 r.font.bold = True
 p.add_run(
     "These prompts are © Johan Lindström, shared under CC BY-NC-SA 4.0. "

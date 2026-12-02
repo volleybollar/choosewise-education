@@ -217,7 +217,7 @@ def _prediction_slips(data: dict) -> str:
         '<section class="page">'
         + _top("Lesson 1 · cut along the dashed lines", "Prediction slips")
         + '<p class="hint">Hand out at the end of Lesson 1, once the texts are collected and before anyone '
-        "talks about the two ways. Students tick one box and hand the slip in. The slips are anonymous. "
+        "talks about the two ways. Students check one box and hand the slip in. The slips are anonymous. "
         "Print one slip per student.</p>"
         + f'<div class="sheet sheet--slips">{one * 8}</div>'
         + _foot(4)
@@ -240,9 +240,9 @@ def _score_slips(data: dict) -> str:
     return (
         '<section class="page">'
         + _top("Lesson 2 · cut along the dashed lines", "Score slips")
-        + '<p class="hint">Hand out once students have marked their own quiz and you have told each half which '
+        + '<p class="hint">Hand out once students have graded their own quiz and you have told each half which '
         "text they read twice. Students fill in both scores, fold the slip and hand it in. Leave a slip out of the "
-        "results view if its box is ticked. Print one slip per student.</p>"
+        "results view if its box is checked. Print one slip per student.</p>"
         + f'<div class="sheet sheet--slips">{one * 8}</div>'
         + _foot(5)
         + "</section>"

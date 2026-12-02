@@ -18,7 +18,7 @@ Free downloadable PDFs of ready-to-use AI chat prompts, organized by role and su
 
 Sample role-based packs: Teachers, Principals, School administrators, District administrators, Superintendents, Lead teachers, EdTech coaches, Education strategists, School counselors, School psychologists, School nurses, School librarians, Special education specialists/teachers, Student assistants, Career counselors, School caretakers, School catering staff, School IT managers, District IT managers.
 
-Sample subject-based packs (compulsory + upper secondary): Art, Biology, Chemistry, Crafts, Cross-curricular work, Digital tools, Early numeracy, English, Geography, History, Home economics, Mathematics, Modern languages, Music, Outdoor education, Physical education, Physics, Preschool, Reception, Religious studies, Science, Social studies, Technology, Time management, Learning new skills, Research on learning, Megaprompts (#1, #2, #3).
+Sample subject-based packs (compulsory + high school): Art, Biology, Chemistry, Crafts, Cross-curricular work, Digital tools, Early numeracy, English, Geography, History, Home economics, Mathematics, Modern languages, Music, Outdoor education, Physical education, Physics, Preschool, Reception, Religious studies, Science, Social studies, Technology, Time management, Learning new skills, Research on learning, Megaprompts (#1, #2, #3).
 
 ## AI or human?
 
@@ -32,7 +32,7 @@ Interactive tests where visitors check whether they can tell AI-generated text, 
 - [Infographic styles (140) — English](https://choosewise.education/infographic-styles/)
 - [Infografik-stilar (140) — Svenska](https://choosewise.education/sv/infografik-stilar/)
 
-A curated catalogue of 140 visual styles (with prompts) for generating Gemini Notebook video overviews and slide decks.
+A curated catalog of 140 visual styles (with prompts) for generating Gemini Notebook video overviews and slide decks.
 
 ## Visual Codes
 
@@ -46,7 +46,7 @@ One-word codes for AI video: send a start image with a code such as /timelapse, 
 
 - [Visual codes for studying — English](https://choosewise.education/visual-codes/study/)
 
-Codes such as /cheatsheet, /quizmate or /flashcards that, typed into an AI chatbot with a topic and "Make it an image", return a study poster or a worksheet. 27 codes tested on photosynthesis, the French Revolution and the Pythagorean theorem. Part 1 holds the codes that make students practise (each needs one added sentence, shown on its card); Part 2 the posters to read, each with a way to make reading active. The page explains that the codes are not official commands but the model's average reading of the word, documents the factual errors and weak answer keys found in testing, and lists four codes that failed.
+Codes such as /cheatsheet, /quizmate or /flashcards that, typed into an AI chatbot with a topic and "Make it an image", return a study poster or a worksheet. 27 codes tested on photosynthesis, the French Revolution and the Pythagorean theorem. Part 1 holds the codes that make students practice (each needs one added sentence, shown on its card); Part 2 the posters to read, each with a way to make reading active. The page explains that the codes are not official commands but the model's average reading of the word, documents the factual errors and weak answer keys found in testing, and lists four codes that failed.
 
 ## Think + AI
 
@@ -60,7 +60,7 @@ Twelve five-minute thinking tasks (such as Best explanation, Check the claim, Th
 
 - [Flawed Answer — English](https://choosewise.education/flawed-answer/)
 
-A fifteen-minute task for Grades 8–12. The teacher uses any AI tool to write a confident answer about the lesson topic that contains exactly one error of reasoning, of one of six types (wrong cause, correlation as cause, missing step, overgeneralisation, hidden assumption, right answer for the wrong reason), at one of two difficulty levels. Students are told an AI wrote it and, in pairs, find the flaw, fix it, explain why it convinces and say how they would test it. Six worked examples with teacher keys, an upper-secondary variant, a one-page student frame and a PDF card deck.
+A fifteen-minute task for Grades 8–12. The teacher uses any AI tool to write a confident answer about the lesson topic that contains exactly one error of reasoning, of one of six types (wrong cause, correlation as cause, missing step, overgeneralization, hidden assumption, right answer for the wrong reason), at one of two difficulty levels. Students are told an AI wrote it and, in pairs, find the flaw, fix it, explain why it convinces and say how they would test it. Six worked examples with teacher keys, an upper-secondary variant, a one-page student frame and a PDF card deck.
 
 - [Side by Side — English](https://choosewise.education/side-by-side/)
 
@@ -68,7 +68,7 @@ A fifteen-minute comparison task for Grades 7–12. The teacher uses any AI tool
 
 - [Thinking Profile — English](https://choosewise.education/thinking-profile/)
 
-A planning tool for a whole unit built around one kind of thinking, practised in four to six tasks. Six clusters of thinking (generating ideas, evaluating and choosing, comparing and transferring, explaining and reasoning from basics, causes and systems, regulating your own thinking), each with a four-step ladder students use to check their own progress. A planning prompt builds on Thinking Moves, Flawed Answer and Side by Side and returns a unit plan for any AI tool, plus free PDFs.
+A planning tool for a whole unit built around one kind of thinking, practiced in four to six tasks. Six clusters of thinking (generating ideas, evaluating and choosing, comparing and transferring, explaining and reasoning from basics, causes and systems, regulating your own thinking), each with a four-step ladder students use to check their own progress. A planning prompt builds on Thinking Moves, Flawed Answer and Side by Side and returns a unit plan for any AI tool, plus free PDFs.
 
 ## Pedagogy + AI
 

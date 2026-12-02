@@ -38,7 +38,7 @@
       'How to plant it: ' + flaw.prompt_brief,
       'Difficulty: ' + level.name + '. ' + level.instruction,
       '',
-      'Rules: the answer contains exactly one error. It is an error of reasoning of the type above, not a factual slip or a typo. The flawed sentence makes one claim only. Every other sentence is correct in general, not just in typical cases, and no other sentence states or hints at the correct reasoning. Use "always", "never" or "all" only if the flaw type is Overgeneralisation. Do not invent studies, measurements or sources. Write in a confident, fluent style, as an AI assistant would.',
+      'Rules: the answer contains exactly one error. It is an error of reasoning of the type above, not a factual slip or a typo. The flawed sentence makes one claim only. Every other sentence is correct in general, not just in typical cases, and no other sentence states or hints at the correct reasoning. Use "always", "never" or "all" only if the flaw type is Overgeneralization. Do not invent studies, measurements or sources. Write in a confident, fluent style, as an AI assistant would.',
       '',
       'Reply in plain text, no tables, with exactly these nine parts:',
       'QUESTION: the question the answer responds to, in one sentence, without hinting at the flaw',

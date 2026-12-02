@@ -46,7 +46,7 @@
       'Do not include student names or student work in this conversation.',
       '',
       'You are helping a Grade ' + input.grade + ' ' + input.subject + ' teacher plan a ' + input.weeks +
-        '-week unit so that students practise one kind of thinking all the way through it, instead of handing their thinking to AI. Students do the tasks on paper, without AI. After each task they mark which step of a four-step ladder their answer reached. The ladder is for students\' own self-check. It is never graded.',
+        '-week unit so that students practice one kind of thinking all the way through it, instead of handing their thinking to AI. Students do the tasks on paper, without AI. After each task they mark which step of a four-step ladder their answer reached. The ladder is for students\' own self-check. It is never graded.',
       '',
       'Unit topic: ' + input.topic
     ];

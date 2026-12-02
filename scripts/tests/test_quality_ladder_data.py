@@ -21,8 +21,8 @@ EVIDENCE_LABELS = ["strong", "strong", "promising", "promising", "framework", "p
 PLACEHOLDERS = {"[School]", "[Team]", "[Date]", "[Review date]"}
 # Ord som aldrig får stå på sidan: löften om AI-säkerhet, nedvärderande ord om
 # effektstorlekar och amerikansk stavning (sidan skrivs på brittisk engelska).
-BANNED = ["ai-proof", "low effect", "doesn't work", "does not work", "color", "behavior",
-          "organize"]
+BANNED = ["ai-proof", "low effect", "doesn't work", "does not work", "colour", "behaviour",
+          "organise"]
 
 
 def data():

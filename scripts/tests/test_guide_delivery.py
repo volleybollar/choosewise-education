@@ -143,7 +143,7 @@ GUIDE_DELIVERY = {
             "April 2026",
             "18 or over",
             "always shows a confirmation screen",
-            "Summarise Previews",
+            "Summarize Previews",
             "PCC regions in Europe",
             "features monthly",
             "three visual styles",
@@ -227,7 +227,7 @@ GUIDE_DELIVERY = {
             # (EP:s cover__subtitle, EW:s og:description och <p
             # class="lede">) och frånvarande ur WISE-meningen.
             "teachers and school leaders who want to choose tools with "
-            "judgement, not hype",
+            "judgment, not hype",
             # S02 — datumstämpeln, struken ur cover__footer,
             # back-cover__license och cta-fineprint.
             "April 2026",
@@ -420,7 +420,7 @@ NO_PAGE_CLAIM: dict = {
 # levererade PDF:en, mätt i `_flat()`-form. Listan finns för att
 # ruttnandevakten nedan ska kunna kräva att VARJE bart tal är redovisat.
 BARE_PAGE_NUMBERS = {
-    "apple-intelligence": ("Summarise a 5-page curriculum PDF",),
+    "apple-intelligence": ("Summarize a 5-page curriculum PDF",),
 }
 
 

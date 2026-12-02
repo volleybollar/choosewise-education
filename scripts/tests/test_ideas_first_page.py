@@ -190,9 +190,9 @@ def test_fields():
     grades = options_of(f, "if-grade")
     assert [t for _, t, _ in grades] == [f"Grade {i}" for i in range(1, 13)]
     assert [t for _, t, sel in grades if sel] == ["Grade 8"]
-    for ph in ("e.g. Geography", "e.g. explain why towns grew up beside rivers",
-               "One idea per line, e.g. a map of local rivers and towns",
-               "e.g. 20 minutes, no computers"):
+    for ph in ("e.g., Geography", "e.g., explain why towns grew up beside rivers",
+               "One idea per line, e.g., a map of local rivers and towns",
+               "e.g., 20 minutes, no computers"):
         assert f'placeholder="{ph}"' in f, ph
     notes = re.findall(r'<span class="tm-field__note"[^>]*>(.*?)</span>', f)
     assert notes == ["What students should be able to do.", "Two or three is enough.",

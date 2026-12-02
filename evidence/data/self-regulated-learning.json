@@ -41,7 +41,7 @@
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/self-regulated-learning/self-regulation-scaffold-generator/SKILL.md",
       "verification_status": "verified",
-      "evidence_note": "Effect on academic performance of mostly digital, collaborative scaffolds, primary school to university. Overall effect: 0.59."
+      "evidence_note": "Effect on academic performance of mostly digital, collaborative scaffolds, elementary school to university. Overall effect: 0.59."
     },
     {
       "id": "self-regulated-learning/study-strategy-selector",
@@ -101,7 +101,7 @@
       "manning_label": "strong",
       "manning_url": "https://github.com/GarethManning/claude-education-skills/blob/main/skills/wellbeing-motivation-agency/implementation-intention-designer/SKILL.md",
       "verification_status": "verified",
-      "evidence_note": "If-then plans for academic behaviours such as studying. Across all outcomes: 0.36, and 0.15 after a strict correction for publication bias."
+      "evidence_note": "If-then plans for academic behaviors such as studying. Across all outcomes: 0.36, and 0.15 after a strict correction for publication bias."
     }
   ]
 }

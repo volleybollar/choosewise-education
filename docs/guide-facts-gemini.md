@@ -602,7 +602,7 @@ G33 | en | a European regulation | borttaget
 G33 | en | records of processing | borttaget
 G33 | en | own record of which personal data these tools process | aktiv
 G34 | en | carrying GDPR risk | borttaget
-G34 | en | data-protection risk that belongs with your organisation | aktiv
+G34 | en | data-protection risk that belongs with your organization | aktiv
 G29 | en | Sweden is a notable example | borttaget
 G23 | en | Data residency, GDPR, and national context | borttaget
 G23 | en | Standard GDPR discipline | borttaget
@@ -624,7 +624,7 @@ G24 | en | Article 30 | borttaget
 # Task 7 bytte mot Article 4-kadensen. Se semantikregel 1: en egen rad på
 # den längre punkten hade varit strikt svagare, inte extra skydd.
 G25 | en | phases in through 2026 and beyond | borttaget
-G25 | en | became applicable on 2 August 2026 | aktiv
+G25 | en | became applicable on August 2, 2026 | aktiv
 G26 | en | Limited risk | borttaget
 G26 | en | minimal-risk tier | borttaget
 # G26: "Prohibited" med stor bokstav står i dag noll gånger på båda
@@ -644,12 +644,12 @@ G26 | en | Unacceptable risk | aktiv
 # 2 december 2027.
 G48 | en | most high-risk obligations take effect | borttaget
 G48 | en | general applicability begins, transparency rules apply | borttaget
-G48 | en | 2 December 2027 | aktiv
-G48 | en | Annex III uses that cover education apply from 2 December 2027 | aktiv
+G48 | en | December 2, 2027 | aktiv
+G48 | en | Annex III uses that cover education apply from December 2, 2027 | aktiv
 # G27: Artikel 4-datumet stod rätt men i en mening som blandade in
 # högriskfelet. Den omskrivna fyradatumsmeningen får sin egen rad.
-G27 | en | On 2 February 2025, the prohibited practices took effect | borttaget
-G27 | en | The prohibited practices and the AI literacy obligations in Article 4 have applied since 2 February 2025 | aktiv
+G27 | en | On February 2, 2025, the prohibited practices took effect | borttaget
+G27 | en | The prohibited practices and the AI literacy obligations in Article 4 have applied since February 2, 2025 | aktiv
 
 # Task 8 — inramningen generaliserad (`38a646c`)
 G22 | en | Swedish and other EU languages | borttaget
