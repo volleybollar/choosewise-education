@@ -326,6 +326,28 @@ GUIDE_DELIVERY = {
             "_unpublished/exports/ai-for-elever-print-a4-sv.html",
         ),
     },
+    "chatgpt": {
+        "pdfs": (
+            "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf",
+            "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf",
+        ),
+        # Markören står i skelettet med avsikt och gör listan unik för
+        # guiden (test_each_guides_forbidden_list_is_its_own). Övriga
+        # strängar är inventeringens `borttaget`-rader (docs/guide-facts-
+        # chatgpt.md, vaktblocket), alla mätta på noll i BÅDA PDF:erna med
+        # den här filens egen `_flat`: June 2027, Study and learn,
+        # select agent mode, App Directory, September 25, 2026,
+        # February 11, 2027, build your own GPT, publish it to the GPT
+        # Store. De gör listan till en riktig vakt när markören är borta.
+        "forbidden": (
+            "CHATGPT-SKELETON",
+            "June 2027", "Study and learn", "select agent mode",
+            "App Directory", "September 25, 2026", "February 11, 2027",
+            "build your own GPT", "publish it to the GPT Store",
+        ),
+        # Ingen svensk fil.
+        "untouched": (),
+    },
 }
 
 GUIDES = tuple(GUIDE_DELIVERY)
@@ -351,7 +373,12 @@ NO_QUICK_START = ("ai-for-students",)
 # som RECAPTURED_THIS_ROUND i test_capture_guide_baseline.py och
 # XFAIL_UNTIL_RECOUNTED i test_guide_toc.py. Mängden är PER PDF, inte
 # per guide: (guide, identitet).
-XFAIL_UNTIL_RERENDERED: set = set()
+XFAIL_UNTIL_RERENDERED: set = {
+    # ChatGPT-skelettet bär sin markör med avsikt tills runda 2 renderar en
+    # ren guide; då töms båda posterna.
+    ("chatgpt", "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf"),
+    ("chatgpt", "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf"),
+}
 
 
 def delivery_for(guide: str) -> dict:
@@ -390,6 +417,7 @@ NO_PAGE_CLAIM: dict = {
     # Intelligence Guide comes with this quick start"), vaktat av
     # test_every_quick_starts_page_count_claim_matches_its_rendered_main_guide
     # ovan. Se historiken för skälet till att posten fanns.
+    "chatgpt": "Skelettet i runda 1 påstår inget sidantal. Runda 2 skriver påståendet (med literalen 'Guide', se _PAGE_CLAIM) och stryker posten.",
 }
 
 # Ett tomt läge här är ett GILTIGT, ÅTERKOMMANDE tillstånd, inte
@@ -468,7 +496,7 @@ def _delivery_cases():
         for rel in cfg["pdfs"]:
             marks = ([pytest.mark.xfail(
                         strict=True,
-                        reason="röd till Task 13 har renderat om PDF:erna")]
+                        reason="skelettet bär sin markör tills nästa runda renderar en ren guide")]
                      if (guide, rel) in XFAIL_UNTIL_RERENDERED else [])
             yield pytest.param(guide, rel, marks=marks, id=f"{guide}:{rel.rsplit('/', 1)[-1]}")
 

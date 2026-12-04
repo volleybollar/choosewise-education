@@ -110,6 +110,26 @@ GUIDE_TOC = {
                 "You may copy, share, and adapt this material for non-commercial purposes",
         },
     },
+    # ChatGPT: fem rader, fem ankare, verifierade mot pdftotext-utskriften
+    # av skelettet 2026-12-04 (varje ankare träffar först på sin sida).
+    # Ankarna är SKELETTETS och väljs om i runda 2, när prosan är skriven.
+    "chatgpt": {
+        "template": "_unpublished/exports/chatgpt-print-a4-en.html",
+        "pdf": "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf",
+        "toc_page": 2,
+        "anchors": {
+            "Part 1 · Get started":
+                "CHATGPT-SKELETON part one begins here",
+            "Part 2 · Work smarter":
+                "CHATGPT-SKELETON part two begins here",
+            "Part 3 · Data and the rules":
+                "CHATGPT-SKELETON part three begins here",
+            "FAQ":
+                "CHATGPT-SKELETON questions begin here",
+            "About this guide":
+                "You may copy, share, and adapt this material for non-commercial purposes",
+        },
+    },
 }
 
 # Töms i slutet av varje runda som rättat sin förtecknings nummer.
