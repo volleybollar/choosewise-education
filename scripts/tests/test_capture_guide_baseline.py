@@ -81,9 +81,41 @@ def test_add_baseline_refuses_an_existing_key():
         mod.add_baseline({"a.pdf": {"pages": ["x"]}}, {"a.pdf": {"pages": ["NY"]}})
 
 
-def test_the_add_flag_refuses_a_path_outside_the_guide_pdfs():
+def test_the_add_flag_refuses_a_path_outside_the_guide_pdfs(capsys):
     mod = _module()
     assert mod.main(["--add", "assets/pdfs/finns-inte.pdf"]) != 0
+    assert "--add fick okända" in capsys.readouterr().err
+
+
+def _temp_baselines(mod, tmp_path, monkeypatch):
+    """Pekar modulen på temporära facit med en nyckel som redan finns."""
+    rel = fp.GUIDE_PDFS[0]
+    page_file, body_file = tmp_path / "page.json", tmp_path / "body.json"
+    page_file.write_text('{"%s": {"pages": ["x"]}}\n' % rel, encoding="utf-8")
+    body_file.write_text('{"%s": {"pages": ["y"]}}\n' % rel, encoding="utf-8")
+    monkeypatch.setattr(mod.fp, "BASELINE", page_file)
+    monkeypatch.setattr(mod.bt, "BASELINE", body_file)
+    return rel, page_file, body_file
+
+
+def test_the_add_flag_refuses_a_key_already_in_the_baseline(tmp_path, monkeypatch, capsys):
+    """Skyddet mot att --add blir en --force i förklädnad, på CLI-nivå."""
+    mod = _module()
+    rel, page_file, body_file = _temp_baselines(mod, tmp_path, monkeypatch)
+    before = (page_file.read_bytes(), body_file.read_bytes())
+    assert mod.main(["--add", rel]) != 0
+    assert "redan i facit" in capsys.readouterr().err
+    assert (page_file.read_bytes(), body_file.read_bytes()) == before
+
+
+def test_the_add_flag_cannot_be_combined_with_only(tmp_path, monkeypatch, capsys):
+    mod = _module()
+    rel, page_file, body_file = _temp_baselines(mod, tmp_path, monkeypatch)
+    before = (page_file.read_bytes(), body_file.read_bytes())
+    other = fp.GUIDE_PDFS[1]
+    assert mod.main(["--add", other, "--only", rel]) != 0
+    assert "kan inte kombineras" in capsys.readouterr().err
+    assert (page_file.read_bytes(), body_file.read_bytes()) == before
 
 
 def test_force_cannot_silently_reset_unrelated_entries():
