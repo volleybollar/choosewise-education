@@ -1,4 +1,18 @@
 <!DOCTYPE html>
+<!--
+  ChatGPT Quick Start: the two-page A4 companion to the ChatGPT for
+  educators guide, in English only.
+  This is the ROUND 1 SKELETON: the layout is in place, but the text is
+  written in round 2.
+  CHATGPT-SKELETON marks every placeholder line. While the marker is in the
+  PDF, the delivery check (scripts/tests/test_guide_delivery.py) holds the
+  PDF back; the suite counts that as an expected failure until round 2.
+  Build the PDF with /usr/bin/python3 exports/build-chatgpt-quickstart-pdf.py,
+  which writes _unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf.
+  The footer is written in this file, at the bottom of each page. The suite
+  reads the footer title from here and checks it against the PDF
+  (scripts/tests/pdf_body_text.py), so change it only with a fresh render.
+-->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -83,7 +97,8 @@
 </head>
 <body>
 
-<!-- ═══════════════ PAGE 1 ═══════════════ -->
+<!-- ═══════════════ PAGE 1 ═══════════════
+     The six Part 2 features, one sentence each. Replace every placeholder line; keep the footer as it is. -->
 <div class="page page--quickstart page1">
   <div class="masthead">
     <span class="eyebrow">CHATGPT QUICK START · FOR EDUCATORS</span>
@@ -150,7 +165,8 @@
   </div>
 </div>
 
-<!-- ═══════════════ PAGE 2 ═══════════════ -->
+<!-- ═══════════════ PAGE 2 ═══════════════
+     Five tasks to try today, the watch-out box and the pointer to the guide. A page count in the pointer must use the word Guide, capital G. -->
 <div class="page page--quickstart page2">
   <div class="masthead">
     <span class="eyebrow">CHATGPT-SKELETON</span>
