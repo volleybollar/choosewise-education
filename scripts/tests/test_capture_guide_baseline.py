@@ -19,26 +19,16 @@ _SPEC = importlib.util.spec_from_file_location(
     Path(__file__).parent / "fixtures" / "capture_guide_baseline.py",
 )
 
-# De PDF:er den PÅGÅENDE rundan legitimt renderat om och därför fick
-# omfångas. Töms och fylls om i varje ny runda — aldrig radvis tillägg,
-# för en lista som bara växer slutar vakta något.
+# De PDF:er den PÅGÅENDE rundan legitimt lade till eller renderade om och
+# därför fick röra facit. Töms och fylls om i varje ny runda — aldrig
+# radvis tillägg, för en lista som bara växer slutar vakta något.
+# Den här rundans poster är NYA nycklar: de lades till med
+# capture_guide_baseline.py --add, inte omfångades. De elva från
+# språkbytet 2026-12-02 (amerikansk engelska, --force --only) är förra
+# rundans och står inte kvar.
 RECAPTURED_THIS_ROUND = [
-    # Amerikansk engelska 2026-12-02: alla engelska guide-PDF:er fick ny text
-    # (stavning, skolord, datum, komma efter e.g.) och omfångades med
-    # capture_guide_baseline.py --force --only. Listan är TÖMD på förra
-    # rundans post och fylld med den här rundans elva. De svenska PDF:erna
-    # byggdes om men återställdes ur main och är orörda.
-    "_unpublished/assets/pdfs/guides/ai-for-students-en.pdf",
-    "_unpublished/assets/pdfs/guides/apple-intelligence-guide-en.pdf",
-    "_unpublished/assets/pdfs/guides/apple-intelligence-quick-start-en.pdf",
-    "_unpublished/assets/pdfs/guides/copilot-guide-en.pdf",
-    "_unpublished/assets/pdfs/guides/copilot-quick-start-en.pdf",
-    "_unpublished/assets/pdfs/guides/gemini-notebook-guide-en.pdf",
-    "_unpublished/assets/pdfs/guides/gemini-notebook-quick-start-en.pdf",
-    "assets/pdfs/guides/claude-guide-en.pdf",
-    "assets/pdfs/guides/claude-quick-start-en.pdf",
-    "assets/pdfs/presentation-skills-guide-en.pdf",
-    "assets/pdfs/presentation-skills-summary-en.pdf",
+    "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf",
+    "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf",
 ]
 
 
@@ -76,6 +66,24 @@ def test_merge_baseline_refuses_an_unknown_key():
     mod = _module()
     with pytest.raises(KeyError):
         mod.merge_baseline({"a.pdf": {}}, {"okänd.pdf": {}})
+
+
+def test_add_baseline_adds_only_new_keys():
+    mod = _module()
+    merged = mod.add_baseline({"a.pdf": {"pages": ["x"]}}, {"ny.pdf": {"pages": ["n"]}})
+    assert merged == {"a.pdf": {"pages": ["x"]}, "ny.pdf": {"pages": ["n"]}}
+
+
+def test_add_baseline_refuses_an_existing_key():
+    """--add får aldrig bli en --force i förklädnad."""
+    mod = _module()
+    with pytest.raises(KeyError):
+        mod.add_baseline({"a.pdf": {"pages": ["x"]}}, {"a.pdf": {"pages": ["NY"]}})
+
+
+def test_the_add_flag_refuses_a_path_outside_the_guide_pdfs():
+    mod = _module()
+    assert mod.main(["--add", "assets/pdfs/finns-inte.pdf"]) != 0
 
 
 def test_force_cannot_silently_reset_unrelated_entries():

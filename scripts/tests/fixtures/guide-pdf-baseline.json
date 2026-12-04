@@ -194,6 +194,40 @@
       "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
     ]
   },
+  "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf": {
+    "images": [
+      [
+        1600,
+        357
+      ],
+      [
+        1600,
+        357
+      ],
+      [
+        1600,
+        357
+      ]
+    ],
+    "pages": [
+      "0bd34720b5ee3ea68e051a51a4d0ecf584bfa4182cf8a2e6b0831de1452ea88e",
+      "adac6da3c0d08adbf93fafa9d2e98d8468695e2951759980f8d26a7abaf58ab1",
+      "74f1dcbb99d263728cc903d007124e3e4f375dbb155e6723a46f0b95c4c8e0f2",
+      "e2a26dcb731a21178b866c5da3ee13eb83e9535aa31f742be80117681ed0c4a7",
+      "8a81c0b73a46853907c0da12f963f8237193f73e73a92905068858fd0329b7e5",
+      "fe182a86000c9a16bf56820b352163e5b14edc013fa61e7bd3ac4c4136f63df6",
+      "17ae825e6db6c29e98aa85265a01b86990c7cc1c88285771310da347cdff3446",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ]
+  },
+  "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf": {
+    "images": [],
+    "pages": [
+      "53725606ba392da6eb0a1fb70e256ebceeee3d3ab63e09c9f7bc0d514218602f",
+      "4481a717a7c23a452d7e5f9514e4d5e1c777d98b1cd42665d8909ef91166794f",
+      "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ]
+  },
   "_unpublished/assets/pdfs/guides/copilot-guide-en.pdf": {
     "images": [
       [

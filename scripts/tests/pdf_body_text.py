@@ -70,6 +70,9 @@ PLAYWRIGHT_FOOTERS: dict[str, tuple[str, str]] = {
         ("Apple Intelligence for teachers and school leaders", "Page"),
     "_unpublished/assets/pdfs/guides/apple-intelligence-guide-sv.pdf":
         ("Apple Intelligence för lärare och skolledare", "Sida"),
+    # exports/build-chatgpt-pdf.py jobs[]
+    "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf":
+        ("ChatGPT for educators", "Page"),
     # exports/build-copilot-pdf.py jobs[]
     "_unpublished/assets/pdfs/guides/copilot-guide-en.pdf":
         ("Microsoft Copilot for teachers and school leaders", "Page"),
@@ -105,6 +108,7 @@ PAGE_FOOTER_TEMPLATES: dict[str, str] = {
     "assets/pdfs/presentationsteknik-sammanfattning-sv.pdf": "exports/presentationsteknik-quick-start-sv.html",
     "_unpublished/assets/pdfs/guides/apple-intelligence-quick-start-en.pdf": "_unpublished/exports/apple-intelligence-quick-start-en.html",
     "_unpublished/assets/pdfs/guides/apple-intelligence-quick-start-sv.pdf": "_unpublished/exports/apple-intelligence-quick-start-sv.html",
+    "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf": "_unpublished/exports/chatgpt-quick-start-en.html",
     "_unpublished/assets/pdfs/guides/copilot-quick-start-en.pdf": "_unpublished/exports/copilot-quick-start-en.html",
     "_unpublished/assets/pdfs/guides/copilot-quick-start-sv.pdf": "_unpublished/exports/copilot-quick-start-sv.html",
     "_unpublished/assets/pdfs/guides/gemini-notebook-quick-start-en.pdf": "_unpublished/exports/gemini-notebook-quick-start-en.html",
