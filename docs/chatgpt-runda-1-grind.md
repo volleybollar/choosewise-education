@@ -21,9 +21,11 @@ Runda 1 inventerade allt guiden kommer att påstå om konton, data, elever och f
 poster, var och en med primärkälla, datum, ordagrant citat och verdikt, och 13 frågor som bara
 din inloggade skärm kan besvara. Den byggde guidens och quick startens skelett (omslag,
 innehållsförteckning, del-öppnare, FAQ-rubrik och avslutning, men ingen brödtext) och renderade
-det till två PDF:er, som hålls tillbaka från leverans tills runda 2 har skrivit texten. Den
-kopplade in guiden i alla kontroller som systerguiderna har, så att de inaktuella formuleringar
-inventeringen hittat stoppas redan när guiden byggs.
+det till två PDF:er, `_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf` och
+`_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf`, som hålls tillbaka från leverans
+tills runda 2 har skrivit texten. Den kopplade in guiden i alla kontroller som systerguiderna
+har, så att testsviten redan nu stoppar de åtta inaktuella formuleringar som räknas upp under
+*Inaktuellt* i avsnitt 2.
 
 **Kontrollen:** hela testsviten är grön i en orörd utcheckning av grenen (3268 godkända, 0 fel;
 de två skelett-PDF:erna är medvetet markerade som väntande tills runda 2). Bara mapparna
@@ -61,8 +63,10 @@ huvudverdikt:
 
 ### Obelagt
 
-Alla sex är länder i OpenAIs program för utbildningsministerier där ingen läst primärkälla
-säger vad lärarna faktiskt får. Inget av dem nämns i guiden.
+Fem av de sex ingår i OpenAIs program för utbildningsministerier, och för dem säger ingen läst
+primärkälla vad lärarna faktiskt får. Indien kommer ur ett annat program, OpenAIs Learning
+Accelerator: där lovar OpenAI lärarna tillgång till ChatGPT, men ingen läst källa säger vad som
+hände sedan. Inget av de sex nämns i guiden.
 
 - **O19, Indien:** bara OpenAIs eget löfte från augusti 2025, utan plan eller startdatum, och
   ingen ministeriekälla är läst.
@@ -75,17 +79,23 @@ säger vad lärarna faktiskt får. Inget av dem nämns i guiden.
 
 ### Inaktuellt
 
-Guiden får inte skriva något av detta, och bygget stoppar de vanligaste formuleringarna.
+Guiden får inte skriva något av detta. Testsviten stoppar exakt åtta strängar: *June 2027*,
+*Study and learn*, *select agent mode*, *App Directory*, *September 25, 2026*,
+*February 11, 2027*, *build your own GPT* och *publish it to the GPT Store*. Andra
+formuleringar av samma sak släpper den igenom, så dem får skrivandet själv undvika.
 
 - **O11:** att ChatGPT for Teachers är gratis till juni 2027. Ersatt av juni 2028.
 - **O52:** att Study mode slås på via "Study and learn". I dag heter valet "Study", eller så
   skriver man @study.
-- **O57:** "agent mode". Ersatt av ChatGPT Work.
-- **O60:** "connectors" och "App Directory". I dag ligger kopplingarna under Plugins.
+- **O57:** att man väljer "agent mode". Ersatt av ChatGPT Work. Bara instruktionen stoppas; en
+  historisk mening som "Work ersätter agent mode" är tillåten.
+- **O60:** "connectors" och "App Directory". I dag ligger kopplingarna under Plugins. Bara
+  *App Directory* stoppas, inte ordet connectors.
 - **O65:** 2026-09-25 och 2027-02-11 som datum för custom GPTs. Båda är ersatta. 2026-10-26 gäller
   däremot fortfarande, som det datum då berörda Enterprise-arbetsytor slutade kunna skapa nya GPTs.
 - **O66:** att vem som helst kan bygga en egen GPT. Det går inte längre på privata konton.
 - **O67:** att läraren publicerar sina GPTs i GPT Store. Det går inte heller på privata konton.
+  Bara instruktionen stoppas, inte namnet GPT Store.
 
 ### Fem belagda poster med en osäker del
 
@@ -105,7 +115,7 @@ Fem poster är belagda i huvudsak men har en del som är motstridig eller obelag
 **Det som väntar på din skärm:** O28 (var planens namn syns) väntar helt på Q2, och femton andra
 poster väntar delvis på din skärm, för exakta etiketter och vägar.
 
-**En begränsning i researchen.** Go-planens dollarpris, 8 dollar i månaden i USA, kommer bara ur
+**En begränsning i underlaget.** Go-planens dollarpris, 8 dollar i månaden i USA, kommer bara ur
 OpenAIs lanseringsinlägg från 2026-01-16. Prissidan visar kronor härifrån, och ett försök att
 läsa OpenAIs prisdata för USA direkt nekades av behörighetssystemet. Det kringgicks inte, och
 ingen post bygger på den datan. Det är ett skäl till beslut 5.
@@ -129,7 +139,7 @@ gärna en skärmbild. Klicka aldrig på en knapp som ändrar något.
 | Q6 | O37, O39 | (a) Profilmenyn → Settings → Data controls; (b) Profilmenyn → Settings → Account | (a) Exakt text på raden och knappen för export ("Export data", "Export"). Klicka inte vidare. (b) Exakt text på raden och knappen för att radera kontot ("Delete account", "Delete"). **Klicka inte på knappen.** |
 | Q7 | O45 | Profilmenyn → Settings, alla flikar | Finns en post för föräldrakontroller ("Parental controls" eller liknande) på ett vuxet Plus-konto? Exakt namn och väg. Koppla inte ihop något konto. |
 | Q8 | O46 | Profilmenyn → Settings → Account | Finns raden "Age"? Exakt text på raden och vilken ålderskategori den visar. |
-| Q9 | O48, O50, O53, O61, O63 | Sidomenyn till vänster, utfälld (och "Explore", om den finns) | Varje post i sidomenyn ordagrant och i ordning, till exempel "Projects", "Images", "Plugins", "GPTs" eller "Explore GPTs", "Deep research", "Codex", "Space" eller "Library". Ligger "Images" i sidomenyn eller under "Explore"? Klicka inte på något som skapar något. |
+| Q9 | O48, O50, O53, O61, O63, O74 | Sidomenyn till vänster, utfälld (och "Explore", om den finns) | Varje post i sidomenyn ordagrant och i ordning, till exempel "Projects", "Images", "Plugins", "GPTs" eller "Explore GPTs", "Deep research", "Codex", "Space" eller "Library". Ligger "Images" i sidomenyn eller under "Explore"? Klicka inte på något som skapar något. |
 | Q10 | O49, O50, O51, O52, O53, O59 | En ny chatt i Chat (inte Work): knappen + i meddelanderutan, och "More" om den finns. Skriv sedan @study i rutan | (a) Varje post i +-menyn ordagrant, även under "More". Står det "Study", "Study and learn" eller något annat? Finns "Canvas"? Står det "Deep research"? Vad heter posten för bilder? (b) Vilket förslag visas när du skriver @study? **Skicka inget**, och radera texten efteråt. |
 | Q11 | O68 (O69) | En ny chatt i Chat: kontrollen för modell och tankenivå i meddelanderutan (etiketten ovanför reglaget, till exempel "High ›") | (a) Vad står överst: "Latest", "GPT-6.2", "GPT-6" eller något annat? (b) Vilka modeller och tankenivåer listas, ordagrant och i ordning ("Instant", "Medium", "High", "Extra High", "GPT-5.6 Sol" …)? Byt inte modell. |
 | Q12 | O62, O63, O66, O67 | Sidomenyn → "GPTs" eller "Explore GPTs" (eller `chatgpt.com/gpts`) | (a) Finns knappen "Create"? **Klicka inte.** (b) Visas ett meddelande om att GPTs pensioneras? Exakt text och datum. (c) Står "GPT Store" någonstans på sidan? (d) Om kontot har egna GPTs under "My GPTs": står "Migrate to plugin" där? **Klicka inte.** Läs gärna av (b) igen efter 2026-12-11. |
@@ -144,12 +154,12 @@ dina beslut i avsnitt 5.
 | sida | vad sidan bär | poster |
 |---|---|---|
 | 1 | Omslaget: titeln *ChatGPT for educators*, underrubriken, tre ordpiller ur de sex funktionerna, byline och månad | titeln (O00 i vaktblocket); pillerna: beslut 1 |
-| 2 | Innehållsförteckningen | skelettet (O00) |
+| 2 | Innehållsförteckningen | ingen post; sidnumren kontrolleras av testsviten (`scripts/tests/test_guide_toc.py`) |
 | 3 | Del 1, öppnaren *Get started*: foto 1 och en ingress om de tre vägarna till ett konto | O27, O14 |
 | 4 | Vilket ChatGPT använder du? De tre vägarna (eget konto, via skolan, via ett nationellt avtal) och hur läsaren ser vilken hen är på: profilmenyn, "Personal" eller skolans arbetsyta, planens namn | O27, O28 (Q2, Q3) |
-| 5 | Väg 1, eget konto: Free, Go, Plus och Pro, vad de ger, annonser på Free och Go, och att träning är påslagen som standard enligt OpenAI | O01–O04, O30, O41 |
+| 5 | Väg 1, eget konto: Free, Go, Plus och Pro, vad de ger, annonser på Free och Go, och att träning enligt OpenAI är påslagen som standard på Free, Plus och Pro (för Go anger källan inget standardläge) | O01–O04, O30, O41 |
 | 6 | Väg 2, via skolan eller huvudmannen: Edu, Business och Enterprise. Ingen träning som standard, administratören bestämmer hur länge data sparas, och i Business kan administratören läsa samtalen | O05–O07, O25, O26, O47 |
-| 7 | ChatGPT for Teachers: bara för verifierad personal i amerikanska K–12-skolor, gratis till juni 2028 (daterat), inte för elever, skydd som OpenAI kallar "FERPA-aligned". För en läsare utanför USA finns ingen gratis lärarversion | O08–O13 |
+| 7 | ChatGPT for Teachers: finns bara för verifierad personal i amerikanska K–12-skolor, gratis till juni 2028 (daterat), inte för elever, skydd som OpenAI kallar "FERPA-aligned". Utanför USA går vägen via skolan eller ett nationellt avtal (sidan 8) | O08–O13 |
 | 8 | Väg 3, nationellt avtal: de länder du väljer, daterade, och frågan att ställa till skolan för den som inte hittar sitt land | O14–O18 (beslut 2) |
 | 9 | Inställningarna att ändra först: "Improve the model for everyone", röstens "Include your audio recordings", minnet och tillfällig chatt | O29, O32, O34–O36 (Q1, Q4, Q5) |
 | 10 | Del 2, öppnaren *Work smarter*: foto 2 | de sex funktionsposterna |
@@ -157,13 +167,13 @@ dina beslut i avsnitt 5.
 | 12 | Bildgenerering (ChatGPT Images), med Choosewise-rutan: Visual codes och Study codes med sina två adresser | O50, O73 |
 | 13 | Study mode, skrivet "Study" och @study | O51 (O52 förbjuden) |
 | 14 | Deep research, med förbehållet att den inte finns i alla länder | O53 |
-| 15 | Röst (ChatGPT Voice), skrivet om läget Live | O54 (läses om) |
+| 15 | Röst (ChatGPT Voice). Avsnittet utgår från läget Live | O54 (läses om) |
 | 16 | Plats 6: minnet eller flashcards, efter ditt val | O55 och O36, eller O74 |
-| 17 | Överblick: var varje funktion lägger det läraren skriver, på ett eget konto och på ett skolkonto | O48, O50, O51, O53, O54, plats 6, O29–O30 |
+| 17 | Överblick: var det läraren skriver hamnar, funktion för funktion, på ett eget konto och på ett skolkonto | O48, O50, O51, O53, O54, plats 6, O29–O30 |
 | 18 | Del 3, öppnaren *Data and the rules*: foto 3 | O29–O47 |
 | 19 | Träning och radering: standardläget enligt OpenAI, att tumme upp eller ned kan skicka hela samtalet till träning, att det som redan använts för träning inte kan raderas i efterhand, tillfällig chatt och export | O29–O31, O34, O37–O39 |
 | 20 | Elevdata: avidentifiera innan du skriver, och vad varje kontotyp gör med det du skriver om en elev | O12, O25, O26, O38, O41 |
-| 21 | Elevernas egen användning, en sida: 13 år eller landets gräns, förälders tillåtelse under 18, en vuxen sköter samtalet med barn under 13, föräldrakontroller och åldersbedömning. Hänvisning till kurserna 09–10 *AI lessons for students* i communityt, utan adress | O42–O47 (Q7, Q8) |
+| 21 | Elevernas egen användning, en sida: 13 år eller landets gräns, förälders tillåtelse under 18, med barn under 13 ska en vuxen sköta själva användningen, föräldrakontroller och åldersbedömning. Hänvisning till kurserna 09–10 *AI lessons for students* i communityt, utan adress | O42–O47 (Q7, Q8) |
 | 22 | EU AI Act, kort: artikel 4 och förbud 1–8 sedan februari 2025, de fyra risknivåerna och högrisk i utbildning från december 2027 | O70–O72 |
 | 23 | Rutan *three things to check where you work*: vilket konto du har, vem som kan läsa det du skriver och vad som gäller för eleverna | O25–O27, O47 |
 | 24 | FAQ: frågor lärare ställer, var och en mot sin post, till exempel om det finns en gratis lärarversion, om raderat är raderat, om man fortfarande kan bygga en GPT och vilken modell man ska välja | bland andra O08, O10, O38, O40, O63, O68 |
@@ -187,8 +197,8 @@ Inventeringens förslag:
    elevernas egen användning.
 4. **Deep research.** Begränsad på Free och Go, utökad på Plus. Finns inte i alla länder, och
    det måste stå.
-5. **Röst (ChatGPT Voice).** Skrivs om läget Live, eftersom Advanced och Standard ska försvinna
-   2026-12-11.
+5. **Röst (ChatGPT Voice).** Avsnittet utgår från läget Live, eftersom Advanced och Standard
+   ska försvinna 2026-12-11.
 6. **Minnet.** Den funktion som mest direkt avgör vad som blir kvar av det läraren skriver.
 
 Canvas faller bort, eftersom den är ersatt och dess hjälpartikel borta (O49).
@@ -218,8 +228,8 @@ Inventeringens förslag:
   entydiga exemplet.
 - **Grekland** (O16): bara som exempel på en pilot i 20 gymnasieskolor, utan startår.
 - **Slovakien** (O18): bara som exempel på ett statligt erbjudande med flera leverantörer, där
-  rektorn väljer ChatGPT, Mistral, Gemini eller Copilot åt varje lärare. Inte som ett
-  ChatGPT-avtal.
+  rektorn väljer upp till tre verktyg åt varje anställd: ChatGPT, Mistral och, i mån av
+  tillgång, Gemini eller Copilot. Inte som ett ChatGPT-avtal.
 - **Inte:** Indien, Jordanien, Italien, Trinidad och Tobago, Förenade Arabemiraten och Singapore
   (O19–O24).
 
@@ -254,15 +264,16 @@ tankenivån, med de etiketter Q11 visar, och låter läsaren se efter på sitt e
 ### Beslut 7. Namnet på studiesidan
 
 Sidans egen titel är "Visual codes for studying", sajtens meny säger "Study Codes" och specen
-"Study codes" (O73). **Förslag:** "Study codes", som i menyn, i både guiden och quick starten.
+"Study codes" (O73). **Förslag:** "Study codes" med gement c, som i specen och som
+Visual codes, i både guiden och quick starten. Menyns versala C följs alltså inte.
 
 ### Beslut 8. Bion
 
 Specen säger att bion är systerguidernas, men ingen av de tre produktguiderna har någon:
 Copilot-, Apple- och Gemini-guidens avslutning består av ett citat, signaturen och licensen
-(Gemini har dessutom en rad om att guiden skrivits med hjälp av AI). Den enda bion med dina 28 år står i elevguiden, som en notis i inledningen ("Johan's note"). Frågan
-är alltså om ChatGPT-guiden ska ha en bio över huvud taget, och med vilka ord. Två formuleringar
-finns:
+(Gemini har dessutom en rad om att guiden skrivits med hjälp av AI). Den enda bion med dina
+28 år står i elevguiden, som en notis i inledningen ("Johan's note"). Frågan är alltså om
+ChatGPT-guiden ska ha en bio över huvud taget, och med vilka ord. Två formuleringar finns:
 
 - **Elevguidens**, ordagrant: "After 28 years working in and with schools — 10 as a teacher, 7 as
   a school leader and 11 in educational leadership roles".
@@ -278,10 +289,15 @@ de tre produktguiderna.
 
 ### Beslut 9. Ett tillägg till specen
 
-Specen bär två uppgifter som inventeringen visat vara inaktuella: att Study mode heter "Study
-and learn" (§2 och §5.1; i dag "Study", O52) och att nya GPTs inte har kunnat skapas sedan
-omkring 2026-09-25 (§3; det var ett planerat datum för Enterprise och ersattes av 2026-10-26,
-O65). **Förslag:** specen får ett tillägg med båda rättelserna, och med dina beslut 1–8, när du
+Specen bär tre uppgifter som inventeringen visat vara inaktuella:
+
+- att Study mode heter "Study and learn" (§5.1; i dag "Study", O52);
+- att två av reserverna heter "ChatGPT agent" och "connectors/appar" (samma rad i §5.1; i dag
+  ChatGPT Work, O57, och appar under Plugins, O59 och O60);
+- att nya GPTs inte har kunnat skapas sedan omkring 2026-09-25 (§3; det var ett planerat datum
+  för Enterprise och ersattes av 2026-10-26, O65).
+
+**Förslag:** specen får ett tillägg med alla tre rättelserna, och med dina beslut 1–8, när du
 har svarat, så att runda 2 inte ärver de gamla formuleringarna.
 
 ## 6. Det runda 2 börjar med
@@ -298,9 +314,28 @@ har svarat, så att runda 2 inte ärver de gamla formuleringarna.
    bio, så det finns ingen att hämta. Skelettets avslutning har bara signaturen och licensen.
    Runda 2 skriver in bion med de ord du väljer i beslut 8, eller låter bli om du väljer bort
    den.
-5. **Om mer än två veckor går.** Börjar runda 2 mer än två veckor efter att runda 1 är klar, med
-   i dag som utgångspunkt alltså efter den 18 december, läses posterna om planer, priser och
-   funktioner om innan de skrivs in (spec §7.2).
+5. **Om mer än två veckor går.** Börjar runda 2 mer än två veckor efter att runda 1 är klar,
+   läses posterna om planer, priser och funktioner om innan de skrivs in (spec §7.2). Räknat
+   från i dag, den 4 december, gäller det om runda 2 börjar efter den 18 december.
+
+**Att hålla i minnet under runda 2:**
+
+- **Rundan är klar först när testsviten visar 0 xfailed.** Så länge en PDF står på listan över
+  väntade fel räknas dess fel inte, och ett förbjudet påstående som skrivs tillbaka i den
+  PDF:en syns då inte.
+- **Platshållarna måste bytas.** Fotona och omslagets tre ordpiller byts ut, och datumstämpeln
+  "December 2026" ska visa månaden för den slutliga renderingen. Ingen kontroll tvingar fram
+  det.
+- **Quick startens sidantal skrivs med "Guide".** Påståendet om guidens sidantal måste
+  innehålla ordet "Guide" med versal, till exempel "The 25-page ChatGPT Guide". Annars slår
+  kontrollen larm.
+- **Facit ändras när fotona kommer.** Facit registrerar i dag platshållarbilderna som
+  1600 × 357 pixlar, beskurna i layouten. Riktiga foton kan ge andra mått, och då är en
+  ändring i facit väntad.
+- **Förbudsraderna behöver en gemensam linje innan prosan skrivs.** O57 och O67 smalnades av
+  så att historiska omnämnanden går igenom, men O66 (*build your own GPT*) stoppar fortfarande
+  en mening som "you can no longer build your own GPT". Du eller runda 2 väljer linje, till
+  exempel att O66 i stället stoppar `chatgpt.com/create`.
 
 ## 7. Utanför den här rundan
 
