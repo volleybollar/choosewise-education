@@ -1,14 +1,15 @@
 # Grindrapport: ChatGPT-guiden efter runda 1
 
 **2026-12-04, till Johan.** Runda 1 är klar så när som på slutgranskningen. Innan runda 2 skriver
-en enda mening i guiden behöver jag fyra saker från dig:
+en enda mening i guiden behöver jag fem saker från dig:
 
 1. **Svar på Q1–Q13**, inloggad på ditt Plus-konto på chatgpt.com (avsnitt 3). Läs bara av, och
    klicka inte på något som ändrar en inställning.
 2. **Vilka sex funktioner** som blir Del 2. Förslaget står i avsnitt 5, och det öppna valet gäller
    plats 6.
 3. **Vilka länders nationella avtal** guiden nämner (avsnitt 5).
-4. **Ja eller nej till beslut 3–8** i avsnitt 5: slutdatumet för ChatGPT for Teachers, hur
+4. **Om guiden ska ha en bio**, och i så fall med vilka ord (beslut 8 i avsnitt 5).
+5. **Ja eller nej till beslut 3–7 och 9** i avsnitt 5: slutdatumet för ChatGPT for Teachers, hur
    träningens standardläge beskrivs, priserna, modellnamnen, namnet på studiesidan och ett
    tillägg till specen.
 
@@ -166,7 +167,7 @@ dina beslut i avsnitt 5.
 | 22 | EU AI Act, kort: artikel 4 och förbud 1–8 sedan februari 2025, de fyra risknivåerna och högrisk i utbildning från december 2027 | O70–O72 |
 | 23 | Rutan *three things to check where you work*: vilket konto du har, vem som kan läsa det du skriver och vad som gäller för eleverna | O25–O27, O47 |
 | 24 | FAQ: frågor lärare ställer, var och en mot sin post, till exempel om det finns en gratis lärarversion, om raderat är raderat, om man fortfarande kan bygga en GPT och vilken modell man ska välja | bland andra O08, O10, O38, O40, O63, O68 |
-| 25 | Om guiden: bion, signaturen och licensen | licensen (O00 i vaktblocket); bion: avsnitt 6 |
+| 25 | Om guiden: bion, signaturen och licensen | licensen (O00 i vaktblocket); bion: beslut 8 |
 
 Quick starten (två sidor) följer samma karta: sidan 1 har de sex funktionerna i en mening var,
 och sidan 2 har fem uppgifter att prova i dag, varningsrutan, en rad om Visual codes och Study
@@ -255,12 +256,32 @@ tankenivån, med de etiketter Q11 visar, och låter läsaren se efter på sitt e
 Sidans egen titel är "Visual codes for studying", sajtens meny säger "Study Codes" och specen
 "Study codes" (O73). **Förslag:** "Study codes", som i menyn, i både guiden och quick starten.
 
-### Beslut 8. Ett tillägg till specen
+### Beslut 8. Bion
+
+Specen säger att bion är systerguidernas, men ingen av de tre produktguiderna har någon:
+Copilot-, Apple- och Gemini-guidens avslutning består av ett citat, signaturen och licensen
+(Gemini har dessutom en rad om att guiden skrivits med hjälp av AI). Den enda bion med dina 28 år står i elevguiden, som en notis i inledningen ("Johan's note"). Frågan
+är alltså om ChatGPT-guiden ska ha en bio över huvud taget, och med vilka ord. Två formuleringar
+finns:
+
+- **Elevguidens**, ordagrant: "After 28 years working in and with schools — 10 as a teacher, 7 as
+  a school leader and 11 in educational leadership roles".
+- **Specens** (§6): "28 år, varav 10 som lärare på högstadiet, 7 som skolledare och 11 i EdTech, i
+  dag egen konsult". Ingen guide har den på engelska. Närmast kommer sajtens dolda metadata om
+  dig: "28 years in schools (10 as teacher, 7 as school leader, 11 in EdTech)".
+
+**Förslag:** en kort bio på avslutningssidan med elevguidens formulering. Den står redan i en
+guide i serien, och den kallar inte Advania-åren för EdTech, i linje med att du på svenska
+beskriver dem som utbildningsansvarig. Vill du att bion också nämner högstadiet eller att du i
+dag är egen konsult, behöver jag din engelska formulering. Alternativet är ingen bio alls, som i
+de tre produktguiderna.
+
+### Beslut 9. Ett tillägg till specen
 
 Specen bär två uppgifter som inventeringen visat vara inaktuella: att Study mode heter "Study
 and learn" (§2 och §5.1; i dag "Study", O52) och att nya GPTs inte har kunnat skapas sedan
 omkring 2026-09-25 (§3; det var ett planerat datum för Enterprise och ersattes av 2026-10-26,
-O65). **Förslag:** specen får ett tillägg med båda rättelserna, och med dina beslut 1–7, när du
+O65). **Förslag:** specen får ett tillägg med båda rättelserna, och med dina beslut 1–8, när du
 har svarat, så att runda 2 inte ärver de gamla formuleringarna.
 
 ## 6. Det runda 2 börjar med
@@ -273,9 +294,10 @@ har svarat, så att runda 2 inte ärver de gamla formuleringarna.
 3. **Fotona.** Tre nya foton till del-öppnarna, i systerguidernas varma skrivbordsstil, utan
    ChatGPT:s gränssnitt, logotyper eller läsbar text. OpenArt först om månadens krediter räcker,
    annars den billigaste av Tein, kie och fal med rätt modell. Du godkänner dem innan de läggs in.
-4. **Bion.** Apple-guidens avslutning, som skelettet bygger på, har ingen bio. Specen säger att
-   bion är systerguidernas (28 år, varav 10 som lärare, 7 som skolledare och 11 i EdTech, i dag
-   egen konsult), så runda 2 hämtar den ur Copilot- eller Gemini-guiden.
+4. **Bion.** Ingen av de tre produktguiderna, Copilot, Apple Intelligence och Gemini, har en
+   bio, så det finns ingen att hämta. Skelettets avslutning har bara signaturen och licensen.
+   Runda 2 skriver in bion med de ord du väljer i beslut 8, eller låter bli om du väljer bort
+   den.
 5. **Om mer än två veckor går.** Börjar runda 2 mer än två veckor efter att runda 1 är klar, med
    i dag som utgångspunkt alltså efter den 18 december, läses posterna om planer, priser och
    funktioner om innan de skrivs in (spec §7.2).
