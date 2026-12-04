@@ -422,9 +422,26 @@ gärna en skärmbild. Klicka aldrig på en knapp som ändrar något.
 ## Vaktblocket
 
 ```guard
-# Tomt till Task 5. Task 5 fyller blocket mot printytan EP
-# `_unpublished/exports/chatgpt-print-a4-en.html`, med `aktiv`-rader för det
-# skelettet redan bär (titeln, licensen) och en `borttaget`-rad för varje post
-# med verdikt `inaktuellt` (i den här delen: O11, strängen `June 2027`).
+# Engelska printytan: EP `_unpublished/exports/chatgpt-print-a4-en.html`.
+# Guiden har bara den ytan (ingen webbyta byggs). QS står utanför vakten
+# med avsikt och bevakas av test_guide_delivery.py.
+#
+# Varje rad är MÄTT mot EP med vaktens egen normalisering: `aktiv` står
+# ordagrant (minst en träff), `borttaget` på noll träffar. Ingen
+# `borttaget`-sträng är delsträng av en annan. Strängarna är den kortaste
+# entydiga bäraren av det inaktuella påståendet (se postens egen cell),
+# valda så att en korrekt runda 2-guide inte tolkas som återinförd.
+# O65:s 2026-10-26 är ett giltigt förflutet datum för Enterprise och
+# förbjuds därför inte; bara de ersatta datumen är med.
 # Formatet per rad: id | språk | värde | status
+O01 | en | ChatGPT for educators | aktiv
+O01 | en | You may copy, share, and adapt this material for non-commercial purposes | aktiv
+O11 | en | June 2027 | borttaget
+O52 | en | Study and learn | borttaget
+O57 | en | agent mode | borttaget
+O60 | en | App Directory | borttaget
+O65 | en | September 25, 2026 | borttaget
+O65 | en | February 11, 2027 | borttaget
+O66 | en | build your own GPT | borttaget
+O67 | en | GPT Store | borttaget
 ```

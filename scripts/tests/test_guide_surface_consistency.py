@@ -179,7 +179,7 @@ def test_every_guide_surface_file_exists(guide):
 
 # Guider vars fyra ytor ligger under _unpublished/, som Pages inte
 # serverar. Claude är publicerad; de andra tas i sina egna rundor.
-UNPUBLISHED_GUIDES = ("copilot", "gemini", "apple-intelligence", "ai-for-students")
+UNPUBLISHED_GUIDES = ("copilot", "gemini", "apple-intelligence", "ai-for-students", "chatgpt")
 
 
 @pytest.mark.parametrize("guide", UNPUBLISHED_GUIDES)

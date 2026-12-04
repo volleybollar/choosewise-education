@@ -74,6 +74,12 @@ GUIDE_SURFACES = {
         ("sv", "web"):   "_unpublished/sv/guider/ai-for-elever/index.html",
         ("sv", "print"): "_unpublished/exports/ai-for-elever-print-a4-sv.html",
     },
+    # ChatGPT-guiden har bara en printyta (spec §4.3): ingen webbyta byggs,
+    # och ytvakten jämför därför bara mot den. Den ligger under _unpublished/
+    # av samma skäl som de andra opublicerade guiderna.
+    "chatgpt": {
+        ("en", "print"): "_unpublished/exports/chatgpt-print-a4-en.html",
+    },
 }
 GUIDES = tuple(GUIDE_SURFACES)
 
