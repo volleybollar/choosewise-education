@@ -1,6 +1,6 @@
 # ChatGPT for educators: ny guide och quick start till Skool
 
-**Status:** utkast till Johans godkännande, 2026-12-04.
+**Status:** godkänd av Johan 2026-12-04, med tillägget om nationella avtal (§1, §3, §5.1, §6).
 **Gäller:** den sjätte guiden i serien och den första som byggs från grunden sedan guiderna
 lämnade sajten (omfångsbeslutet 2026-10-13). Systerguiderna är Claude, Copilot, Gemini, Apple
 Intelligence och elevguiden. Apple-rundan (spec `2026-10-14-apple-intelligence-guide-update-design.md`)
@@ -27,9 +27,15 @@ med redigerbara källor i `_unpublished/exports/` (`chatgpt-print-a4-en.html`,
 `chatgpt-quick-start-en.html`) och byggskript i `exports/` (`build-chatgpt-pdf.py`,
 `build-chatgpt-quickstart-pdf.py`), enligt husets regel att varje PDF har en HTML-källa.
 
-**Läsaren (Johan 2026-12-04):** den enskilda educatorn, alltså en lärare eller en rektor som
-använder ChatGPT på sitt eget konto. Inte skolan eller huvudmannen som upphandlar. Del 3 talar
-därför till den enskilda läsaren om hens eget konto och hens elever, inte om en utrullning.
+**Läsaren (Johan 2026-12-04):** den enskilda educatorn, alltså en lärare eller en rektor. Inte
+skolan eller huvudmannen som upphandlar. Del 3 talar därför till den enskilda läsaren om hens
+konto och hens elever, inte om en utrullning.
+
+**Kontot kan komma på tre vägar (Johans tillägg 2026-12-04):** läsarens eget konto, ett konto
+via skolan eller huvudmannen, och ett konto via ett **nationellt avtal** mellan ett land och
+OpenAI. Johans exempel är Estland. Guiden får alltså inte utgå från att läsaren har ett privat
+konto. Den ska hjälpa läsaren att ta reda på vilket av de tre hen har, eftersom det avgör vilka
+villkor som gäller för det hen skriver.
 
 **Titeln (Johan 2026-12-04):** `ChatGPT for educators`, på omslaget, i den löpande sidfoten och i
 quick starten. Samma form som Gemini-guiden, i linje med sajtens underrubrik
@@ -124,6 +130,9 @@ fakta** som specen godkänner. Båda verifieras mot primärkälla i runda 1:
    (help.openai.com/en/articles/12844995, verifiering via SheerID). Den ursprungliga lanseringen
    i november 2025 sa juni 2027. För en läsare utanför USA finns alltså ingen gratis
    lärarversion. Det gör frågan om vilket konto läsaren använder viktigare än i Copilot-guiden.
+3. **Nationella avtal finns.** OpenAI nämner samarbeten med utbildningsministerier, bland annat i
+   Estland och Grekland. Enligt Johan har Estland ett sådant samarbete. Vad varje avtal ger
+   lärare (till exempel ChatGPT Edu), för vilka och sedan när, är inte verifierat.
 
 **Johans konto:** ChatGPT Plus (Johan 2026-12-04). Han svarar på frågor om vad han ser inloggad
 (se §5.2). Observationer från inloggat läge är en egen källtyp, som i Claude-guiden.
@@ -209,6 +218,11 @@ sammanfattas av ett annat språkmodellanrop, enligt husets regel sedan Claude-gu
   USD, vad varje plan ger och tillgänglighet utanför USA.
 - **ChatGPT for Teachers**: vem som kvalificerar sig, till när den är gratis och vilka
   dataskydd OpenAI lovar. Ordagrant, särskilt om FERPA.
+- **Nationella avtal**: vilka länder som har ett avtal med OpenAI som ger lärare (och elever)
+  tillgång, med Estland som Johans utgångspunkt och Grekland som lead. För varje land: vem som
+  omfattas, vilken plan det ger, sedan när, och vilka datavillkor avtalet säger. Primärkälla är
+  OpenAI och landets eget ministerium eller program. Ett land som bara nämns i ett
+  pressmeddelande, utan att det framgår vad lärare faktiskt får, tas inte med i guiden.
 - **Data**: träning på samtal per plan, med inställningens väg och etikett ordagrant; tillfällig
   chatt och hur länge den sparas; minnet; export; radering och dess undantag; vad OpenAI säger om
   att sälja data.
@@ -318,10 +332,17 @@ Runda 2:s plan skrivs först när Johan har svarat.
 
 Designen nedan är bindande. Ordningen inuti är planens sak.
 
-**Del 1, Get started.** Vilket ChatGPT läsaren använder: ett privat konto (Free, Go, Plus,
-Pro), ChatGPT for Teachers för den som är K–12-lärare i USA, och skolans konto (Edu, Business),
-med vad varje konto gör med det läsaren skriver. Därefter de inställningar som ska ändras först,
-med exakta vägar och etiketter ur inventeringen.
+**Del 1, Get started.** Vilket ChatGPT läsaren använder, längs de tre vägarna i §1:
+
+- ett eget konto (Free, Go, Plus, Pro),
+- ett konto via skolan eller huvudmannen (Edu, Business), där ChatGPT for Teachers är fallet för
+  K–12-lärare i USA,
+- ett konto via ett nationellt avtal, med de länder inventeringen belägger, daterade "as of".
+
+För varje väg står vad kontot gör med det läsaren skriver och hur läsaren ser vilken väg hen är
+på. Därefter kommer de inställningar som ska ändras först, med exakta vägar och etiketter ur
+inventeringen. Landsexemplen skrivs så att guiden inte blir fel när ett nytt land tillkommer.
+Den som inte hittar sitt land får frågan att ställa till sin skola, inte ett "finns inte".
 
 **Del 2, Work smarter.** Sex funktioner som förändrar lärarens vecka, med samma form som Copilot
 och Apple: vad funktionen gör, ett klassrumsexempel och en rad om var datan tar vägen. Vilka sex
