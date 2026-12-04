@@ -39,6 +39,44 @@ def test_checker_separates_typo_from_missing_on_one_surface():
     assert [p.kind for p in problems] == ["finns_ingenstans"]
 
 
+def test_a_print_only_guide_is_compared_only_against_its_print_surface():
+    rows = [Row("O01", "en", "ChatGPT for educators", "aktiv")]
+    surfaces = {("en", "print"): "ChatGPT for educators"}
+    assert surfacecheck.check(rows, surfaces) == []
+
+
+def test_a_print_only_guide_still_reports_a_value_that_is_nowhere():
+    rows = [Row("O02", "en", "Third edition", "aktiv")]
+    surfaces = {("en", "print"): "First edition"}
+    assert [p.kind for p in surfacecheck.check(rows, surfaces)] == ["finns_ingenstans"]
+
+
+def test_a_reintroduced_claim_on_a_print_only_guide_is_red():
+    rows = [Row("O03", "en", "free through June 2027", "borttaget")]
+    surfaces = {("en", "print"): "It is free through June 2027."}
+    problems = surfacecheck.check(rows, surfaces)
+    assert [p.kind for p in problems] == ["återinfört"]
+    assert "printytan" in problems[0].detail
+
+
+def test_a_row_in_a_language_the_guide_lacks_is_nowhere():
+    # Engelsk motpart med, annars tillkommer saknar_motpart och testet
+    # pinnar två saker i stället för en.
+    rows = [Row("O04", "en", "ChatGPT for educators", "aktiv"),
+            Row("O04", "sv", "ChatGPT för lärare", "aktiv")]
+    surfaces = {("en", "print"): "ChatGPT for educators"}
+    assert [p.kind for p in surfacecheck.check(rows, surfaces)] == ["finns_ingenstans"]
+
+
+@pytest.mark.parametrize("guide", surfacecheck.GUIDES)
+def test_every_language_in_the_map_has_a_print_surface(guide):
+    surfaces = surfacecheck.surfaces_for(guide)
+    langs = {lang for lang, _ in surfaces}
+    missing = sorted(lang for lang in langs if (lang, "print") not in surfaces)
+    assert not missing, f"{guide}: språk utan printyta i kartan: {missing}"
+
+
+
 def test_a_removed_claim_that_stays_removed_is_green():
     """Granskningsfokus 4: ett utgånget påstående ska inte göra vakten
     röd för alltid. `borttaget` kräver frånvaro, inte tystnad."""
@@ -148,9 +186,12 @@ UNPUBLISHED_GUIDES = ("copilot", "gemini", "apple-intelligence", "ai-for-student
 def test_unpublished_guides_surfaces_are_under_unpublished(guide):
     """Granskningsfokus 5 i Copilot-rundan, nu för två guider: pekar
     kartan på `guides/<guide>/` läser vakten en fil som inte finns —
-    eller en dag den fel."""
+    eller en dag den fel.
+
+    Antalet ytor vaktas inte här längre: det gör
+    test_every_language_in_the_map_has_a_print_surface och diskskanningen
+    av webbytorna nedan, så att en guide utan webbyta går att kartlägga."""
     rels = list(surfacecheck.surfaces_for(guide).values())
-    assert len(rels) == 4
     assert all(rel.startswith("_unpublished/") for rel in rels), rels
 
 
@@ -198,13 +239,16 @@ def test_every_unpublished_guide_is_in_the_surface_map():
 
 
 def _guide_web_surfaces_on_disk() -> set:
-    """Varje guide-webbyta som faktiskt ligger i _unpublished/guides/.
+    """Varje guide-webbyta som faktiskt ligger i _unpublished/guides/
+    (engelska) och _unpublished/sv/guider/ (svenska).
 
     Läst ur filträdet, inte ur en lista — det är hela poängen: en ny
     katalog ska synas utan att någon kommer ihåg att skriva upp den.
     """
     return {p.relative_to(surfacecheck.ROOT).as_posix()
-            for p in (surfacecheck.ROOT / "_unpublished/guides").glob("*/index.html")}
+            for pattern in ("_unpublished/guides/*/index.html",
+                            "_unpublished/sv/guider/*/index.html")
+            for p in surfacecheck.ROOT.glob(pattern)}
 
 
 def test_every_unpublished_guide_web_surface_is_accounted_for():
@@ -279,7 +323,7 @@ def test_the_real_forbidden_list_is_absent_from_the_real_surfaces(guide):
 def test_the_real_forbidden_list_would_catch_a_reintroduction(guide):
     """Fälla 2: en vakt som inte setts bli röd vaktar ingenting. Här
     skrivs ett verkligt struket påstående tillbaka i en kopia av den
-    verkliga engelska webbytan, och bara det id:t ska bli rött.
+    verkliga engelska printytan, och bara det id:t ska bli rött.
 
     Offret är den kortaste engelska förbudsraden, inte ett hårdkodat id —
     annars måste varje ny guide redigera testet. Precondition-assert:en
@@ -295,7 +339,7 @@ def test_the_real_forbidden_list_would_catch_a_reintroduction(guide):
         f"{victim.id}:s värde innehåller en annan förbudsrad — välj ett annat offer"
 
     surfaces = dict(surfacecheck.read_surfaces(guide))
-    surfaces[("en", "web")] += " " + victim.value
+    surfaces[("en", "print")] += " " + victim.value
     problems = surfacecheck.check(rows, surfaces)
     assert [(p.id, p.lang, p.kind) for p in problems] == \
            [(victim.id, "en", "återinfört")]

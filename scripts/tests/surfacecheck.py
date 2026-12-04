@@ -127,6 +127,7 @@ def check(rows, surfaces: dict) -> list:
         hits = {
             where: needle in normalise(surfaces.get((row.lang, where), ""))
             for where in ("web", "print")
+            if (row.lang, where) in surfaces
         }
 
         if row.status == "borttaget":

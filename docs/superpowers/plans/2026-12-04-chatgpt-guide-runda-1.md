@@ -50,7 +50,7 @@
 ## Utgångsläge (mätt 2026-12-04, före Task 1)
 
 `main` = `599076dc`. Grenen har två commits (specen). Sviten i en orörd utcheckning:
-**[fylls i av Task 1 steg 1 — antal passed / failed / skipped / xfailed]**.
+**3203 passed, 0 failed, 1 skipped, 0 xfailed, 0 xpassed** (17 bortvalda: `test_prompt_pdf_parity.py`).
 
 ---
 
