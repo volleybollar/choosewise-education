@@ -1,4 +1,4 @@
-"""Fångar facit för de 22 guide-PDF:erna.
+"""Fångar facit för guide-PDF:erna i fp.GUIDE_PDFS.
 
 Körs den om efter en stiländring skriver den över facit med det nya
 läget och paritetstestet slutar betyda något. Den vägrar därför skriva

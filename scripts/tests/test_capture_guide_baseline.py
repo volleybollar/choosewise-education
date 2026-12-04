@@ -119,12 +119,13 @@ def test_the_add_flag_cannot_be_combined_with_only(tmp_path, monkeypatch, capsys
 
 
 def test_force_cannot_silently_reset_unrelated_entries():
-    """Granskningsfokus 1: de arton PDF:er rundan inte öppnat ska stå still.
+    """Granskningsfokus 1: de PDF:er rundan inte öppnat ska stå still.
 
-    Facit på disk måste fortfarande täcka exakt 22 nycklar, och de
-    tjugo som inte är rundans egna ska vara oförändrade mot läget vid
-    grenens avstamp från `main` (`git merge-base main HEAD`). Testet
-    jämför mot bascommiten — inte mot `HEAD` och inte mot sig självt.
+    Facit på disk måste fortfarande täcka exakt nycklarna i
+    fp.GUIDE_PDFS, och de som inte är rundans egna ska vara
+    oförändrade mot läget vid grenens avstamp från `main`
+    (`git merge-base main HEAD`). Testet jämför mot bascommiten —
+    inte mot `HEAD` och inte mot sig självt.
     Mot `HEAD` skulle en smygomfångning som hunnit committas göra
     jämförelsen sann för varje nyckel och vakten grön för evigt.
     """
@@ -147,10 +148,11 @@ def test_force_cannot_silently_reset_unrelated_body_entries():
     men inget hindrar en framtida ändring från att grena isär de två
     skrivvägarna — och då fångar sidfingeravtryckets test ovan ingenting
     på kroppstextsidan. Den här kopian finns så att en sådan gren inte
-    kan tysta regressionen: `bt.BASELINE` måste täcka exakt 22 nycklar,
-    och de tjugo som inte är rundans egna ska vara oförändrade mot läget
-    vid grenens avstamp från `main` (`git merge-base main HEAD`). Testet
-    jämför mot bascommiten — inte mot `HEAD`, som en committad
+    kan tysta regressionen: `bt.BASELINE` måste täcka exakt nycklarna i
+    fp.GUIDE_PDFS, och de som inte är rundans egna ska vara
+    oförändrade mot läget vid grenens avstamp från `main`
+    (`git merge-base main HEAD`). Testet jämför mot bascommiten —
+    inte mot `HEAD`, som en committad
     smygomfångning hade gjort identisk med disken — och inte mot sig
     självt.
     """
