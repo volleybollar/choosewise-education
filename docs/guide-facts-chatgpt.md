@@ -433,15 +433,21 @@ gärna en skärmbild. Klicka aldrig på en knapp som ändrar något.
 # valda så att en korrekt runda 2-guide inte tolkas som återinförd.
 # O65:s 2026-10-26 är ett giltigt förflutet datum för Enterprise och
 # förbjuds därför inte; bara de ersatta datumen är med.
+# O00 är INGEN inventeringspost: de två aktiv-raderna (titeln och licens-
+# meningen) är strukturella strängar utan källa i inventeringen. Id:t är
+# reserverat så att ingen läsare letar efter en post som inte finns.
+# O57 och O67 förbjuder bara den inaktuella INSTRUKTIONEN (slå på agent mode;
+# publicera i GPT Store), inte historiska omnämnanden: en korrekt guide får
+# säga "Work ersätter agent mode" eller att GPTs och butiken pensioneras.
 # Formatet per rad: id | språk | värde | status
-O01 | en | ChatGPT for educators | aktiv
-O01 | en | You may copy, share, and adapt this material for non-commercial purposes | aktiv
+O00 | en | ChatGPT for educators | aktiv
+O00 | en | You may copy, share, and adapt this material for non-commercial purposes | aktiv
 O11 | en | June 2027 | borttaget
 O52 | en | Study and learn | borttaget
-O57 | en | agent mode | borttaget
+O57 | en | select agent mode | borttaget
 O60 | en | App Directory | borttaget
 O65 | en | September 25, 2026 | borttaget
 O65 | en | February 11, 2027 | borttaget
 O66 | en | build your own GPT | borttaget
-O67 | en | GPT Store | borttaget
+O67 | en | publish it to the GPT Store | borttaget
 ```
