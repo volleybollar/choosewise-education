@@ -148,7 +148,7 @@ def check(rows, surfaces: dict) -> list:
         if not any(hits.values()):
             problems.append(Problem(
                 row.id, row.lang, "finns_ingenstans",
-                f"{row.value!r} finns varken på webbytan eller printytan — "
+                f"{row.value!r} finns inte på någon av guidens ytor — "
                 "sannolikt ett stavfel i inventeringen, inte ett innehållsfel"))
         elif not all(hits.values()):
             missing = [w for w, ok in hits.items() if not ok][0]
