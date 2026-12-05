@@ -66,6 +66,8 @@ CONVERTED_PDFS: list[str] = [
     "_unpublished/assets/pdfs/guides/gemini-notebooklm-guide-sv.pdf",
     "_unpublished/assets/pdfs/guides/ai-for-elever-sv.pdf",
     "_unpublished/assets/pdfs/guides/ai-for-students-en.pdf",
+    "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf",
+    "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf",
 ]
 
 # A font's PostScript name carries its weight as a name fragment

@@ -45,6 +45,8 @@ UNPUBLISHED_GUIDE_PDFS = [
     "_unpublished/assets/pdfs/guides/apple-intelligence-guide-sv.pdf",
     "_unpublished/assets/pdfs/guides/apple-intelligence-quick-start-en.pdf",
     "_unpublished/assets/pdfs/guides/apple-intelligence-quick-start-sv.pdf",
+    "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf",
+    "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf",
     "_unpublished/assets/pdfs/guides/copilot-guide-en.pdf",
     "_unpublished/assets/pdfs/guides/copilot-guide-sv.pdf",
     "_unpublished/assets/pdfs/guides/copilot-quick-start-en.pdf",

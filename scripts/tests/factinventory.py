@@ -17,6 +17,7 @@ INVENTORIES = {
     "gemini":  ROOT / "docs" / "guide-facts-gemini.md",
     "apple-intelligence": ROOT / "docs" / "guide-facts-apple-intelligence.md",
     "ai-for-students": ROOT / "docs" / "guide-facts-ai-for-students.md",
+    "chatgpt": ROOT / "docs" / "guide-facts-chatgpt.md",
 }
 
 

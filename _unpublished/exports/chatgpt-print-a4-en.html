@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<!--
+  ChatGPT for educators: the A4 print guide, in English only.
+  This is the ROUND 1 SKELETON: cover, contents, part openers, FAQ heading
+  and closing page are in place, but the body text is written in round 2.
+  CHATGPT-SKELETON marks every placeholder line. While the marker is in the
+  PDF, the delivery check (scripts/tests/test_guide_delivery.py) holds the
+  PDF back; the suite counts that as an expected failure until round 2.
+  Build the PDF with /usr/bin/python3 exports/build-chatgpt-pdf.py, which
+  writes _unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf.
+  The running footer (title and page number) is drawn by that script, not
+  by this file. scripts/tests/pdf_body_text.py keeps a copy of the footer
+  title, and the suite checks it against the PDF: change both together.
+  The suite also checks every page number in the contents list against
+  the rendered PDF (scripts/tests/test_guide_toc.py).
+  Shared styles live in exports/_guide-print.css. Each page is one div.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ChatGPT for educators</title>
+<link rel="stylesheet" href="../../exports/_guide-print.css">
+<style>
+  /* Tokens, @font-face, the A4 @page rule and .page's own width/height/
+     flex come from the shared stylesheet. This file adds only what the
+     shared base doesn't set — body typography and all of its own bespoke
+     components — coloured from the shared variables. */
+  body {
+    font-size: 10.5pt;
+    line-height: 1.55;
+    font-weight: 400;
+  }
+
+  /* ─── Typography ─── */
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    color: var(--color-accent);
+  }
+  h1 { font-size: 40pt; line-height: 1.05; letter-spacing: -0.8pt; font-weight: 400; }
+  h2 { font-size: 26pt; line-height: 1.1; margin: 0 0 12pt; }
+  h3 { font-size: 16pt; line-height: 1.22; margin: 16pt 0 6pt; }
+  h4 { font-size: 12pt; line-height: 1.25; margin: 12pt 0 4pt; font-weight: 500; }
+  p { margin: 0 0 8pt; }
+  p + p { margin-top: 0; }
+  em { font-style: italic; }
+
+  a {
+    color: var(--color-accent);
+    text-decoration: underline;
+    text-decoration-color: var(--color-highlight);
+    text-decoration-thickness: 0.5pt;
+  }
+  ul, ol { margin: 6pt 0 10pt 18pt; }
+  li { margin-bottom: 3pt; }
+
+  .eyebrow {
+    display: block;
+    font-size: 9pt;
+    font-weight: 500;
+    letter-spacing: 2.4pt;
+    text-transform: uppercase;
+    color: var(--color-highlight-ink);
+    margin-bottom: 10pt;
+  }
+
+  p.lede {
+    font-family: var(--font-quote);
+    font-size: 13pt;
+    line-height: 1.45;
+    font-weight: 400;
+    color: var(--color-text-soft);
+    margin: 0 0 14pt;
+    font-style: italic;
+  }
+
+  /* ─── Page wrappers ─── */
+  /* .page's width/min-height/display/flex-direction come from the shared
+     base; this adds padding and break behaviour only. */
+  .page {
+    padding: 18mm 20mm;
+    position: relative;
+    page-break-after: always;
+    display: flex;
+    flex-direction: column;
+  }
+  .page:last-child { page-break-after: auto; }
+  .page > *:last-child { margin-bottom: 0; }
+
+  /* ─── Cover page ─── */
+  .cover {
+    background:
+      linear-gradient(150deg, var(--color-deep) 0%, var(--color-dark-bg) 55%, var(--color-deep) 100%);
+    color: var(--color-dark-text);
+    padding: 28mm 24mm;
+    justify-content: space-between;
+    min-height: 297mm;
+  }
+  .cover .eyebrow {
+    color: var(--color-highlight-on-dark);
+    opacity: 0.92;
+    font-size: 9.5pt;
+    letter-spacing: 3pt;
+  }
+  .cover h1 {
+    color: var(--color-dark-text);
+    font-size: 54pt;
+    line-height: 1.0;
+    font-weight: 400;
+    letter-spacing: -1.2pt;
+    margin: 14pt 0 8pt;
+    max-width: 165mm;
+  }
+  .cover__subtitle {
+    font-family: var(--font-quote);
+    font-style: italic;
+    font-size: 20pt;
+    color: color-mix(in srgb, var(--color-dark-text) 78%, transparent);
+    margin: 0 0 18pt;
+    font-weight: 400;
+  }
+  .cover__lede {
+    font-family: var(--font-quote);
+    font-style: italic;
+    font-size: 13.5pt;
+    line-height: 1.5;
+    color: color-mix(in srgb, var(--color-dark-text) 82%, transparent);
+    max-width: 155mm;
+    margin: 18pt 0 10pt;
+  }
+
+  .cover__mark {
+    margin: 18pt 0;
+    display: flex;
+    justify-content: flex-start;
+    gap: 14pt;
+    align-items: center;
+  }
+  .cover__mark-chip {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8pt 16pt;
+    background: color-mix(in srgb, var(--color-dark-text) 6%, transparent);
+    border: 0.6pt solid color-mix(in srgb, var(--color-highlight) 45%, transparent);
+    border-radius: 999px;
+    font-size: 9pt;
+    font-weight: 500;
+    letter-spacing: 1.5pt;
+    text-transform: uppercase;
+    color: color-mix(in srgb, var(--color-dark-text) 88%, transparent);
+  }
+
+  .cover__signature {
+    border-top: 0.5pt solid color-mix(in srgb, var(--color-dark-text) 28%, transparent);
+    padding-top: 12pt;
+    font-size: 10pt;
+    letter-spacing: 0.6pt;
+  }
+  .cover__signature strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 14pt;
+    letter-spacing: 1.4pt;
+    text-transform: uppercase;
+    margin-bottom: 2pt;
+    color: var(--color-dark-text);
+  }
+  .cover__signature .cover__attr {
+    display: block;
+    color: color-mix(in srgb, var(--color-dark-text) 70%, transparent);
+    font-size: 9pt;
+    margin-top: 3pt;
+  }
+
+  /* ─── Table of contents ─── */
+  .toc h2 { margin-bottom: 18pt; }
+  .toc__list { list-style: none; margin: 0; padding: 0; }
+  .toc__list li {
+    display: flex;
+    align-items: baseline;
+    padding: 9pt 0;
+    border-bottom: 0.4pt dotted var(--color-border);
+    font-size: 11pt;
+  }
+  .toc__list li:last-child { border-bottom: none; }
+  .toc__list .toc__title {
+    font-family: var(--font-display);
+    font-weight: 500;
+    flex: 1;
+    color: var(--color-accent);
+  }
+  .toc__list .toc__sub {
+    display: block;
+    font-size: 9pt;
+    font-weight: 400;
+    color: var(--color-text-muted);
+    margin-top: 2pt;
+    font-style: normal;
+  }
+  .toc__list .toc__dots {
+    flex: 0 0 auto;
+    margin: 0 6pt;
+    color: var(--color-border);
+    font-size: 9pt;
+    letter-spacing: 1pt;
+  }
+  .toc__list .toc__page {
+    font-weight: 500;
+    font-size: 10pt;
+    color: var(--color-accent);
+    min-width: 22pt;
+    text-align: right;
+  }
+
+  /* ─── Part opener (at top of a part's first page) ─── */
+  .part-opener {
+    display: flex;
+    gap: 16pt;
+    align-items: flex-start;
+    margin-bottom: 8pt;
+    padding-bottom: 10pt;
+    border-bottom: 0.4pt solid var(--color-border);
+  }
+  .part-opener__number {
+    font-family: var(--font-display);
+    font-size: 64pt;
+    font-weight: 400;
+    line-height: 0.85;
+    color: var(--color-highlight-ink);
+    flex: 0 0 auto;
+    letter-spacing: -3pt;
+  }
+  .part-opener__eyebrow {
+    font-size: 9pt;
+    font-weight: 500;
+    letter-spacing: 2.4pt;
+    text-transform: uppercase;
+    color: var(--color-highlight-ink);
+    margin-bottom: 6pt;
+  }
+  .part-opener__title {
+    font-family: var(--font-display);
+    font-size: 28pt;
+    font-weight: 500;
+    color: var(--color-accent);
+    line-height: 1.05;
+    margin: 0 0 8pt;
+  }
+  .part-opener__lede {
+    font-family: var(--font-quote);
+    font-style: italic;
+    font-size: 12.5pt;
+    color: var(--color-text-soft);
+    line-height: 1.45;
+  }
+
+  /* ─── Explainer box (PCC) ─── */
+  .explainer-box {
+    background: var(--color-bg-alt);
+    border-left: 4pt solid var(--color-highlight);
+    padding: 12pt 16pt;
+    margin: 12pt 0;
+    border-radius: 2pt;
+    page-break-inside: auto;
+  }
+  .explainer-box__title {
+    font-size: 9pt;
+    font-weight: 500;
+    letter-spacing: 1.8pt;
+    text-transform: uppercase;
+    color: var(--color-highlight-ink);
+    margin-bottom: 8pt;
+  }
+  .explainer-box p { margin-bottom: 7pt; }
+  .explainer-box p:last-child { margin-bottom: 0; }
+
+  /* ─── Sidenote (worth-knowing) ─── */
+  .sidenote {
+    background: var(--color-bg-alt);
+    border: 0.5pt solid var(--color-border);
+    padding: 11pt 14pt;
+    margin: 14pt 0 0;
+    border-radius: 3pt;
+    font-size: 10pt;
+    page-break-inside: avoid;
+  }
+  .sidenote__title {
+    font-size: 9pt;
+    font-weight: 500;
+    letter-spacing: 1.4pt;
+    text-transform: uppercase;
+    color: var(--color-text-soft);
+    margin-bottom: 6pt;
+  }
+  .sidenote p { margin-bottom: 5pt; }
+  .sidenote p:last-child { margin-bottom: 0; }
+
+  /* ─── Feature card ─── */
+  .feature-card {
+    margin: 14pt 0 18pt;
+    padding-top: 6pt;
+    border-top: 0.4pt solid var(--color-border);
+  }
+  .feature-card:first-of-type { border-top: none; padding-top: 0; }
+  .feature-card h3 {
+    color: var(--color-accent);
+    margin: 0 0 6pt;
+  }
+  .feature-card__what {
+    font-family: var(--font-quote);
+    font-style: italic;
+    font-size: 11.5pt;
+    color: var(--color-text-soft);
+    line-height: 1.5;
+    margin-bottom: 10pt;
+  }
+  .feature-card__mac-note {
+    background: var(--color-bg-alt);
+    padding: 7pt 11pt;
+    border-left: 2pt solid var(--color-text-muted);
+    font-size: 9.5pt;
+    color: var(--color-text-soft);
+    margin-top: 8pt;
+    border-radius: 2pt;
+  }
+
+  ul.example-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 6pt 0 10pt;
+  }
+  ul.example-list li {
+    position: relative;
+    padding-left: 16pt;
+    margin-bottom: 5pt;
+    font-size: 10pt;
+    line-height: 1.5;
+  }
+  ul.example-list li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 7pt;
+    width: 6pt;
+    height: 1.4pt;
+    background: var(--color-highlight);
+  }
+
+  /* ─── Processing callout (where it runs) ─── */
+  .processing-callout {
+    background: var(--color-bg-alt);
+    border-left: 3pt solid var(--color-accent);
+    padding: 9pt 14pt;
+    margin: 10pt 0;
+    border-radius: 2pt;
+    font-size: 10pt;
+    page-break-inside: avoid;
+  }
+  .processing-callout__title {
+    font-size: 9pt;
+    font-weight: 500;
+    letter-spacing: 1.6pt;
+    text-transform: uppercase;
+    color: var(--color-accent);
+    margin-bottom: 4pt;
+  }
+  .processing-callout p { margin: 0; }
+
+  /* ─── Steps (numbered) ─── */
+  ol.steps {
+    list-style: none;
+    counter-reset: step;
+    padding-left: 0;
+    margin: 8pt 0 10pt;
+  }
+  ol.steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 22pt;
+    margin-bottom: 5pt;
+    font-size: 10pt;
+    line-height: 1.5;
+  }
+  ol.steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 1pt;
+    width: 16pt;
+    height: 16pt;
+    border-radius: 50%;
+    background: var(--color-dark-bg);
+    color: var(--color-dark-text);
+    font-size: 8.5pt;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  /* ─── Warning box (ChatGPT exception) ─── */
+  .warning-box {
+    background: var(--color-bg-alt);
+    border-left: 4pt solid var(--color-highlight);
+    padding: 14pt 16pt;
+    margin: 14pt 0;
+    border-radius: 2pt;
+    page-break-inside: auto;
+  }
+  .warning-box__title {
+    font-family: var(--font-quote);
+    font-size: 14pt;
+    font-weight: 500;
+    color: var(--color-accent);
+    margin-bottom: 8pt;
+    font-style: italic;
+  }
+  .warning-box p { margin-bottom: 7pt; }
+  .warning-box p:last-child { margin-bottom: 0; }
+
+  /* ─── Policy list (5 big numerals) ─── */
+  ol.policy-list {
+    list-style: none;
+    padding-left: 0;
+    margin: 12pt 0;
+    counter-reset: policy;
+  }
+  ol.policy-list li {
+    counter-increment: policy;
+    position: relative;
+    padding-left: 42pt;
+    margin-bottom: 12pt;
+    font-size: 10.5pt;
+    line-height: 1.55;
+    min-height: 32pt;
+    page-break-inside: avoid;
+  }
+  ol.policy-list li::before {
+    content: counter(policy, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: -4pt;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 28pt;
+    line-height: 1;
+    color: var(--color-highlight-ink);
+    letter-spacing: -1pt;
+  }
+
+  /* ─── FAQ grid ─── */
+  .faq-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6pt 14pt;
+    margin-top: 6pt;
+  }
+  .faq-item {
+    padding: 4pt 0 5pt;
+    border-top: 0.4pt solid var(--color-border);
+    page-break-inside: avoid;
+  }
+  .faq-item__q {
+    font-family: var(--font-display);
+    font-size: 9.5pt;
+    font-weight: 500;
+    color: var(--color-accent);
+    margin-bottom: 2pt;
+    line-height: 1.25;
+  }
+  .faq-item__a {
+    font-size: 8pt;
+    line-height: 1.4;
+    color: var(--color-text-soft);
+  }
+  .faq-item__a p { margin-bottom: 3pt; }
+  .faq-item__a p:last-child { margin-bottom: 0; }
+
+  /* ─── Closing page ─── */
+  .closing {
+    justify-content: center;
+    text-align: center;
+    padding: 30mm 26mm;
+  }
+  .closing__quote {
+    font-family: var(--font-quote);
+    font-size: 22pt;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--color-accent);
+    line-height: 1.3;
+    margin-bottom: 24pt;
+  }
+  .closing__signature {
+    font-family: var(--font-quote);
+    font-size: 13pt;
+    font-style: italic;
+    color: var(--color-accent);
+    margin-top: 18pt;
+  }
+  .closing__attr {
+    font-size: 9.5pt;
+    letter-spacing: 2pt;
+    text-transform: uppercase;
+    color: var(--color-text-muted);
+    margin-top: 6pt;
+  }
+  .closing__license {
+    margin-top: 32pt;
+    padding-top: 14pt;
+    border-top: 1px solid var(--color-border);
+    font-size: 8.5pt;
+    color: var(--color-text-soft);
+    line-height: 1.5;
+    max-width: 360pt;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .closing__license strong {
+    color: var(--color-text-soft);
+  }
+
+  /* ─── Part label (used on FAQ) ─── */
+  .part-label {
+    font-size: 9pt;
+    font-weight: 500;
+    letter-spacing: 2.4pt;
+    text-transform: uppercase;
+    color: var(--color-highlight-ink);
+    margin-bottom: 8pt;
+  }
+
+  /* ─── Orphan / widow control ─── */
+  p, li { orphans: 3; widows: 3; }
+  h1, h2, h3, h4 { page-break-after: avoid; break-after: avoid; }
+  img { max-width: 100%; }
+
+  /* ─── Part-opener hero photo ─── */
+  .part-opener-image {
+    display: block;
+    width: 100%;
+    height: 38mm;
+    object-fit: cover;
+    border-radius: 2mm;
+    margin: 3mm 0 4mm;
+    break-inside: avoid;
+  }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 1 — COVER
+     The front page. Change the lede, the three word pills (chosen from the six Part 2 features) and the month; the title stays.
+     ══════════════════════════════════════════════════ -->
+<div class="page cover">
+  <div>
+    <span class="eyebrow">AI in Education · Practical Guide</span>
+    <h1>ChatGPT</h1>
+    <p class="cover__subtitle">for educators</p>
+    <p class="cover__lede">CHATGPT-SKELETON cover lede</p>
+
+    <div class="cover__mark">
+      <span class="cover__mark-chip">CHATGPT-SKELETON</span>
+      <span class="cover__mark-chip">CHATGPT-SKELETON</span>
+      <span class="cover__mark-chip">CHATGPT-SKELETON</span>
+    </div>
+  </div>
+
+  <div class="cover__signature">
+    <strong>Johan Lindström</strong>
+    choosewise.education
+    <span class="cover__attr">December 2026</span>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 2 — CONTENTS
+     One row per part. After a re-render, set each number to the page the PDF shows; the suite checks them.
+     ══════════════════════════════════════════════════ -->
+<div class="page toc">
+  <span class="eyebrow">The guide</span>
+  <h2>Contents</h2>
+  <ul class="toc__list">
+    <li>
+      <span class="toc__title">Part 1 · Get started</span>
+      <span class="toc__page">3</span>
+    </li>
+    <li>
+      <span class="toc__title">Part 2 · Work smarter</span>
+      <span class="toc__page">4</span>
+    </li>
+    <li>
+      <span class="toc__title">Part 3 · Data and the rules</span>
+      <span class="toc__page">5</span>
+    </li>
+    <li>
+      <span class="toc__title">FAQ</span>
+      <span class="toc__page">6</span>
+    </li>
+    <li>
+      <span class="toc__title">About this guide</span>
+      <span class="toc__page">7</span>
+    </li>
+  </ul>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 3 — PART 1 OPENER
+     Opens Part 1, accounts and settings. Replace the lede line; the part's own pages go right after this one.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">01</div>
+    <div>
+      <p class="part-opener__eyebrow">Part 1</p>
+      <h2 class="part-opener__title">Get started</h2>
+      <p class="part-opener__lede">CHATGPT-SKELETON part one begins here</p>
+    </div>
+  </header>
+
+  <!-- Placeholder image; the real photo replaces it with the same file name and size (1600 x 893 px). -->
+  <img src="../assets/images/guides/chatgpt/part-1-opener.webp" class="part-opener-image" alt="">
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 4 — PART 2 OPENER
+     Opens Part 2, the six features. Replace the lede line; the feature pages go right after this one.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">02</div>
+    <div>
+      <p class="part-opener__eyebrow">Part 2</p>
+      <h2 class="part-opener__title">Work smarter</h2>
+      <p class="part-opener__lede">CHATGPT-SKELETON part two begins here</p>
+    </div>
+  </header>
+
+  <!-- Placeholder image; the real photo replaces it with the same file name and size (1600 x 893 px). -->
+  <img src="../assets/images/guides/chatgpt/part-2-opener.webp" class="part-opener-image" alt="">
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 5 — PART 3 OPENER
+     Opens Part 3, data, students and the rules. Replace the lede line; the part's own pages go right after this one.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">03</div>
+    <div>
+      <p class="part-opener__eyebrow">Part 3</p>
+      <h2 class="part-opener__title">Data and the rules</h2>
+      <p class="part-opener__lede">CHATGPT-SKELETON part three begins here</p>
+    </div>
+  </header>
+
+  <!-- Placeholder image; the real photo replaces it with the same file name and size (1600 x 893 px). -->
+  <img src="../assets/images/guides/chatgpt/part-3-opener.webp" class="part-opener-image" alt="">
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 6 — FAQ
+     Questions teachers ask, each answered from its inventory entry. Replace the placeholder line with the questions.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <p class="part-label">FAQ</p>
+  <h2 style="font-size: 20pt; margin-bottom: 3pt;">Questions teachers ask</h2>
+  <p class="lede" style="font-size: 10pt; margin-bottom: 6pt;">CHATGPT-SKELETON questions begin here</p>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 7 — CLOSING + LICENSE
+     Signature and license (and the bio, if Johan wants one). Keep the license sentence word for word; the fact guard checks it.
+     ══════════════════════════════════════════════════ -->
+<div class="page closing">
+  <p class="closing__signature">— Johan Lindström, December 2026</p>
+  <p class="closing__attr">choosewise.education</p>
+
+  <p class="closing__license">
+    <strong>This work is licensed under CC BY-NC-SA 4.0.</strong><br>
+    You may copy, share, and adapt this material for non-commercial purposes, provided you credit Johan Lindström and share any adaptations under the same license.<br>
+    creativecommons.org/licenses/by-nc-sa/4.0
+  </p>
+</div>
+
+</body>
+</html>

@@ -74,6 +74,12 @@ GUIDE_SURFACES = {
         ("sv", "web"):   "_unpublished/sv/guider/ai-for-elever/index.html",
         ("sv", "print"): "_unpublished/exports/ai-for-elever-print-a4-sv.html",
     },
+    # ChatGPT-guiden har bara en printyta (spec §4.3): ingen webbyta byggs,
+    # och ytvakten jämför därför bara mot den. Den ligger under _unpublished/
+    # av samma skäl som de andra opublicerade guiderna.
+    "chatgpt": {
+        ("en", "print"): "_unpublished/exports/chatgpt-print-a4-en.html",
+    },
 }
 GUIDES = tuple(GUIDE_SURFACES)
 
@@ -127,6 +133,7 @@ def check(rows, surfaces: dict) -> list:
         hits = {
             where: needle in normalise(surfaces.get((row.lang, where), ""))
             for where in ("web", "print")
+            if (row.lang, where) in surfaces
         }
 
         if row.status == "borttaget":
@@ -141,7 +148,7 @@ def check(rows, surfaces: dict) -> list:
         if not any(hits.values()):
             problems.append(Problem(
                 row.id, row.lang, "finns_ingenstans",
-                f"{row.value!r} finns varken på webbytan eller printytan — "
+                f"{row.value!r} finns inte på någon av guidens ytor — "
                 "sannolikt ett stavfel i inventeringen, inte ett innehållsfel"))
         elif not all(hits.values()):
             missing = [w for w, ok in hits.items() if not ok][0]

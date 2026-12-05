@@ -46,6 +46,8 @@ SCRIPTS = [
         "build-apple-intelligence-pdf.py",
         "build-apple-intelligence-quickstart-pdf.py",
         "build-ai-for-elever-pdf.py",
+        "build-chatgpt-pdf.py",
+        "build-chatgpt-quickstart-pdf.py",
     ]
 ]
 

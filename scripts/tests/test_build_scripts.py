@@ -91,6 +91,7 @@ GUIDE_BUILD_SCRIPT_NAMES = {
     "build-copilot-pdf.py", "build-copilot-quickstart-pdf.py",
     "build-apple-intelligence-pdf.py", "build-apple-intelligence-quickstart-pdf.py",
     "build-ai-for-elever-pdf.py",
+    "build-chatgpt-pdf.py", "build-chatgpt-quickstart-pdf.py",
 }
 GUIDE_BUILD_SCRIPTS = [s for s in SCRIPTS if s.name in GUIDE_BUILD_SCRIPT_NAMES]
 
@@ -98,7 +99,7 @@ GUIDE_BUILD_SCRIPTS = [s for s in SCRIPTS if s.name in GUIDE_BUILD_SCRIPT_NAMES]
 def test_the_guide_build_script_list_is_not_empty():
     """Red-proof: faller SCRIPTS-globbet ihop eller tappar ett namn skulle
     de tre vakterna nedan tyst skanna färre skript och ändå bli gröna."""
-    assert len(GUIDE_BUILD_SCRIPTS) == 11, [p.name for p in GUIDE_BUILD_SCRIPTS]
+    assert len(GUIDE_BUILD_SCRIPTS) == 13, [p.name for p in GUIDE_BUILD_SCRIPTS]
 
 
 @pytest.mark.parametrize("script", GUIDE_BUILD_SCRIPTS, ids=lambda p: p.name)
