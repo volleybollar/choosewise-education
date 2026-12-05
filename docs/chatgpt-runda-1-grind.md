@@ -18,8 +18,11 @@ Planen för runda 2 skrivs när du har svarat.
 **Uppdatering 2026-12-05:** punkt 1 är besvarad. Du läste av Q1–Q13, men gränssnittet var på
 svenska. Svaren visar därför var sakerna sitter, men inte vad de heter på engelska. Vad de
 avgjorde står i inventeringen under `## Johans avläsning 2026-12-05`. Samma dag läste du av
-**Q14**, samma skärmar på engelska. Nu finns alla etiketter som guiden behöver på engelska. Kvar är
-**Q15**, två små avläsningar som guiden klarar sig utan. Punkterna 2–5 är obesvarade.
+**Q14**, samma skärmar på engelska, och svarade på **Q15** i chatten. Nu finns alla etiketter
+som guiden behöver på engelska, och ingen post väntar längre på en avläsning.
+
+**Punkt 4 är beslutad 2026-12-05:** guiden har ingen bio. Choosewise-varumärket gäller, som i
+de tre produktguiderna (beslut 8). Kvar är punkterna 2, 3 och 5.
 
 ## 1. Vad runda 1 gjorde
 
@@ -275,6 +278,9 @@ Visual codes, i både guiden och quick starten. Menyns versala C följs alltså 
 
 ### Beslut 8. Bion
 
+**Beslutat 2026-12-05: ingen bio.** Guiden bär Choosewise-varumärket, som Copilot-, Apple- och
+Gemini-guiden. Underlaget nedan står kvar som det var.
+
 Specen säger att bion är systerguidernas, men ingen av de tre produktguiderna har någon:
 Copilot-, Apple- och Gemini-guidens avslutning består av ett citat, signaturen och licensen
 (Gemini har dessutom en rad om att guiden skrivits med hjälp av AI). Den enda bion med dina
@@ -312,14 +318,15 @@ har svarat, så att runda 2 inte ärver de gamla formuleringarna.
    pensioneringen av custom GPTs, att nya inte kan skapas och flytten till plugins (O62–O64) och
    GPT Store (O67). De läses om ordagrant den dagen eller senare, och guiden beskriver hur det blev,
    inte vad som var planerat. Q12 och Q13 ber dig titta igen efter samma datum.
-2. **Dina svar på Q1–Q13** förs in i inventeringen som egna iakttagelser, med datum.
+2. **Dina svar på Q1–Q13** förs in i inventeringen som egna iakttagelser, med datum. (Gjort
+   2026-12-05, även Q14 och Q15.)
 3. **Fotona.** Tre nya foton till del-öppnarna, i systerguidernas varma skrivbordsstil, utan
    ChatGPT:s gränssnitt, logotyper eller läsbar text. OpenArt först om månadens krediter räcker,
    annars den billigaste av Tein, kie och fal med rätt modell. Du godkänner dem innan de läggs in.
 4. **Bion.** Ingen av de tre produktguiderna, Copilot, Apple Intelligence och Gemini, har en
    bio, så det finns ingen att hämta. Skelettets avslutning har bara signaturen och licensen.
    Runda 2 skriver in bion med de ord du väljer i beslut 8, eller låter bli om du väljer bort
-   den.
+   den. (Beslutat 2026-12-05: ingen bio. Avslutningen behåller signaturen och licensen.)
 5. **Om mer än två veckor går.** Börjar runda 2 mer än två veckor efter att runda 1 är klar,
    läses posterna om planer, priser och funktioner om innan de skrivs in (spec §7.2). Räknat
    från i dag, den 4 december, gäller det om runda 2 börjar efter den 18 december.
