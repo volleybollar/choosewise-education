@@ -17,9 +17,9 @@ Planen för runda 2 skrivs när du har svarat.
 
 **Uppdatering 2026-12-05:** punkt 1 är besvarad. Du läste av Q1–Q13, men gränssnittet var på
 svenska. Svaren visar därför var sakerna sitter, men inte vad de heter på engelska. Vad de
-avgjorde står i inventeringen under `## Johans avläsning 2026-12-05`. Det som återstår av punkt 1
-är en ny fråga, **Q14**: samma skärmar på engelska, plus fem luckor. Punkterna 2–5 är
-obesvarade.
+avgjorde står i inventeringen under `## Johans avläsning 2026-12-05`. Samma dag läste du av
+**Q14**, samma skärmar på engelska. Nu finns alla etiketter som guiden behöver på engelska. Kvar är
+**Q15**, två små avläsningar som guiden klarar sig utan. Punkterna 2–5 är obesvarade.
 
 ## 1. Vad runda 1 gjorde
 
