@@ -22,7 +22,8 @@ avgjorde står i inventeringen under `## Johans avläsning 2026-12-05`. Samma da
 som guiden behöver på engelska, och ingen post väntar längre på en avläsning.
 
 **Punkt 4 är beslutad 2026-12-05:** guiden har ingen bio. Choosewise-varumärket gäller, som i
-de tre produktguiderna (beslut 8). Kvar är punkterna 2, 3 och 5.
+de tre produktguiderna (beslut 8). **Punkterna 2, 3 och 5 är beslutade samma dag:** alla förslag
+i avsnitt 5 gäller. Grinden är stängd, och tillägget står i specens §9.
 
 ## 1. Vad runda 1 gjorde
 
@@ -193,6 +194,9 @@ och sidan 2 har fem uppgifter att prova i dag, varningsrutan, en rad om Visual c
 codes, en pekare till guiden och licensraden.
 
 ## 5. Besluten du fattar
+
+**Beslutat 2026-12-05:** Johan valde förslaget i beslut 1–7 och 9, alltså minnet på plats 6 och
+specens tillägg (§9 i specen). Beslut 8 fattades för sig: ingen bio.
 
 ### Beslut 1. De sex funktionerna i Del 2
 

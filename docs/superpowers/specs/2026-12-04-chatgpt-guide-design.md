@@ -1,6 +1,8 @@
 # ChatGPT for educators: ny guide och quick start till Skool
 
 **Status:** godkänd av Johan 2026-12-04, med tillägget om nationella avtal (§1, §3, §5.1, §6).
+Tillägg 2026-12-05 efter grinden (§9): Johans beslut och tre rättelser. §9 går före det den
+rättar.
 **Gäller:** den sjätte guiden i serien och den första som byggs från grunden sedan guiderna
 lämnade sajten (omfångsbeslutet 2026-10-13). Systerguiderna är Claude, Copilot, Gemini, Apple
 Intelligence och elevguiden. Apple-rundan (spec `2026-10-14-apple-intelligence-guide-update-design.md`)
@@ -436,3 +438,66 @@ och Apple.
 - Lektionstext i Skool, raden i `skool-setup.md` och community-sidans guidelista. Det tar Johan
   ställning till när PDF:erna är klara.
 - Ändringar i systerguiderna, utom den guide-breda generaliseringen av ytvakten i §4.3.
+
+---
+
+## 9. Tillägg 2026-12-05: grindens beslut och tre rättelser
+
+Johan läste grindrapporten (`docs/chatgpt-runda-1-grind.md`) och valde **förslaget i beslut 1–7
+och 9**. Beslut 8 fattades för sig: **ingen bio**. Besluten nedan binder runda 2 och går före det i
+§3, §5.1 och §6 som de rättar. Varje sakuppgift har sin post i `docs/guide-facts-chatgpt.md`.
+
+### 9.1 Rättelser (beslut 9)
+
+1. **Study mode heter "Study"** och nås med @study (O51, O52, Johans skärm 2026-12-05), inte
+   "Study and learn" som i §5.1.
+2. **Reserverna i §5.1:** "ChatGPT agent" heter i dag ChatGPT Work (O57), och "connectors/appar"
+   är appar under Plugins (O59, O60).
+3. **Datumet i §3:** att nya GPTs inte kunnat skapas sedan omkring 2026-09-25 stämmer inte. Det
+   var ett planerat datum för Enterprise och ersattes av 2026-10-26 (O65). För privata konton
+   finns inget belagt datum (O63), så guiden anger inget.
+
+### 9.2 Besluten som binder runda 2
+
+1. **Del 2 har de här sex funktionerna:** Projects, bildgenerering (ChatGPT Images, med
+   Choosewise-rutan för Visual codes och Study codes), Study mode, Deep research, röst (ChatGPT
+   Voice) och minnet. Deep research får förbehållet att den inte finns i alla länder (O53).
+   Röstavsnittet skrivs om läget Live efter omläsningen den 11 december eller senare (O54).
+   Canvas tas inte med (O49). Omslagets tre ordpiller väljs ur de sex.
+2. **Nationella avtal i Del 1:** Estland, daterat och med att avtalet med OpenAI löper ut i
+   februari 2027 (O15), och Kazakstan (O17). Grekland nämns bara som exempel på en pilot (O16),
+   och Slovakien bara som exempel på ett statligt erbjudande med flera leverantörer, inte som ett
+   ChatGPT-avtal (O18). Indien, Jordanien, Italien, Trinidad och Tobago, Förenade Arabemiraten och
+   Singapore nämns inte (O19–O24).
+3. **ChatGPT for Teachers:** "free through June 2028", daterat, med OpenAIs hjälpartikel som
+   källa och aldrig juni 2027 (O10, O11). Det står att planen bara gäller i USA.
+4. **Träningens standardläge:** guiden skriver att delning för träning är påslagen som standard
+   på Free, Plus och Pro *enligt OpenAI*, med källan, och säger åt läsaren att kontrollera sitt
+   eget reglage (O30).
+5. **Priser:** planerna nämns utan belopp, med en hänvisning till prissidan (O02, O04).
+6. **Modellnamn:** guiden namnger inga modeller eller versionsnummer. Den talar om
+   resonemangsnivån och dess tre lägen, "Instant", "Medium" och "High", och låter läsaren se efter
+   på sitt eget konto (O68, O69).
+7. **"Study codes"** skrivs med gement c i både guiden och quick starten (O73).
+8. **Ingen bio.** Avslutningen har signaturen och licensen, som Copilot-, Apple- och
+   Gemini-guiden. Raden om bion under "Omslag och bio" i §6 gäller inte.
+
+### 9.3 Skärmens etiketter
+
+Johan läste av sitt Plus-konto 2026-12-05, på svenska (Q1–Q13) och på engelska (Q14, Q15).
+Guiden skriver knapparnas och menyernas namn så som Q14 läste av dem. Där dokumentationen säger
+något annat gäller skärmen. Två avläsningar binder texten:
+
+- **En tillfällig chatt kan använda minnet** ("This chat can reference memory, plugins, and custom
+  instructions, but it won’t appear in your history"), och det finns ingen kontroll för det i
+  chatten. Guiden skriver aldrig att en tillfällig chatt inte använder minnet. Den som inte vill
+  att den gör det hänvisas till "Enable memory" under Settings → Personalization (O34–O36).
+- **Vägarna** guiden ger är de som är avlästa:
+  - "Improve the model for everyone" och "Export data" under Settings → Data controls;
+  - "Delete account" och "Age" under Settings → Account;
+  - "Parental controls" under Settings;
+  - + → "Create image", "Deep research" och "Work in a project";
+  - @study.
+
+  Images och Projects nås också via de tre prickarna i ikonraden (O27–O29, O37, O39, O45, O46,
+  O48, O50, O51, O53).
