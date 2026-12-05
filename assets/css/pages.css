@@ -429,6 +429,15 @@
 /* En tabell får vara bredare än spalten — men då i sin EGEN scroll,
    aldrig genom att göra hela sidan scrollbar i sidled. */
 .post__body .data-table { overflow-x: auto; }
+/* En bred resultattabell (blogginlägget om AI-detektorer): vänsterställda
+   rubriker, tunna radlinjer och svaren på en rad. Den första tabellen får en
+   minsta bredd, så att den på smal skärm rullar i sidled i sin egen ruta
+   i stället för att pressa ihop beskrivningarna till smala staplar. */
+.post__body .data-table--wide table { border-collapse: collapse; font-size: var(--fs-small); margin-bottom: var(--space-5); }
+.post__body .data-table--wide table:first-of-type { min-width: 38rem; }
+.post__body .data-table--wide th,
+.post__body .data-table--wide td { text-align: left; vertical-align: top; padding: var(--space-2) var(--space-3) var(--space-2) 0; border-bottom: 1px solid var(--color-border); }
+.post__body .data-table--wide td:nth-child(n+3) { white-space: nowrap; }
 .post__footer { margin-top: var(--space-8); padding-top: var(--space-5); border-top: 1px solid var(--color-border); }
 
 /* ───── Presentationsteknik / Presentation Skills course pages ───── */

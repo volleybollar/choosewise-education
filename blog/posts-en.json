@@ -1,5 +1,14 @@
 [
   {
+    "slug": "same-text-three-verdicts",
+    "title": "Same text, three verdicts",
+    "date": "2026-12-02",
+    "reading_time": "9 min read",
+    "cover_image": "/blog/posts/assets/same-text-three-verdicts.webp",
+    "og_image": "/blog/posts/assets/same-text-three-verdicts-og.jpg",
+    "excerpt": "In 2016, three students handed in the same essay and got B, C and D. In 2026, the same AI-written essay got 100%, 100% and 15% in three free AI detectors. Part 1 of 2 on what a detector's percentage can and cannot tell a teacher."
+  },
+  {
     "slug": "a-lifetime-of-reading-in-an-afternoon",
     "title": "A lifetime of reading in an afternoon. What could that do for teaching?",
     "date": "2026-10-29",
