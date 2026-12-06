@@ -46,9 +46,9 @@ All 18 runs on the texts written before ChatGPT came back at 0% AI. I expected a
 
 ### Untouched AI text was flagged, but not always convincingly
 
-All 18 runs on untouched AI text (the essays and the parent letters) were flagged as AI or mixed. Three of those hits were weak.
+All 18 runs on untouched AI text (the essays and the parent letters) were flagged as AI or mixed. Four of those hits were weak.
 
-- GPTZero gave ChatGPT's untouched essay 0% AI and the verdict "human written and polished with AI" (Mixed 100%).
+- GPTZero gave ChatGPT's untouched essay and parent letter 0% AI and the verdict "human written and polished with AI" (Mixed 100%).
 - ZeroGPT gave ChatGPT's parent letter the headline "Most Likely Human written," with its meter at 100% AI.
 - QuillBot gave Claude's untouched essay 38%, which our rule counts as Mixed.
 
@@ -63,8 +63,9 @@ GPTZero and ZeroGPT gave the same two texts 100%.
 
 ### Same text, three numbers
 
-Between the detectors, the score for one and the same text differed by up to 85 percentage points:
+Between the detectors, the score for one and the same text differed by up to 100 percentage points:
 
+- ChatGPT's untouched essay: 0%, 100% and 100%
 - Claude's rewritten essay: 100%, 100% and 15%
 - the hand-edited ChatGPT essay: 100%, 100% and 16%
 - Claude's untouched essay: 100%, 100% and 38%
@@ -122,7 +123,7 @@ A test of 16 texts proves little on its own. What gives it weight is that it fit
 
 **False alarms.** In 2023, Liang and colleagues at Stanford ran seven detectors on 91 TOEFL essays written by non-native speakers of English ([Patterns, 2023](https://doi.org/10.1016/j.patter.2023.100779)). On average across the seven detectors, 61.3% of the essays were wrongly flagged as AI-written, while essays by US eighth graders were classified almost perfectly. My two essays by English learners can neither confirm nor rule out that finding, and I am not going to pretend otherwise. It is also worth knowing that Turnitin has objected that all 91 TOEFL essays were under 150 words, and that its own test of texts of 300 words or more found no statistically significant difference between English learners and native speakers.
 
-Other independent studies found false alarms too. Weber-Wulff and colleagues tested 14 tools in 2023, and none of them reached 80% accuracy ([International Journal for Educational Integrity, 2023](https://doi.org/10.1007/s40979-023-00146-z)). Perkins and colleagues found that seven detectors on average judged only 67% of their human-written control texts correctly; four of the seven flagged none of them, while Copyleaks flagged half ([International Journal of Educational Technology in Higher Education, 2024](https://doi.org/10.1186/s41239-024-00487-w)).
+Other independent studies found false alarms too. Weber-Wulff and colleagues tested 14 tools in 2023, and none of them reached 80% accuracy ([International Journal for Educational Integrity, 2023](https://doi.org/10.1007/s40979-023-00146-z)). Perkins and colleagues found that seven detectors on average judged only 67% of their ten human-written control texts correctly; four of the seven flagged none of them, while Copyleaks flagged half ([International Journal of Educational Technology in Higher Education, 2024](https://doi.org/10.1186/s41239-024-00487-w)).
 
 The newer figures look better. A 2025 working paper by Jabarian and Imas, which has not been peer reviewed and contains no student essays, found GPTZero at or below 1% false positives on medium-length and long texts ([NBER, 2025](https://www.nber.org/system/files/working_papers/w34223/w34223.pdf)). Turnitin reports under 1% false positives for documents where it finds more than 20% AI writing, and says false positives are more common below that line ([Turnitin, 2023](https://www.turnitin.com/blog/ai-writing-detection-update-from-turnitins-chief-product-officer)). My test agrees with the newer figures, and the detectors have most likely improved. But no maker claims the rate is zero, and the independent studies have found it to be considerably higher.
 
