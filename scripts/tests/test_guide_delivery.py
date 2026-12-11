@@ -331,19 +331,38 @@ GUIDE_DELIVERY = {
             "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf",
             "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf",
         ),
-        # Markören står i skelettet med avsikt och gör listan unik för
-        # guiden (test_each_guides_forbidden_list_is_its_own). Övriga
-        # strängar är inventeringens `borttaget`-rader (docs/guide-facts-
-        # chatgpt.md, vaktblocket), alla mätta på noll i BÅDA PDF:erna med
-        # den här filens egen `_flat`: June 2027, Study and learn,
-        # select agent mode, App Directory, September 25, 2026,
-        # February 11, 2027, build your own GPT, publish it to the GPT
-        # Store. De gör listan till en riktig vakt när markören är borta.
+        # Markören står först i listan med avsikt och gör den unik för
+        # guiden (test_each_guides_forbidden_list_is_its_own); den är borta
+        # ur de färdiga PDF:erna men kvar som ankare. Resten i tre grupper,
+        # alla mätta på noll i BÅDA PDF:erna med den här filens egen `_flat`:
+        #  1. Inventeringens `borttaget`-rader (docs/guide-facts-chatgpt.md,
+        #     vaktblocket): O11 June 2027, O52 Study and learn, O57 select
+        #     agent mode, O60 App Directory, O65 September 25, 2026 och
+        #     February 11, 2027, O66 build your own GPT, O67 publish it to
+        #     the GPT Store, och Johans beslut 2026-12-05: O02 `$` (inga
+        #     belopp), O68 GPT-6 och O69 GPT-5 (inga modellnamn), O32
+        #     Include your audio recordings, O73 Study Codes (gement c).
+        #  2. Rundans strykningar, de formuleringar skrivandet rättade efter
+        #     granskningen och som inte får komma tillbaka: Task 2 (sidan 8
+        #     Slovakien, sidan 9 reglagerutan), Task 4 (sidan 19 rubriken och
+        #     tillfällig chatt, sidan 22 högriskexemplet), Task 8-listan
+        #     (sidan 21 åldersraden).
+        #  3. Orden som medvetet INTE står här, för guiden använder dem
+        #     lagligt: `ChatGPT`, `GPT` (GPTs pensioneras, nämns i Del 2) och
+        #     `Study` (läget Study och "Study codes").
         "forbidden": (
             "CHATGPT-SKELETON",
             "June 2027", "Study and learn", "select agent mode",
             "App Directory", "September 25, 2026", "February 11, 2027",
             "build your own GPT", "publish it to the GPT Store",
+            "$", "GPT-6", "GPT-5", "Include your audio recordings",
+            "Study Codes",
+            "not the subject of a national agreement",
+            "None of them does the job of the others",
+            "Training: on until you turn it off",
+            "don't want kept at all",
+            "high-risk examples are about decisions on students",
+            "Each account shows its range",
         ),
         # Ingen svensk fil.
         "untouched": (),
@@ -373,12 +392,7 @@ NO_QUICK_START = ("ai-for-students",)
 # som RECAPTURED_THIS_ROUND i test_capture_guide_baseline.py och
 # XFAIL_UNTIL_RECOUNTED i test_guide_toc.py. Mängden är PER PDF, inte
 # per guide: (guide, identitet).
-XFAIL_UNTIL_RERENDERED: set = {
-    # ChatGPT-skelettet bär sin markör med avsikt tills runda 2 renderar en
-    # ren guide; då töms båda posterna.
-    ("chatgpt", "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf"),
-    ("chatgpt", "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf"),
-}
+XFAIL_UNTIL_RERENDERED: set = set()
 
 
 def delivery_for(guide: str) -> dict:
@@ -417,7 +431,6 @@ NO_PAGE_CLAIM: dict = {
     # Intelligence Guide comes with this quick start"), vaktat av
     # test_every_quick_starts_page_count_claim_matches_its_rendered_main_guide
     # ovan. Se historiken för skälet till att posten fanns.
-    "chatgpt": "Skelettet i runda 1 påstår inget sidantal. Runda 2 skriver påståendet (med literalen 'Guide', se _PAGE_CLAIM) och stryker posten.",
 }
 
 # Ett tomt läge här är ett GILTIGT, ÅTERKOMMANDE tillstånd, inte
@@ -569,6 +582,29 @@ def test_geminis_cover_and_closing_carry_the_rounds_date():
     assert "Johan Lindström, April 2026" not in flat
 
 
+# PDF:er i någon guides `untouched` som en gren renderar om MED FLIT, med
+# SHA-256 för den version som låg i bascommiten före grenen. Undantaget gäller
+# bara så länge bascommiten bär just den versionen, alltså bara på den grenen.
+# Efter merge bär bascommiten den nya filen, undantaget slutar gälla av sig
+# självt och den vanliga vakten håller igen; posten är då verkningslös och kan
+# strykas när som helst.
+# 2026-12-11: Johan bad att strecken i punktlistorna skulle rättas i alla
+# guider, också de svenska (PR #115).
+RERENDERED_ON_PURPOSE: dict = {
+    "_unpublished/assets/pdfs/guides/apple-intelligence-guide-sv.pdf":
+        "6506ec78539cd840deca19b7cad66eb801ee70c6d7487853e7d2d80765a56c78",
+    "_unpublished/assets/pdfs/guides/copilot-guide-sv.pdf":
+        "3d4ddcb403bd73017df77cd27b673c2b5a4df751b9c9cb3b737f313e7092448f",
+}
+
+
+def test_every_rerendered_on_purpose_entry_is_an_untouched_pdf():
+    """Ett undantag för en fil som ingen vakt läser är en felstavad sökväg."""
+    for rel in RERENDERED_ON_PURPOSE:
+        assert any(rel in cfg["untouched"] for cfg in GUIDE_DELIVERY.values()), \
+            f"{rel} står inte i någon guides `untouched` — fel sökväg?"
+
+
 def _untouched_cases():
     for guide, cfg in GUIDE_DELIVERY.items():
         for rel in cfg["untouched"]:
@@ -592,6 +628,8 @@ def test_the_untouched_pdfs_are_byte_identical_to_the_merge_base(guide, rel):
     committed = subprocess.run(
         ["git", "show", f"{_merge_base()}:{rel}"],
         capture_output=True, check=True, cwd=fp.ROOT).stdout
+    if RERENDERED_ON_PURPOSE.get(rel) == hashlib.sha256(committed).hexdigest():
+        pytest.skip(f"{rel} renderas om med flit på den här grenen (RERENDERED_ON_PURPOSE)")
     assert hashlib.sha256(committed).hexdigest() == \
            hashlib.sha256((fp.ROOT / rel).read_bytes()).hexdigest(), \
            f"{guide} {rel} är inte byte-identisk med bascommiten — spec §1"

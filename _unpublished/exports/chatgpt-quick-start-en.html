@@ -2,11 +2,11 @@
 <!--
   ChatGPT Quick Start: the two-page A4 companion to the ChatGPT for
   educators guide, in English only.
-  This is the ROUND 1 SKELETON: the layout is in place, but the text is
-  written in round 2.
-  CHATGPT-SKELETON marks every placeholder line. While the marker is in the
-  PDF, the delivery check (scripts/tests/test_guide_delivery.py) holds the
-  PDF back; the suite counts that as an expected failure until round 2.
+  It says nothing the full guide does not say. The six feature names on
+  page 1 are the guide's Part 2 headings, and the two Choosewise addresses
+  on page 2 are the ones in the guide's Images box. The suite checks both
+  (scripts/tests/test_chatgpt_quick_start.py), so change the guide and this
+  file together.
   Build the PDF with /usr/bin/python3 exports/build-chatgpt-quickstart-pdf.py,
   which writes _unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf.
   The footer is written in this file, at the bottom of each page. The suite
@@ -93,67 +93,78 @@
     gap: 10px;
     padding: 4px 0;
   }
+
+  /* ─── Choosewise line (page 2) ───
+     One sentence on Visual codes and Study codes, with both addresses,
+     between the watch-out box and the pointer to the guide. */
+  .codes-line {
+    font-size: 10.5px;
+    line-height: 1.5;
+    color: var(--color-text-soft);
+    margin-top: 10px;
+  }
+  .codes-line strong { color: var(--color-text); }
 </style>
 </head>
 <body>
 
 <!-- ═══════════════ PAGE 1 ═══════════════
-     The six Part 2 features, one sentence each. Replace every placeholder line; keep the footer as it is. -->
+     The six Part 2 features, one sentence each. The names are written exactly as the guide's Part 2 headings, and the suite checks them. Each sentence says only what the guide says on that feature's page; change the two together. Keep the footer as it is. -->
 <div class="page page--quickstart page1">
   <div class="masthead">
     <span class="eyebrow">CHATGPT QUICK START · FOR EDUCATORS</span>
     <span class="page-num">01 / 02</span>
   </div>
 
-  <h1>CHATGPT-SKELETON</h1>
-  <p class="subtitle">CHATGPT-SKELETON</p>
+  <h1>The six ChatGPT features that change the teaching week.</h1>
+  <p class="subtitle">None of them is a separate app; most start from the message box.</p>
 
-  <p class="lede">CHATGPT-SKELETON</p>
+  <p class="lede">Each of the six fits work you already do: planning a unit, making a visual, practicing a topic, reading up before you teach, rehearsing a conversation and keeping your context from chat to chat. All six are on the free plan, most of them in a limited form, and on a school account the workspace's settings decide some of them. Part 2 of the full guide shows, feature by feature, where what you type goes.</p>
 
   <div class="section">
-    <h2><span class="accent"></span>CHATGPT-SKELETON</h2>
+    <h2><span class="accent"></span>Six features, one message box</h2>
 
     <div class="feature-grid">
       <!-- 1 -->
       <div class="feature-mini">
         <span class="idx">1</span>
-        <span class="name">CHATGPT-SKELETON</span>
-        <p>CHATGPT-SKELETON</p>
+        <span class="name">Projects</span>
+        <p>Keeps the chats, files and instructions for one class, unit or recurring task together, so every new chat in it starts from the same context.</p>
       </div>
 
       <!-- 2 -->
       <div class="feature-mini">
         <span class="idx">2</span>
-        <span class="name">CHATGPT-SKELETON</span>
-        <p>CHATGPT-SKELETON</p>
+        <span class="name">Images</span>
+        <p>Creates new images and edits existing ones right in the chat: describe the diagram or poster you need, or upload a photo and describe the change.</p>
       </div>
 
       <!-- 3 -->
       <div class="feature-mini">
         <span class="idx">3</span>
-        <span class="name">CHATGPT-SKELETON</span>
-        <p>CHATGPT-SKELETON</p>
+        <span class="name">Study mode</span>
+        <p>Can ask questions, guide your thinking and check your understanding as you go, instead of only giving a final answer; type @study and choose Study to start it.</p>
       </div>
 
       <!-- 4 -->
       <div class="feature-mini">
         <span class="idx">4</span>
-        <span class="name">CHATGPT-SKELETON</span>
-        <p>CHATGPT-SKELETON</p>
+        <span class="name">Deep research</span>
+        <p>Takes on a question in several steps and pulls what it finds into a documented report, after showing you a research plan you can change; it is not available in every country.</p>
       </div>
 
       <!-- 5 -->
       <div class="feature-mini">
         <span class="idx">5</span>
-        <span class="name">CHATGPT-SKELETON</span>
-        <p>CHATGPT-SKELETON</p>
+        <span class="name">Voice</span>
+        <p>Lets you speak with ChatGPT and hear a spoken answer, for example to try out a dialogue in the language you teach before you use it in a lesson.</p>
       </div>
 
       <!-- 6 -->
       <div class="feature-mini">
         <span class="idx">6</span>
-        <span class="name">CHATGPT-SKELETON</span>
-        <p>CHATGPT-SKELETON</p>
+        <span class="name">Memory</span>
+        <p>Can remember relevant preferences and details from your chats, such as the grades you teach, and it keeps what you tell it, so nothing about a named student belongs there.</p>
       </div>
     </div>
   </div>
@@ -166,48 +177,53 @@
 </div>
 
 <!-- ═══════════════ PAGE 2 ═══════════════
-     Five tasks to try today, the watch-out box and the pointer to the guide. A page count in the pointer must use the word Guide, capital G. -->
+     Five tasks to try today, the watch-out box (which account, student data, the rules where you work), one line on Visual codes and Study codes with both addresses, the pointer to the guide and the license line.
+     The tasks use only the screen labels the guide prints. Write "Study codes" with a lowercase c.
+     The pointer names the guide's page count (25), directly before the guide's title, and the word Guide, capital G, follows it: the suite compares that number with the rendered guide. If the guide's length changes, change the number here too. Write any other number of pages in words.
+     Keep the footer as it is. -->
 <div class="page page--quickstart page2">
   <div class="masthead">
-    <span class="eyebrow">CHATGPT-SKELETON</span>
+    <span class="eyebrow">5 things to try in ChatGPT today</span>
     <span class="page-num">02 / 02</span>
   </div>
 
-  <h1>CHATGPT-SKELETON</h1>
-  <p class="subtitle">CHATGPT-SKELETON</p>
+  <h1>Try it: 5 practical tasks.</h1>
+  <p class="subtitle">One task at a time, on real work, with student details left out.</p>
 
   <div class="section">
     <div class="wins">
       <div class="win">
         <span class="idx">1</span>
-        <div class="text"><strong>CHATGPT-SKELETON</strong>CHATGPT-SKELETON</div>
+        <div class="text"><strong>Set up one project for a unit</strong>Create a project from Projects in the sidebar and give it the unit plan, the rubric and an instruction that sets the grade and reading level. Every chat you start in it, with + and Work in a project, begins from there.</div>
       </div>
       <div class="win">
         <span class="idx">2</span>
-        <div class="text"><strong>CHATGPT-SKELETON</strong>CHATGPT-SKELETON</div>
+        <div class="text"><strong>Make a diagram for a worksheet</strong>Select + and choose Create image. Describe the water cycle with the labels your class uses, and ask for clean lines that print well in black and white.</div>
       </div>
       <div class="win">
         <span class="idx">3</span>
-        <div class="text"><strong>CHATGPT-SKELETON</strong>CHATGPT-SKELETON</div>
+        <div class="text"><strong>Try your homework question in Study mode</strong>Type @study, choose Study, and work through the question the way a student would. You see which questions it asks before you set the task.</div>
       </div>
       <div class="win">
         <span class="idx">4</span>
-        <div class="text"><strong>CHATGPT-SKELETON</strong>CHATGPT-SKELETON</div>
+        <div class="text"><strong>Read up before a new unit</strong>Where it is available, select + and choose Deep research, and set the grade level and the sources you trust in the plan before it runs. Check what the report rests on before you lean on it.</div>
       </div>
       <div class="win">
         <span class="idx">5</span>
-        <div class="text"><strong>CHATGPT-SKELETON</strong>CHATGPT-SKELETON</div>
+        <div class="text"><strong>Check training and memory</strong>On your own account, open Settings → Data controls and decide on Improve the model for everyone: according to OpenAI, sharing for training is on by default on Free, Plus and Pro. Then open Settings → Personalization and select Manage at Memory summary to see what ChatGPT has learned about you.</div>
       </div>
     </div>
   </div>
 
   <div class="watchout">
-    <span class="label">● Watch out · CHATGPT-SKELETON</span>
-    <p>CHATGPT-SKELETON</p>
+    <span class="label">● Watch out · account, student data, local rules</span>
+    <p>Three checks before you type. <strong>Which account:</strong> open your profile menu and read the plan under your name. Free, Go, Plus or Pro means your own account, under OpenAI's terms for individuals; a workspace your school, district or a national program runs comes under its agreement. The same sign-in can lead to a personal space and a school one, so look before schoolwork. <strong>Student data:</strong> take out what identifies a student, on every account, every time, from names and grades to notes on behavior, support plans, health and family circumstances. <strong>The rules where you work:</strong> your school's agreement, the data-protection law that applies to you and your school's own rules on AI decide what this quick start can't, including whether students may use ChatGPT at school.</p>
   </div>
 
+  <p class="codes-line"><strong>Visual codes</strong> and <strong>Study codes</strong> from Choosewise are image codes to use with Images: Visual codes turn one uploaded photo into a teaching visual with a single word (choosewise.education/visual-codes/), and Study codes, not to be confused with Study mode, turn a code and a topic into a study poster or a worksheet in any chatbot that generates images (choosewise.education/visual-codes/study/).</p>
+
   <div class="closing">
-    <div class="msg">CHATGPT-SKELETON pointer to the guide</div>
+    <div class="msg">Want depth? The full 25-page <em>ChatGPT Guide</em> ships alongside this quick start in the community.</div>
   </div>
 
   <div class="license-line">

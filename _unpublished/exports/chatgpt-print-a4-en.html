@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <!--
   ChatGPT for educators: the A4 print guide, in English only.
-  This is the ROUND 1 SKELETON: cover, contents, part openers, FAQ heading
-  and closing page are in place, but the body text is written in round 2.
-  CHATGPT-SKELETON marks every placeholder line. While the marker is in the
-  PDF, the delivery check (scripts/tests/test_guide_delivery.py) holds the
-  PDF back; the suite counts that as an expected failure until round 2.
+  Every fact in it has an entry in the fact inventory
+  (docs/guide-facts-chatgpt.md), and the comment above each page says what
+  the page does and what may change on it. The quick start condenses it
+  into two pages; the suite checks that both name the same six features and
+  the same two Choosewise addresses (scripts/tests/test_chatgpt_quick_start.py).
   Build the PDF with /usr/bin/python3 exports/build-chatgpt-pdf.py, which
   writes _unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf.
   The running footer (title and page number) is drawn by that script, not
@@ -14,6 +14,9 @@
   The suite also checks every page number in the contents list against
   the rendered PDF (scripts/tests/test_guide_toc.py).
   Shared styles live in exports/_guide-print.css. Each page is one div.
+  Never type a greater-than sign inside an HTML comment; write → instead.
+  The suite reads a comment only up to its first greater-than sign, so the
+  rest of that comment would be checked as if it were text on the page.
 -->
 <html lang="en">
 <head>
@@ -337,13 +340,17 @@
     font-size: 10pt;
     line-height: 1.5;
   }
+  /* The short dash in front of each list item. Its height is 1.5pt, which is
+     exactly 2 pixels: the browser rounds thin shapes to whole pixels when it
+     draws the PDF, so a height like 1.4pt came out 1 or 2 pixels depending on
+     where the line fell on the page, and some dashes looked thinner. */
   ul.example-list li::before {
     content: "";
     position: absolute;
     left: 0;
     top: 7pt;
     width: 6pt;
-    height: 1.4pt;
+    height: 1.5pt;
     background: var(--color-highlight);
   }
 
@@ -531,6 +538,44 @@
     margin-bottom: 8pt;
   }
 
+  /* ─── Overview table (last page of Part 2) ───
+     Three columns: the feature, your own account, a school account.
+     Copied in shape from the Copilot guide's SKU table, in this guide's
+     colors. A row never splits across two pages. */
+  table.overview-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 10pt 0 12pt;
+    font-size: 9pt;
+  }
+  table.overview-table thead tr {
+    border-bottom: 1.2pt solid var(--color-accent);
+  }
+  table.overview-table th {
+    text-align: left;
+    padding: 6pt 7pt 5pt;
+    font-weight: 500;
+    font-size: 8pt;
+    letter-spacing: 1.4pt;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+  table.overview-table td {
+    padding: 7pt;
+    border-bottom: 0.4pt solid var(--color-border);
+    vertical-align: top;
+    line-height: 1.4;
+    color: var(--color-text-soft);
+  }
+  table.overview-table td.overview-table__feature {
+    width: 20%;
+    font-family: var(--font-display);
+    font-weight: 500;
+    font-size: 10pt;
+    color: var(--color-accent);
+  }
+  table.overview-table tr { page-break-inside: avoid; }
+
   /* ─── Orphan / widow control ─── */
   p, li { orphans: 3; widows: 3; }
   h1, h2, h3, h4 { page-break-after: avoid; break-after: avoid; }
@@ -552,19 +597,19 @@
 
 <!-- ══════════════════════════════════════════════════
      PAGE 1 — COVER
-     The front page. Change the lede, the three word pills (chosen from the six Part 2 features) and the month; the title stays.
+     The front page. Change the lede, the three word pills (chosen from the six Part 2 features) and the month; the title stays. The month is the month of the final rendering and must match the signature on the closing page.
      ══════════════════════════════════════════════════ -->
 <div class="page cover">
   <div>
     <span class="eyebrow">AI in Education · Practical Guide</span>
     <h1>ChatGPT</h1>
     <p class="cover__subtitle">for educators</p>
-    <p class="cover__lede">CHATGPT-SKELETON cover lede</p>
+    <p class="cover__lede">A practical guide for teachers and principals: which ChatGPT you are using, six features that change the teaching week, and what happens to what you type.</p>
 
     <div class="cover__mark">
-      <span class="cover__mark-chip">CHATGPT-SKELETON</span>
-      <span class="cover__mark-chip">CHATGPT-SKELETON</span>
-      <span class="cover__mark-chip">CHATGPT-SKELETON</span>
+      <span class="cover__mark-chip">Projects</span>
+      <span class="cover__mark-chip">Images</span>
+      <span class="cover__mark-chip">Study mode</span>
     </div>
   </div>
 
@@ -589,26 +634,26 @@
     </li>
     <li>
       <span class="toc__title">Part 2 · Work smarter</span>
-      <span class="toc__page">4</span>
+      <span class="toc__page">10</span>
     </li>
     <li>
       <span class="toc__title">Part 3 · Data and the rules</span>
-      <span class="toc__page">5</span>
+      <span class="toc__page">18</span>
     </li>
     <li>
       <span class="toc__title">FAQ</span>
-      <span class="toc__page">6</span>
+      <span class="toc__page">24</span>
     </li>
     <li>
       <span class="toc__title">About this guide</span>
-      <span class="toc__page">7</span>
+      <span class="toc__page">25</span>
     </li>
   </ul>
 </div>
 
 <!-- ══════════════════════════════════════════════════
      PAGE 3 — PART 1 OPENER
-     Opens Part 1, accounts and settings. Replace the lede line; the part's own pages go right after this one.
+     Opens Part 1: the three routes to an account, and why the route matters before the first chat. The lede and the short text under the photo set up pages 4 to 9; change them together with those pages.
      ══════════════════════════════════════════════════ -->
 <div class="page">
   <header class="part-opener">
@@ -616,17 +661,198 @@
     <div>
       <p class="part-opener__eyebrow">Part 1</p>
       <h2 class="part-opener__title">Get started</h2>
-      <p class="part-opener__lede">CHATGPT-SKELETON part one begins here</p>
+      <p class="part-opener__lede">There are three routes to a ChatGPT account: your own, your school's, or a national agreement. Which one you are on decides what happens to what you type, so start there.</p>
     </div>
   </header>
 
-  <!-- Placeholder image; the real photo replaces it with the same file name and size (1600 x 893 px). -->
+  <!-- Part 1 photo: an adult's hands opening a laptop at a kitchen table in early-morning light. AI-generated (Nano Banana 2 via Tein, December 2026), approved 2026-12-05. The band crop shows only its middle strip. -->
   <img src="../assets/images/guides/chatgpt/part-1-opener.webp" class="part-opener-image" alt="">
+
+  <h3>Same window, three different accounts</h3>
+  <p>Once you are signed in, every ChatGPT account looks much the same: a chat box, a sidebar, a profile menu. What sits behind it does not. A teacher reaches ChatGPT by one of three routes: an account you sign up for yourself, a workspace your school or district gives you, or access through an agreement between your country and OpenAI. The three handle what you write differently, and the difference starts to matter the first time you type anything about a student.</p>
+  <p>For the third route, OpenAI launched a program for national education systems in January 2026, Education for Countries, and it has added countries since. A single account can also hold more than one workspace, so the same sign-in may lead to a personal space and a school one.</p>
+  <p>This part takes the routes in turn: how to see which one you are on, what each kind of account does with your conversations, and the three settings worth checking before you start.</p>
 </div>
 
 <!-- ══════════════════════════════════════════════════
-     PAGE 4 — PART 2 OPENER
-     Opens Part 2, the six features. Replace the lede line; the feature pages go right after this one.
+     PAGE 4 — WHICH CHATGPT ARE YOU USING
+     The three routes to an account and how a reader sees which one they are on: the plan under the name in the profile menu, and the Plan row under Settings → Account. Screen labels are written exactly as they appear in the English interface; change one only when the fact inventory changes.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 1 · Which ChatGPT</span>
+  <h3 style="margin-top: 0;">Which ChatGPT are you using?</h3>
+  <p>Three routes lead to a ChatGPT account, and each comes with its own terms, even when the screen looks identical.</p>
+
+  <ul class="example-list">
+    <li><strong>Your own account.</strong> You signed up yourself and are on Free, Go, Plus or Pro. OpenAI's terms for individuals apply, and the settings are yours to change.</li>
+    <li><strong>Through your school or district.</strong> Your school pays for a workspace on Edu, Business or Enterprise and gives you access to it. In the United States, ChatGPT for Teachers is the version made for K–12 staff. The school's agreement with OpenAI applies, and an administrator controls the workspace.</li>
+    <li><strong>Through a national agreement.</strong> Your country's education authorities have an agreement with OpenAI, and teachers get access through a national program. The program sets the terms.</li>
+  </ul>
+
+  <h4>How to see which one you are on</h4>
+  <ol class="steps">
+    <li>Open your profile menu. The top line shows your name with the plan under it, for example <strong>Plus</strong>.</li>
+    <li>For the full picture, open <strong>Settings <span style="font-weight: 400;">→</span> Account</strong>. The row <strong>Plan</strong> reads "The plan for your current workspace" and names it.</li>
+    <li>If the plan is Free, Go, Plus or Pro, you are on your own account. If you are working in a workspace that your school, your district or a national program runs, you are on the second or third route, and its agreement applies.</li>
+  </ol>
+
+  <h4>One sign-in, more than one workspace</h4>
+  <p>OpenAI's guidance for ChatGPT for Teachers describes how this works. A Personal workspace and a school or district workspace can sit on the same account, each with its own conversations, content and settings, and you switch between them in the profile menu. Two habits follow. Check which workspace you are in before you start schoolwork, as OpenAI itself advises. And don't go by the email address: OpenAI notes that a workspace labeled Personal may be part of an account you created with your district email address.</p>
+
+  <div class="processing-callout">
+    <p class="processing-callout__title">The rule of thumb</p>
+    <p>It's the workspace, not the address. A school email does not make an account a school account; the workspace you are in decides whose terms apply to what you write.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 5 — ROUTE 1: YOUR OWN ACCOUNT
+     The four personal plans, what each gives, ads, and the training default as OpenAI states it. No prices: the page points to the pricing page instead. Change a plan's line when OpenAI changes the plan and the fact inventory has the new wording.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 1 · Route 1: your own account</span>
+  <h3 style="margin-top: 0;">Your own account: Free, Go, Plus and Pro</h3>
+  <p>If you signed up yourself, you are on one of four personal plans. They differ in how much you can do and whether you see ads.</p>
+
+  <ul class="example-list">
+    <li><strong>Free.</strong> Open to anyone in the countries where ChatGPT is supported. Unlimited text chats, with limits on uploads, image creation, voice chats, deep research and memory.</li>
+    <li><strong>Go.</strong> Available everywhere ChatGPT is. More of what Free gives: more messages with tools, more uploads, more image creation, more voice chats and longer memory.</li>
+    <li><strong>Plus.</strong> Adds advanced reasoning, expanded deep research, expanded memory and context, and scheduled tasks.</li>
+    <li><strong>Pro.</strong> The top plan, offered in three usage tiers. For most teaching work it is more than you need.</li>
+  </ul>
+
+  <p>Go, Plus and Pro are billed monthly; OpenAI offers no annual billing on them. Prices can vary by country and OpenAI may adjust them, so this guide gives none. The current price for your country is on <strong>chatgpt.com/pricing</strong>.</p>
+
+  <h4>Ads on Free and Go</h4>
+  <p>Free and Go can show ads. OpenAI is testing ads with eligible Go users in select regions, so whether you see any depends on where you are. Free and Go users get advertising controls in their account settings for what data is used to personalize the ads. Plus and Pro are ad-free.</p>
+
+  <div class="processing-callout">
+    <p class="processing-callout__title">Where your data goes · Your own account</p>
+    <p>According to OpenAI, on personal accounts with Free, Plus or Pro, sharing your conversations for training is <strong>on by default</strong>. OpenAI's help article gives no default for Go; its pricing page lists training as "Opt-out available" on all four personal plans. On every plan you can turn it off and keep your chat history. Don't assume either way: check your own switch, <strong>Improve the model for everyone</strong>. The last page of this part shows where it is.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 6 — ROUTE 2: THROUGH YOUR SCHOOL OR DISTRICT
+     Edu, Business and Enterprise: no training by default, the administrator sets retention, and in Business the administrator can read the chats. Change a line here only when the fact inventory changes; the wording on admin access differs between Business and Edu/Enterprise on purpose.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 1 · Route 2: through your school</span>
+  <h3 style="margin-top: 0;">Through your school or district: Edu, Business and Enterprise</h3>
+  <p>A school account is a workspace your school or district pays for and runs. Your conversations sit in that workspace, under the school's agreement with OpenAI, and an administrator controls it. One of three plans sits behind it.</p>
+
+  <ul class="example-list">
+    <li><strong>Edu.</strong> OpenAI's plan for education. OpenAI markets it to universities, and in some countries national agreements bring it to schools. No published price.</li>
+    <li><strong>Business.</strong> OpenAI's workspace plan for organizations, formerly called Team, sold per user. The price can vary by country.</li>
+    <li><strong>Enterprise.</strong> For larger deployments, sold through OpenAI's sales team on annual plans. No published price.</li>
+  </ul>
+
+  <h4>What a school account changes</h4>
+  <ul class="example-list">
+    <li><strong>Training.</strong> On all three plans, OpenAI does not train on the workspace's data by default. The exception is data you choose to share with OpenAI, for example through feedback.</li>
+    <li><strong>Who can read your chats.</strong> In Business, workspace admins can view, access, export and delete members' conversations. In Edu and Enterprise, admins can access an audit log of conversations through the Enterprise Compliance API.</li>
+    <li><strong>How long it is kept.</strong> Your workspace admins decide how long data is retained. In Edu and Enterprise, deleted conversations are removed from OpenAI's systems within 30 days, unless OpenAI is legally required to keep them.</li>
+    <li><strong>Who owns it.</strong> Your organization owns what goes in and what comes out, where the law allows.</li>
+    <li><strong>What you can't do yourself.</strong> You can't delete the account yourself on any of the three. On Business and Enterprise, data export goes through the workspace owner; on Edu, export is available only if an administrator has turned it on.</li>
+  </ul>
+
+  <div class="processing-callout">
+    <p class="processing-callout__title">Where your data goes · A school account</p>
+    <p>Out of OpenAI's training by default, and within your school's reach. In Edu, OpenAI processes data under its Student Data Privacy Agreement, under which student data remains the school's property and is not sold. Ask your school two things: which plan it has, and what its administrators can see.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 7 — CHATGPT FOR TEACHERS
+     The U.S. plan for verified K–12 staff: who qualifies, the dated free period with OpenAI's help article as the source, that it is not for students, and the route outside the U.S. Keep the free-period sentence dated; re-read the help article before changing it.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 1 · Route 2: ChatGPT for Teachers</span>
+  <h3 style="margin-top: 0;">ChatGPT for Teachers, a plan for U.S. schools</h3>
+  <p>ChatGPT for Teachers is OpenAI's workspace for K–12 staff in the United States. It belongs on the second route: you join a workspace for your district, not a personal plan.</p>
+
+  <h4>Who can get it</h4>
+  <ul class="example-list">
+    <li><strong>Staff at a U.S. K–12 school or district.</strong> You're eligible if you work for an accredited U.S. K–12 school or district and are a teacher, staff member, school leader or district administrator. Each workspace is limited to verified educators within the same district.</li>
+    <li><strong>Verified by a third party.</strong> SheerID confirms your educator status through authoritative sources, a secure sign-in with your institution and, if needed, a manual review of documents you upload.</li>
+    <li><strong>Not for students.</strong> OpenAI says it plainly: "The plan is not for students."</li>
+  </ul>
+
+  <h4>What it costs, and until when</h4>
+  <p>As of December 2026, OpenAI's help article for the plan says ChatGPT for Teachers is free through June 2028 for verified U.S. K–12 educators. After the free period, OpenAI says it may introduce or adjust pricing, with advance notice. Check the date again before you build a year's planning on it.</p>
+
+  <div class="processing-callout">
+    <p class="processing-callout__title">Where your data goes · ChatGPT for Teachers</p>
+    <p>What you share is not used to train OpenAI's models by default. OpenAI describes the protections as "FERPA-aligned", with a student data privacy agreement, and says the workspace is built to help schools meet FERPA requirements. Automated systems may classify content for safety and quality. Authorized OpenAI employees can access stored conversations for engineering support, abuse investigations and legal compliance, and contractors bound by confidentiality can access them only to review for abuse and misuse. Each member controls whether their conversations are retained, and deleted conversations are removed within 30 days unless OpenAI is legally required to keep them.</p>
+  </div>
+
+  <h4>Outside the United States</h4>
+  <p>The plan is open only to staff at U.S. K–12 schools and districts. Elsewhere, the route to a school account runs through your school or district, on Edu, Business or Enterprise, or through a national agreement, which the next page covers.</p>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 8 — ROUTE 3: A NATIONAL AGREEMENT
+     National agreements, written as dated examples so the page stays true when a country is added: Estonia and Kazakhstan, Greece as a pilot and Slovakia as a multi-provider offer. A reader who does not find their country gets the question to ask their school. Add a country only when the fact inventory has a post for it.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 1 · Route 3: a national agreement</span>
+  <h3 style="margin-top: 0;">Through a national agreement</h3>
+  <p>In some countries, the account comes through the state: an education ministry reaches an agreement, and teachers get access through a national program. OpenAI runs its own program for this, Education for Countries, and adds countries over time. Programs start, change and end, so read what follows as examples as of December 2026, not as a list of where agreements exist.</p>
+
+  <h4>Estonia</h4>
+  <p>Estonia's national program, AI Leap, gave all high school teachers a paid version of ChatGPT or Gemini from August 2025, and students in grades 10 and 11 a learning app built on ChatGPT from January 2026. In its second year, 2026/27, the program covers all upper secondary grades, vocational schools and teachers of grades 5–9. Conversations are not used to train language models, are not visible to school staff, and are stored on servers in the European Union. The program's agreement with OpenAI expires in February 2027, and a procurement for the next provider is under way, with service planned from March 1, 2027. If the provider changes, conversation history, skills, plugins and other settings will not transfer automatically.</p>
+
+  <h4>Kazakhstan</h4>
+  <p>Kazakhstan's education ministry provides ChatGPT Edu licenses free of charge. The basis is a memorandum signed in November 2025 for at least 165,000 licenses a year over three years, among them 100,000 for educators in preschool, school, and technical and vocational education, and 62,800 for teaching and administrative staff in higher education. Educational institutions work in a dedicated, protected workspace that complies with Kazakhstan's laws on information security and personal data.</p>
+
+  <h4>Two other shapes</h4>
+  <p>Not every national arrangement gives every teacher an account. <strong>Greece</strong> is an example of a pilot: ChatGPT Edu in 20 high schools, starting with teachers; teachers outside the pilot are not covered. <strong>Slovakia</strong> is an example of a government offer with several providers: since October 2026, a principal can request up to three tools for each staff member, ChatGPT, Mistral and, subject to availability, Gemini or Copilot, free for 12 months from activation. ChatGPT is one option in that offer; it is not a ChatGPT agreement for school teachers.</p>
+
+  <div class="sidenote">
+    <p class="sidenote__title">Don't see your country?</p>
+    <p>Ask your school or district one question: <em>"Do we, or does our education authority, have an agreement that gives teachers ChatGPT, and if so, which plan is it, who administers it, and what happens to our conversations when the agreement ends?"</em> The answer tells you which route you are on, and which of the pages before this one applies to you.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 9 — THE SETTINGS TO CHANGE FIRST
+     Three settings with their click paths: Improve the model for everyone, Enable memory and Temporary chat. The quoted sentence about the temporary chat is copied word for word from the screen; never write that a temporary chat leaves memory alone. Change a path or label only when the fact inventory has the new screen reading.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 1 · First settings</span>
+  <h3 style="margin-top: 0;">Three settings to check before you start</h3>
+  <p>Whichever route you are on, three settings decide most of what happens to what you write. Check them once, on the first day. The paths below are from a personal account on the web; on a school account, workspace controls may decide some of them for you.</p>
+
+  <h4>1. Training: Improve the model for everyone</h4>
+  <ol class="steps">
+    <li>Open your profile menu and select <strong>Settings</strong>, then <strong>Data controls</strong>.</li>
+    <li>Turn off <strong>Improve the model for everyone</strong> ("Control whether your chats are used for model training").</li>
+  </ol>
+  <p>Turning it off does not delete or hide your saved chats, and it applies to your account on the web and on mobile. From then on, new conversations are not used to train OpenAI's models, with one exception: rating an answer (Part 3).</p>
+
+  <h4>2. Memory: Enable memory</h4>
+  <ol class="steps">
+    <li>Open <strong>Settings <span style="font-weight: 400;">→</span> Personalization</strong>. Personalization is also in the profile menu.</li>
+    <li>Decide on <strong>Enable memory</strong>. Its own description ends: "Memory may include sensitive info you provide."</li>
+  </ol>
+  <p>Memory lets ChatGPT personalize your experience based on your chats, files and connected apps. It is a separate setting from training: switching training off does not switch memory off, and turning memory off does not delete your past chats. If your work with ChatGPT touches students at all, you are better off with it off.</p>
+
+  <h4>3. Temporary chat</h4>
+  <ol class="steps">
+    <li>Open a new chat and select the icon at the top right whose tooltip reads <strong>Temporary chat</strong>.</li>
+    <li>Read the line the chat shows: "This chat can reference memory, plugins, and custom instructions, but it won’t appear in your history".</li>
+  </ol>
+  <p>Use it for anything you don't want in your history. According to OpenAI, a temporary chat is not used to train its models while it stays temporary and does not create or update memories, though OpenAI may keep a copy for up to 30 days for safety purposes. Save it, and it becomes a regular chat. Note what the screen says: it can still read your memory, and there is no control for that inside the chat. To keep memory out of temporary chats, turn off Enable memory.</p>
+
+  <div class="processing-callout">
+    <p class="processing-callout__title">Three switches, not one</p>
+    <p>Training, memory and history are separate. Improve the model for everyone covers training, Enable memory covers memory, and a temporary chat keeps one conversation out of your history. Switching one off leaves the others as they are, and a temporary chat covers only the conversation you start in it.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 10 — PART 2 OPENER
+     Opens Part 2: the six features, what a school account changes about them, and where each one starts. The lede and the text under the photo set up pages 11 to 17. If a feature is swapped for another, change this page, the feature's own page and the overview on page 17 together.
      ══════════════════════════════════════════════════ -->
 <div class="page">
   <header class="part-opener">
@@ -634,17 +860,297 @@
     <div>
       <p class="part-opener__eyebrow">Part 2</p>
       <h2 class="part-opener__title">Work smarter</h2>
-      <p class="part-opener__lede">CHATGPT-SKELETON part two begins here</p>
+      <p class="part-opener__lede">Six features that change the teaching week, with classroom examples and a plain note on where what you type goes in each one.</p>
     </div>
   </header>
 
-  <!-- Placeholder image; the real photo replaces it with the same file name and size (1600 x 893 px). -->
+  <!-- Part 2 photo: an empty classroom after the last lesson, a tied stack of exercise books and a mug on the teacher's desk. AI-generated (Nano Banana 2 via Tein, December 2026), approved 2026-12-05. The band crop shows only its middle strip. -->
   <img src="../assets/images/guides/chatgpt/part-2-opener.webp" class="part-opener-image" alt="">
+
+  <h3>Six features, one message box</h3>
+  <p>Part 1 was about the account. This part is about the work: six features that change how a teacher plans, prepares and practices. Projects, Images, Study mode, Deep research, Voice and Memory are all on the free plan, most of them in a limited form.</p>
+  <p>On a school account, the workspace has a say. In Edu and Enterprise, workspace permissions decide whether you can create images, and administrators control access to deep research. Voice depends on the workspace's settings, and in some Edu and K–12 workspaces an administrator can require Study mode for your role.</p>
+
+  <h4>Where to find them</h4>
+  <p>None of the six is a separate app. Most start from the message box: select <strong>+</strong>, and the menu has <strong>Create image</strong>, <strong>Deep research</strong> and <strong>Work in a project</strong>. Type <strong>@study</strong> at the start of a message and choose <strong>Study</strong> to start Study mode. According to OpenAI's help article, Voice starts from the message box as well. Memory is a setting, under <strong>Settings <span style="font-weight: 400;">→</span> Personalization</strong>. The narrow row of icons at the far left of the window holds more under its three dots, Projects and Images among them.</p>
+  <p>Each page that follows has the same four parts: what the feature does, examples from teaching, a box on where what you type goes, and the steps to start. The labels are the ones the English interface shows on a personal account on the web, except where a step names OpenAI's help article as its source. The last page of this part sets the six side by side.</p>
 </div>
 
 <!-- ══════════════════════════════════════════════════
-     PAGE 5 — PART 3 OPENER
-     Opens Part 3, data, students and the rules. Replace the lede line; the part's own pages go right after this one.
+     PAGE 11 — PROJECTS
+     Feature 1. What a project does, classroom examples, the file limits per plan, where project data goes, how to start, and the box on custom GPTs. The box is written as dated history (what OpenAI scheduled, and what it points to instead); never turn it into steps for building or publishing a GPT. Re-read the inventory's custom GPT entries before changing the box.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 2 · Projects</span>
+
+  <article class="feature-card" style="margin-top: 0;">
+    <h3>1. Projects</h3>
+    <p class="feature-card__what">A project keeps related chats, files and instructions together, so every new chat in it starts from the same context. For a teacher, that means one place per class, unit or recurring task, instead of explaining the setup again in every chat.</p>
+
+    <h4>Classroom examples</h4>
+    <ul class="example-list">
+      <li><strong>One project per unit:</strong> the unit plan, the rubric and the reading list in one place, with an instruction that sets the grade and the reading level. Every chat in the project starts from there.</li>
+      <li><strong>Study material from class material:</strong> OpenAI's own example for schools is "Add class materials and ask ChatGPT to create a study guide or practice questions."</li>
+      <li><strong>Parent letters in one voice:</strong> your school's templates and the tone you want, so each new letter starts from the same place. Leave students' names out.</li>
+      <li><strong>Planning with colleagues:</strong> ChatGPT for Teachers includes shared projects for working with colleagues.</li>
+    </ul>
+    <p>Project instructions apply only inside that project and override your global custom instructions. A project holds up to 5 files on Free, 25 on Go and Plus, and 40 on Edu, Pro, Business and Enterprise. One limit to know: Study mode does not work in project chats.</p>
+
+    <div class="processing-callout">
+      <p class="processing-callout__title">Where your data goes · Projects</p>
+      <p>On Free, Plus and Pro, OpenAI may use information accessed from your projects to train its models if Improve the model for everyone is on. A shared project on a personal account is used only if the owner and every contributor have the switch on. By default, OpenAI does not train on content from Business, Enterprise or Edu workspaces.</p>
+    </div>
+
+    <h4>How to start</h4>
+    <ol class="steps">
+      <li>To create a project, hover over <strong>Projects</strong> in the sidebar and select the plus icon, as OpenAI's help article describes. The heading reads "No projects" until you have one.</li>
+      <li>Give the project the files and instructions every chat in it should start from.</li>
+      <li>To work in it later, select <strong>+</strong> in the message box and choose <strong>Work in a project</strong> ("Start a chat in a project").</li>
+    </ol>
+  </article>
+
+  <div class="sidenote">
+    <p class="sidenote__title">If you used custom GPTs</p>
+    <p>As of December 2026: OpenAI scheduled custom GPTs to retire across all ChatGPT plans on December 11, 2026, with a later date for some workspaces. From the retirement date, OpenAI says, custom GPTs and their pages can no longer be opened, while your past conversations with them stay in your history. Personal accounts on Free, Go, Plus and Pro can no longer create new ones. What OpenAI points to instead is plugins, which can combine reusable instructions with connected apps, and for ongoing work like writing, research or planning, it says a project can be a good fit. If you only used other people's GPTs, you don't need to migrate anything.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 12 — IMAGES
+     Feature 2. What ChatGPT Images does, classroom examples, where uploaded and created images go, how to start, and the Choosewise box. The box names both Visual codes and Study codes (both are image codes; Study codes is not Study mode) and prints both addresses as plain text. Write "Study codes" with a lowercase c.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 2 · Images</span>
+
+  <article class="feature-card" style="margin-top: 0;">
+    <h3>2. Images</h3>
+    <p class="feature-card__what">ChatGPT Images creates new images and edits existing ones, right in the chat. Describe what you need, or upload a photo and describe the change you want.</p>
+
+    <h4>Classroom examples</h4>
+    <ul class="example-list">
+      <li><strong>A diagram for a worksheet:</strong> describe the water cycle with the labels your class uses, and ask for clean lines that print well in black and white.</li>
+      <li><strong>A photo turned into a teaching visual:</strong> photograph a plant or an object on your desk and ask for a labeled cross-section.</li>
+      <li><strong>A review poster:</strong> one topic and the five things to remember about it, as a single image for the classroom wall.</li>
+      <li><strong>Illustrations for a story or a slide:</strong> a scene for a writing prompt, kept in the same style across a set.</li>
+    </ul>
+    <p>Every plan includes image creation in the countries and territories OpenAI supports. How many images you can make depends on the plan, and Free is limited. In Edu and Enterprise workspaces, access depends on your workspace permissions.</p>
+
+    <div class="processing-callout">
+      <p class="processing-callout__title">Where your data goes · Images</p>
+      <p>OpenAI's privacy policy counts the images you upload as content, alongside your prompts and files, so on a personal account the training switch covers them like everything else you type. Deleting a chat also removes the images you made in it from Images, but not a copy you saved in Library or Space. Leave students' faces out of the photos you upload.</p>
+    </div>
+
+    <h4>How to start</h4>
+    <ol class="steps">
+      <li>Select <strong>+</strong> in the message box and choose <strong>Create image</strong> ("Visualize anything"). Or open <strong>Images</strong> from the three dots in the row of icons at the far left.</li>
+      <li>Describe the image you want, or upload a photo and describe the change.</li>
+    </ol>
+  </article>
+
+  <div class="sidenote">
+    <p class="sidenote__title">Two sets of image codes from Choosewise</p>
+    <p><strong>Visual codes</strong> · choosewise.education/visual-codes/<br>Fifty one-word codes for ChatGPT with clear classroom value. Upload one photo, type one word such as /cutaway, and ChatGPT turns it into a teaching visual: a cutaway, an anatomy diagram, a blueprint. Each code is shown with a before-and-after slider.</p>
+    <p><strong>Study codes</strong> · choosewise.education/visual-codes/study/<br>Image codes as well, not to be confused with Study mode on the next page. Type a code and a topic into a chatbot, end with "Make it an image", and you get a study poster or a worksheet. They work in any chatbot that generates images, such as ChatGPT or Gemini. Twenty-seven codes tested on three subjects, with the ones that make students practice first.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 13 — STUDY MODE
+     Feature 3. The screen calls it "Study" and it starts with @study; never use the old label from 2025. Classroom examples, where the data goes, and how to start. Change the steps only when the fact inventory has a new screen reading.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 2 · Study mode</span>
+
+  <article class="feature-card" style="margin-top: 0;">
+    <h3>3. Study mode</h3>
+    <p class="feature-card__what">Study mode is ChatGPT built for learning, not just for answers. Instead of only giving a final answer, it can ask questions, guide your thinking, explain ideas step by step and check your understanding as you go.</p>
+
+    <h4>Classroom examples</h4>
+    <ul class="example-list">
+      <li><strong>Try your own task first:</strong> run a homework question through Study mode the way a student would, and see which questions it asks before you set the task.</li>
+      <li><strong>Practice on demand:</strong> ask it to quiz you one question at a time, write practice questions or help you review with flashcards, the three ways OpenAI's article suggests for practicing a topic.</li>
+      <li><strong>Show the difference in class:</strong> put a direct answer next to a Study mode session on the board, and let the class discuss which one made them think.</li>
+      <li><strong>Settle the rules first:</strong> OpenAI's article tells users to follow their school's AI-use policies for graded work. That puts the question back with you: decide what Study mode may be used for before students reach for it.</li>
+    </ul>
+    <p>Study mode is on every plan, on the web, iOS and Android, in a regular chat or a temporary chat. It does not work in projects or in custom GPTs, and it does not give you extra messages or lift your plan's limits. In some Edu and K–12 workspaces, an administrator can require it for your role, and a parent with a linked teen account can set study hours, so new chats start in Study mode at certain times.</p>
+
+    <div class="processing-callout">
+      <p class="processing-callout__title">Where your data goes · Study mode</p>
+      <p>OpenAI's article on Study mode has no section of its own on data, so treat a study chat like any other chat on your account: the training switch from Part 1 covers it. If memory is available and on, ChatGPT may also use your saved memories or past chats to personalize the session.</p>
+    </div>
+
+    <h4>How to start</h4>
+    <ol class="steps">
+      <li>In a new chat, type <strong>@study</strong> at the start of your message.</li>
+      <li>Choose <strong>Study</strong> from the suggestion. It then shows as a marker in the message box.</li>
+      <li>Say what you want to learn or practice, and at what level. OpenAI also gives a direct address for Study mode: chatgpt.com/studymode.</li>
+    </ol>
+  </article>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 14 — DEEP RESEARCH
+     Feature 4. A multi-step report after a plan the reader can change. The sentence saying it is not available in every country stays in the running text, not in a box. Change the steps only when the fact inventory has a new screen reading.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 2 · Deep research</span>
+
+  <article class="feature-card" style="margin-top: 0;">
+    <h3>4. Deep research</h3>
+    <p class="feature-card__what">Deep research takes on a question in several steps, reasoning, researching and pulling what it finds together into a documented report. Before it starts, it shows you its research plan, and you can change it.</p>
+
+    <h4>Classroom examples</h4>
+    <ul class="example-list">
+      <li><strong>Background for a new unit:</strong> a briefing on a topic you have not taught before, to read before you plan.</li>
+      <li><strong>A question your team keeps debating:</strong> what is known about homework in the lower grades, for example, gathered in one report. Check what the report rests on before you lean on it.</li>
+      <li><strong>Narrow the plan first:</strong> when the plan appears, set the grade level, the context and the kind of sources you trust before it runs.</li>
+      <li><strong>A report to share:</strong> download the finished report as Markdown, Word or PDF for the department meeting.</li>
+    </ul>
+    <p>Deep research is not available in every country: OpenAI says availability depends on your plan and your country or territory. How much you can use varies by plan, with a limited amount on Free and more on Plus, and a counter in the product shows how many tasks you have left. In Edu and Enterprise workspaces, administrators control who has access.</p>
+
+    <div class="processing-callout">
+      <p class="processing-callout__title">Where your data goes · Deep research</p>
+      <p>According to OpenAI, conversations using deep research follow the same data handling and privacy settings as regular ChatGPT conversations. On a personal account, that means the training switch from Part 1; on a school account, the workspace's terms.</p>
+    </div>
+
+    <h4>How to start</h4>
+    <ol class="steps">
+      <li>Select <strong>+</strong> in the message box and choose <strong>Deep research</strong> ("Get a detailed report").</li>
+      <li>Describe what you want to know, for whom, and how deep the answer should go.</li>
+      <li>Review the research plan ChatGPT proposes, change what needs changing, and let it run.</li>
+    </ol>
+  </article>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 15 — VOICE
+     Feature 5, written for the Live option. The two older options are mentioned only as OpenAI's help article states them, dated. Do not add a click path to a choice of voice mode: the settings screen read for this guide shows none. Never mention the separate switch for audio recordings.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 2 · Voice</span>
+
+  <article class="feature-card" style="margin-top: 0;">
+    <h3>5. Voice</h3>
+    <p class="feature-card__what">ChatGPT Voice lets you speak with ChatGPT and hear a spoken answer. Its Live option, as OpenAI's help article calls it, can listen and speak at the same time, so taking turns and interrupting feel more like a real conversation.</p>
+
+    <h4>Classroom examples</h4>
+    <ul class="example-list">
+      <li><strong>Conversation practice:</strong> hold a conversation in the language you teach, at your class's level, to try out a dialogue before you use it in a lesson.</li>
+      <li><strong>Thinking out loud:</strong> talk through tomorrow's lesson while you tidy the classroom, and ask what is most likely to trip students up.</li>
+      <li><strong>Rehearsing a hard conversation:</strong> practice how you open a difficult parent meeting, without names, and hear how it sounds.</li>
+    </ul>
+    <p>This page is written for Live. As of December 2026, OpenAI's help article also names two other options, Advanced and Standard, and says both are retiring on December 11, 2026, with anyone who had either one selected switched to Live automatically on that date.</p>
+    <p>Use is measured over a rolling 24 hours. Free has limited access, and Plus and ChatGPT for Teachers get 3 hours of Live. In Business, Enterprise and Edu workspaces, Voice depends on the workspace's settings.</p>
+
+    <div class="processing-callout">
+      <p class="processing-callout__title">Where your data goes · Voice</p>
+      <p>OpenAI says voice clips are retained for 30 days. If Improve the model for everyone is on, OpenAI may use transcripts and other files from your voice conversations to train its models, depending on your plan and settings. With the switch off, neither the transcripts nor the clips are shared for training.</p>
+    </div>
+
+    <h4>How to start</h4>
+    <ol class="steps">
+      <li>Open <strong>Settings <span style="font-weight: 400;">→</span> Voice</strong> to choose the voice ChatGPT speaks with and the language, and to set up dictation.</li>
+      <li>Start a conversation. OpenAI's help article says to select <strong>Start Voice</strong> in the message box on the web, and the Voice icon in the message bar in the iOS and Android apps.</li>
+      <li>Speak as you would to a colleague. You can interrupt.</li>
+    </ol>
+  </article>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 16 — MEMORY
+     Feature 6. What memory keeps, why that matters for a teacher, where the data goes, and how to check it: Enable memory and Memory summary with Manage, under Settings → Personalization. The two quoted lines are copied word for word from the settings screen. The advice must stay the same as on page 9: if the work touches students, the reader is better off with memory off.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 2 · Memory</span>
+
+  <article class="feature-card" style="margin-top: 0;">
+    <h3>6. Memory</h3>
+    <p class="feature-card__what">With memory on, ChatGPT can remember relevant preferences and details from your chats and other sources, so you pick up where you left off instead of repeating yourself. What makes it useful to a teacher is also what makes it risky: it keeps what you tell it.</p>
+
+    <h4>Classroom examples</h4>
+    <ul class="example-list">
+      <li><strong>Your teaching context:</strong> the grades and subjects you teach, so you don't restate them in every chat.</li>
+      <li><strong>Your formats:</strong> worksheets with an answer key, lesson plans under the same headings, parent letters in plain language.</li>
+      <li><strong>What it should never hold:</strong> anything about a named student. Said once in a chat, a detail can end up in memory and shape later answers.</li>
+    </ul>
+    <p>Memory is on every plan, in a limited form on Free, and its features and controls can vary by plan, region, platform and workspace. It also reaches beyond the chat you are in: a temporary chat can reference it, and Study mode may use it to personalize a session.</p>
+
+    <div class="processing-callout">
+      <p class="processing-callout__title">Where your data goes · Memory</p>
+      <p>Memory is a separate setting from training: Improve the model for everyone decides one, Enable memory the other. Turning memory off does not delete your past chats, and deleting a chat does not necessarily delete a memory created from it. OpenAI may keep logs of deleted saved memories for up to 30 days for safety and debugging. The settings page adds a line worth reading twice: "ChatGPT may use Memory to personalize queries to search providers, such as Bing." What memory holds can shape what ChatGPT sends out to search.</p>
+    </div>
+
+    <h4>How to check it</h4>
+    <ol class="steps">
+      <li>Open <strong>Settings <span style="font-weight: 400;">→</span> Personalization</strong>; Personalization is also in the profile menu. Under ChatGPT memory, the switch <strong>Enable memory</strong> carries the screen's own warning: "Memory may include sensitive info you provide."</li>
+      <li>At <strong>Memory summary</strong>, select <strong>Manage</strong> for an overview of what ChatGPT has learned about you. Its description adds: "You can still manage your old saved memories."</li>
+      <li>Decide. The advice from Part 1 stands: if your work with ChatGPT touches students at all, you are better off with memory off. If you use it only for your own planning, leave it on and read the summary now and then.</li>
+    </ol>
+  </article>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 17 — WHERE WHAT YOU WRITE GOES
+     The overview of Part 2: one table, feature by feature, on your own account and on a school account, with the baseline for each kind of account above it. Every cell repeats a fact from the feature's own page; change the two together.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 2 · Where what you write goes</span>
+  <h3 style="margin-top: 0;">At a glance: where what you write goes</h3>
+  <p>Apart from rating an answer and using a temporary chat (Parts 1 and 3), two things decide whether what you type in any of the six features is used for training: the account you are on and, on your own account, the switch Improve the model for everyone. Keep this page handy when a colleague asks "but where does that one go?"</p>
+
+  <div class="processing-callout">
+    <p class="processing-callout__title">The baseline</p>
+    <p><strong>Your own account:</strong> according to OpenAI, sharing for training is on by default on Free, Plus and Pro, and Improve the model for everyone turns it off. <strong>A school account:</strong> on Edu, Business and Enterprise, OpenAI does not train on the workspace's data by default. Your administrators decide how long it is kept, and in Business they can view, access, export and delete members' conversations.</p>
+  </div>
+
+  <table class="overview-table">
+    <thead>
+      <tr>
+        <th>Feature</th>
+        <th>Your own account</th>
+        <th>A school account</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="overview-table__feature">Projects</td>
+        <td>On Free, Plus and Pro, what ChatGPT reaches through a project can be used for training while the switch is on. A shared project only if the owner and every contributor have it on.</td>
+        <td>Not used for training by default. ChatGPT for Teachers adds shared projects with colleagues.</td>
+      </tr>
+      <tr>
+        <td class="overview-table__feature">Images</td>
+        <td>Uploaded images count as content, like your prompts and files, so the training switch covers them. Deleting a chat removes its images from Images, but not a copy saved in Library or Space.</td>
+        <td>In Edu and Enterprise, workspace permissions decide whether you can create images.</td>
+      </tr>
+      <tr>
+        <td class="overview-table__feature">Study mode</td>
+        <td>OpenAI's article has no data section, so treat it like any other chat: the training switch covers it. It may use your memory.</td>
+        <td>In some Edu and K–12 workspaces, an administrator can require it for your role.</td>
+      </tr>
+      <tr>
+        <td class="overview-table__feature">Deep research</td>
+        <td>The same data handling and privacy settings as a regular conversation.</td>
+        <td>In Edu and Enterprise, administrators control who has access.</td>
+      </tr>
+      <tr>
+        <td class="overview-table__feature">Voice</td>
+        <td>Clips are retained for 30 days. Transcripts can be used for training while the switch is on.</td>
+        <td>Available in eligible workspaces, subject to the workspace's settings.</td>
+      </tr>
+      <tr>
+        <td class="overview-table__feature">Memory</td>
+        <td>A separate setting from training. It may shape queries to search providers, and logs of deleted memories may be kept for up to 30 days.</td>
+        <td>Its features and controls can vary with the workspace's settings.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <p>One habit covers all six. Before you type anything about a student, look at which workspace you are in, and check the two switches from Part 1, Improve the model for everyone and Enable memory. On your own account, keep student details out altogether; Part 3 covers student data.</p>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 18 — PART 3 OPENER
+     Opens Part 3: what OpenAI may do with what you write, student data, students' own use, the EU AI Act and what to check where you work. The lede and the text under the photo set up pages 19 to 23; change them together with those pages.
      ══════════════════════════════════════════════════ -->
 <div class="page">
   <header class="part-opener">
@@ -652,29 +1158,240 @@
     <div>
       <p class="part-opener__eyebrow">Part 3</p>
       <h2 class="part-opener__title">Data and the rules</h2>
-      <p class="part-opener__lede">CHATGPT-SKELETON part three begins here</p>
+      <p class="part-opener__lede">What OpenAI may do with what you write, what you can take back, what to leave out about students, and the rules that depend on where you work.</p>
     </div>
   </header>
 
-  <!-- Placeholder image; the real photo replaces it with the same file name and size (1600 x 893 px). -->
+  <!-- Part 3 photo: a hand placing a folder into a desk drawer behind half-closed wooden blinds. AI-generated (Nano Banana 2 via Tein, December 2026), approved 2026-12-05. The band crop shows only its middle strip. -->
   <img src="../assets/images/guides/chatgpt/part-3-opener.webp" class="part-opener-image" alt="">
+
+  <h3>The questions behind the settings</h3>
+  <p>Part 1 showed which account you are on and the three switches to check. Part 2 showed where each feature sends what you type. This part follows it further: what OpenAI may train on and what deleting does, what to leave out when the work is about a student, what applies when students use ChatGPT on their own, and the EU AI Act in brief.</p>
+  <p>OpenAI's settings and terms answer some of these questions, and each page says which. The rest is decided where you work: by your school's agreement, by the data-protection law that applies to you, and by your school's own rules on AI. A guide written for teachers in many countries can't answer that part for you, so this part ends with the three things to check there.</p>
+  <p>Read it before the first time you type anything about a student, not after.</p>
 </div>
 
 <!-- ══════════════════════════════════════════════════
-     PAGE 6 — FAQ
-     Questions teachers ask, each answered from its inventory entry. Replace the placeholder line with the questions.
+     PAGE 19 — TRAINING AND DELETION
+     Training as OpenAI states its default (quoted, with the source, and the advice to check your own switch), the thumbs up or down exception, what deleting does and doesn't do, temporary chat, export and deleting the account. Keep "Delete account" (Settings → Account) and "Delete all chats" (Settings → Data controls) apart: they do different things. Screen labels and the quoted screen lines are written exactly as the English interface shows them.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 3 · Training and deletion</span>
+  <h3 style="margin-top: 0;">What OpenAI may train on, and what deleting does</h3>
+
+  <h4>Training: on by default, according to OpenAI</h4>
+  <p>OpenAI's help article on data controls states the default: "On personal workspaces with ChatGPT Free, Plus, or Pro, data sharing is enabled by default." That is OpenAI's word on the default, not a reading of your account, so check your own switch, <strong>Improve the model for everyone</strong> under <strong>Settings <span style="font-weight: 400;">→</span> Data controls</strong>. OpenAI adds that parent or guardian settings and workspace controls may limit whether you can change it. Once you turn it off, new conversations are not used to train OpenAI's models.</p>
+  <p><strong>One exception sits outside the switch.</strong> If you rate an answer with a thumbs up or a thumbs down, OpenAI says the entire conversation that goes with that feedback may be used to train its models. In a chat that touches a student, don't rate the answer.</p>
+
+  <h4>Deleting: what goes and what doesn't</h4>
+  <p>A deleted chat is removed from OpenAI's systems within 30 days, and you can't recover it. OpenAI names two exceptions: content that was already de-identified and disassociated from your account, which happens when you allow your content to be used to improve its models, and content it must keep for security or legal reasons. In practice, what has already gone to training while the switch was on is not removed afterwards. Archiving a chat only takes it out of the sidebar; it is not deleting.</p>
+  <p>For a conversation you don't want in your history or used for training, use a <strong>Temporary chat</strong> from the start. It stays out of your history and is not used for training while it remains temporary, though OpenAI may keep a copy for up to 30 days for safety purposes. As Part 1 showed, it can still reference your memory.</p>
+
+  <h4>Your copy, and your account</h4>
+  <ol class="steps">
+    <li>To get a copy of your data, open <strong>Settings <span style="font-weight: 400;">→</span> Data controls</strong>. At <strong>Export data</strong> ("Request a copy of your chat history and account data"), select <strong>Export</strong> and confirm. OpenAI says an export can take up to 7 days to arrive and the download link expires 24 hours after you receive it. An export can't restore chats that are already deleted.</li>
+    <li>To close the account, open <strong>Settings <span style="font-weight: 400;">→</span> Account</strong>. At <strong>Delete account</strong> ("Permanently delete your account and its data"), select <strong>Delete</strong>. OpenAI deletes your data within 30 days, except a limited set it may keep longer where the law requires or permits it. Deleting the account does not cancel a subscription bought through Apple.</li>
+  </ol>
+
+  <div class="processing-callout">
+    <p class="processing-callout__title">Two buttons that are easy to mix up</p>
+    <p><strong>Delete all chats</strong> sits under Settings <span style="font-weight: 400;">→</span> Data controls ("Permanently delete all your chats"): it deletes your chats, not your account. <strong>Delete account</strong> sits under Settings <span style="font-weight: 400;">→</span> Account and deletes the account and its data. Neither takes back what has already been used for training. On a school account you can't delete the account yourself, and export depends on the workspace (Part 1).</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 20 — STUDENT DATA
+     The working rule (de-identify before you type), how to do it, and what each kind of account does with what you write about a student. Every account line repeats a fact from Part 1 (pages 5 to 7); change the two together.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 3 · Student data</span>
+  <h3 style="margin-top: 0;">Student data: de-identify before you type</h3>
+  <p>The working rule fits on one line: take out what identifies a student before you type, on every account, every time. Student data is more than a name. It is grades, notes on behavior, support plans, health and family circumstances, and anything else that could point to a child or their family, alone or in combination. In a small class, one distinctive detail can be enough.</p>
+
+  <h4>How to de-identify in practice</h4>
+  <ul class="example-list">
+    <li><strong>Describe the need, not the child:</strong> "a grade 8 student who reads two years below grade level" gets you the same help as a name does.</li>
+    <li><strong>Replace names before you paste:</strong> use a letter or a role, and leave out the school and the class.</li>
+    <li><strong>Rewrite rather than paste:</strong> a parent's email or a report pasted whole carries details you never meant to share.</li>
+    <li><strong>Keep the specifics in your own records:</strong> take ChatGPT's answer back to them, not the other way around.</li>
+  </ul>
+
+  <h4>What each account does with what you write</h4>
+  <ul class="example-list">
+    <li><strong>Your own account (Free, Go, Plus, Pro).</strong> OpenAI's terms for individuals apply, not an agreement with your school. According to OpenAI, sharing for training is on by default on Free, Plus and Pro until you turn it off, and a thumbs up or down can still send the conversation to training. Deleted chats are removed within 30 days, but not what has already been used for training. Free and Go can show ads, with advertising controls in your account settings for what data personalizes them.</li>
+    <li><strong>Business.</strong> OpenAI does not train on the workspace's data by default. Workspace admins can view, access, export and delete members' conversations, so what you write about a student, your administrators can read.</li>
+    <li><strong>Edu and Enterprise.</strong> No training by default. Administrators decide how long data is kept and can access an audit log of conversations through the Enterprise Compliance API. In Edu, OpenAI processes data under its Student Data Privacy Agreement: student data remains the school's property, and OpenAI will not sell it to any third party.</li>
+    <li><strong>ChatGPT for Teachers (U.S.).</strong> Not used for training by default, and processed under the same Student Data Privacy Agreement. Automated systems may classify content for safety and quality, and each member controls whether their conversations are retained.</li>
+  </ul>
+
+  <div class="processing-callout">
+    <p class="processing-callout__title">The rule that holds on every account</p>
+    <p>De-identify first, whatever the account. A school account changes who can read what you write and whether it is used for training. It doesn't change what belongs in the chat.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 21 — STUDENTS' OWN USE
+     One page on students using ChatGPT themselves: the age limits in OpenAI's terms, parental controls (with the screen's own description and button), age prediction and the Age row, the school's responsibility on school accounts, and the pointer to the community courses by name, with no address. Quoted lines are word for word from OpenAI's terms, help articles or the English settings screen.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 3 · Students and ChatGPT</span>
+  <h3 style="margin-top: 0;">When students use ChatGPT themselves</h3>
+  <p>You don't set up students' own accounts, but students, parents and colleagues will ask you about them. This is what OpenAI's terms and settings say.</p>
+
+  <h4>The age limits</h4>
+  <ul class="example-list">
+    <li><strong>13, or higher where you are.</strong> OpenAI's terms: "You must be at least 13 years old or the minimum age required in your country to consent to use the Services." The limit can be higher than 13 where you work.</li>
+    <li><strong>Under 18, a parent's permission.</strong> Users under 18 must have their parent or legal guardian's permission to use ChatGPT.</li>
+    <li><strong>Under 13, an adult at the controls.</strong> OpenAI's help article on age is direct about classrooms: "if you are using ChatGPT in the education context for children under 13, the actual interaction with ChatGPT must be conducted by an adult."</li>
+  </ul>
+
+  <h4>Parental controls</h4>
+  <p>A parent can link their account with their teen's, with an invite from either side. The parent can then set quiet hours, turn off voice mode, memory and image generation, and opt the teen out of model training, and a linked teen account gets additional content protections. Parental controls do not let a parent read the teen's conversations; if OpenAI sends a safety notification, it shares only what is needed to support the teen's safety. When a parent asks, point them to <strong>Settings <span style="font-weight: 400;">→</span> Parental controls</strong> on their own account: "Parents and teens can link accounts, giving parents tools to adjust certain features, set limits, and add safeguards that work for their family." The button is <strong>Add family member</strong>.</p>
+
+  <h4>Age prediction</h4>
+  <p>OpenAI is rolling out age prediction on personal plans; in the EU it began on August 25, 2026. ChatGPT estimates whether an account likely belongs to someone under 18. If it does, or if the user states an age between 13 and 17, the account is placed in ChatGPT for Teens. Someone placed there by mistake can confirm their age with a selfie through Persona, an identity-verification service. On a personal account, the range shows under <strong>Settings <span style="font-weight: 400;">→</span> Account <span style="font-weight: 400;">→</span> Age</strong> ("The age range used to apply account protections").</p>
+
+  <h4>On a school account</h4>
+  <p>On Edu, Business and Enterprise, OpenAI's agreements put it on the school: the customer must not allow minors to use the service without consent from a parent or guardian. ChatGPT for Teachers is not for students at all. Whether students may use a school workspace, and who has collected the consent, is a question for your school.</p>
+
+  <div class="sidenote">
+    <p class="sidenote__title">Lessons for your students</p>
+    <p>This guide is about your own use. For teaching students to use AI, see the courses <em>AI lessons for students</em>, 09 and 10, in the community.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 22 — THE EU AI ACT
+     A short page: when the Act applies, the four risk levels named exactly as the European Commission names them, Article 4 and prohibitions 1 to 8 since February 2, 2025, prohibition 9 since December 2, 2026, and the high-risk rules for education from December 2, 2027. Never write that all the prohibitions have applied since 2025.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 3 · The EU AI Act</span>
+  <h3 style="margin-top: 0;">A short word on the EU AI Act</h3>
+  <p>If you work in the European Union, one more law shapes how schools use AI. The AI Act entered into force on August 1, 2024 and became applicable on August 2, 2026, with some exceptions. It defines four levels of risk for AI systems, in the European Commission's own terms: Unacceptable risk, High risk, Transparency risk, and Minimal or no risk.</p>
+  <p>Some of it applied earlier. The AI-literacy obligations in Article 4 and the first eight prohibited practices have applied since February 2, 2025; among those eight is emotion recognition in workplaces and education institutions. A ninth prohibition, introduced by the AI Omnibus, has applied since December 2, 2026: AI systems that generate non-consensual sexually explicit and intimate content or child sexual abuse material, such as "nudification" apps.</p>
+  <p>For decisions about students, the level that matters most is high risk. Among the Commission's examples are AI solutions used in education institutions that may determine access to education and the course of someone's professional life, such as the scoring of exams. The rules for these high-risk areas (Annex III), which name education, apply from December 2, 2027.</p>
+
+  <div class="processing-callout">
+    <p class="processing-callout__title">What to watch for</p>
+    <p>The Commission's education example is about decisions on students: who gets access to education, and how exams are scored. Before an AI tool gets a say in grading, placement or access to a course, ask whether the high-risk rules apply and who carries them. Outside the EU, other rules may apply; the next page covers what to check.</p>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 23 — THREE THINGS TO CHECK WHERE YOU WORK
+     The last page of Part 3: what this guide can't settle for the reader, and the box "Three things to check where you work" (which account you have, who can read what you write, and what applies to your students), each with a question to ask the school. Keep the box title word for word; the fact guard checks it. Name no country's rules or authorities here: the guide is for readers in many countries.
+     ══════════════════════════════════════════════════ -->
+<div class="page">
+  <span class="eyebrow">Part 3 · Where you work</span>
+  <h3 style="margin-top: 0;">What this guide can't tell you</h3>
+  <p>This guide is written for teachers and principals in many countries. It can tell you what OpenAI's settings and terms say. It can't tell you what your school's agreement, the law where you work and your school's own rules add to them. Three things decide most of that, and they are worth checking before you rely on anything in this part.</p>
+
+  <div class="processing-callout">
+    <p class="processing-callout__title">Three things to check where you work</p>
+    <ol class="policy-list">
+      <li><strong>Which account you have.</strong> The profile menu and the Plan row under Settings <span style="font-weight: 400;">→</span> Account tell you whether you are on your own plan or in a school workspace (Part 1). One sign-in can hold both a Personal workspace and a school one, so check which one you are in before schoolwork. Ask your school: <em>"Which plan is our workspace on, and who administers it?"</em></li>
+      <li><strong>Who can read what you write.</strong> On your own account, OpenAI's settings decide what may be used for training. In Business, workspace admins can view, access, export and delete members' conversations; in Edu and Enterprise, they can access an audit log of conversations; on all three, they decide how long data is kept. Ask: <em>"What can our administrators see, and how long is it kept?"</em></li>
+      <li><strong>What applies to your students.</strong> OpenAI's terms set a floor: 13 or the minimum age in your country, and a parent's permission under 18. On a school account, the school is responsible for not letting minors use the service without a parent's or guardian's consent. The law where you work and your school's own rules decide the rest. Ask: <em>"May students use ChatGPT here, on which account, and who collects the consent?"</em></li>
+    </ol>
+  </div>
+
+  <p>Get the three answers in writing, keep them with this guide, and check them again when your school changes plan or policy. Whatever they turn out to be, one rule from this part holds everywhere: take out what identifies a student before you type.</p>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     PAGE 24 — FAQ
+     Ten short questions and answers, set two to a row. Each answer rests on its entry in the fact inventory (docs/guide-facts-chatgpt.md) and says the same as Parts 1 to 3. When an answer points further, it names the part (Part 1, Part 2 or Part 3), never a page number, because page numbers move.
+     To add a question, copy one whole faq-item block, the question line and its answer, and paste it inside the faq-grid. To remove one, delete its whole block. Then change the number word at the start of the lede ("Ten") so it matches the number of blocks. Ten is about all one page holds, so render the PDF after any change and check that nothing has moved onto a new page.
+     Three answers follow strict rules from the inventory: a temporary chat can use memory (never write that it does not), custom GPTs are history with no steps for building or publishing one, and the levels are named as the screen shows them, with no model names.
      ══════════════════════════════════════════════════ -->
 <div class="page">
   <p class="part-label">FAQ</p>
   <h2 style="font-size: 20pt; margin-bottom: 3pt;">Questions teachers ask</h2>
-  <p class="lede" style="font-size: 10pt; margin-bottom: 6pt;">CHATGPT-SKELETON questions begin here</p>
+  <p class="lede" style="font-size: 10pt; margin-bottom: 6pt;">Ten questions teachers and school leaders ask about ChatGPT, answered in brief. Where a part of this guide goes further, the answer says which.</p>
+
+  <div class="faq-grid">
+
+    <div class="faq-item">
+      <p class="faq-item__q">Is there a free version for teachers?</p>
+      <div class="faq-item__a">
+        <p>In the United States, yes. ChatGPT for Teachers is for staff at accredited U.S. K–12 schools and districts, and as of December 2026, OpenAI's help article says it is free through June 2028 for verified U.S. K–12 educators. It is not for students. Elsewhere, the Free plan is open to anyone in the countries ChatGPT supports, and in some countries a national program gives teachers access free of charge (Part 1).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">I signed up with my school email. Is that a school account?</p>
+      <div class="faq-item__a">
+        <p>Not necessarily. OpenAI notes that a workspace labeled Personal may be part of an account you created with your district email address. What decides is the workspace you are in, not the address. Open your profile menu: your plan shows under your name. Free, Go, Plus or Pro means you are on your own account (Part 1).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">My country isn't in this guide. What now?</p>
+      <div class="faq-item__a">
+        <p>The countries in Part 1 are examples as of December 2026, not a list of where agreements exist. OpenAI's program for national education systems, Education for Countries, adds countries over time, and some governments offer ChatGPT as one tool among several. Ask your school or district: <em>"Do we have an agreement that gives teachers ChatGPT, which plan is it, who administers it, and what happens to our conversations when it ends?"</em></p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Does ChatGPT train on what I type?</p>
+      <div class="faq-item__a">
+        <p>On your own account, it can. According to OpenAI, sharing for training is on by default on Free, Plus and Pro. Check your own switch, <strong>Improve the model for everyone</strong> under <strong>Settings <span style="font-weight: 400;">→</span> Data controls</strong>; once it is off, new conversations are not used. A thumbs up or down on an answer can still send that whole conversation to training. On Edu, Business and Enterprise, OpenAI does not train on the workspace's data by default (Part 3).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Can my school see my chats?</p>
+      <div class="faq-item__a">
+        <p>On Edu, Business and Enterprise, the workspace's administrators can, to a degree that depends on the plan. In Business, they can view, access, export and delete members' conversations; in Edu and Enterprise, they can access an audit log of conversations. On all three, they decide how long data is kept. Ask your school what its administrators can see, and on any account, take out what identifies a student before you type (Part 3).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Does a temporary chat use my memory?</p>
+      <div class="faq-item__a">
+        <p>It can. The chat says so itself: "This chat can reference memory, plugins, and custom instructions, but it won’t appear in your history". There is no control for memory inside the chat. According to OpenAI, a temporary chat does not create or update memories and is not used for training while it stays temporary. To keep your memory out of it, turn off <strong>Enable memory</strong> under <strong>Settings <span style="font-weight: 400;">→</span> Personalization</strong> (Part 1).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">If I delete a chat, is it really gone?</p>
+      <div class="faq-item__a">
+        <p>You can't recover it, and OpenAI says deleted chats are removed from its systems within 30 days, unless they were already de-identified and disassociated from your account, which happens when you allow your content to be used for training, or must be kept for security or legal reasons. What has already gone to training stays. And because of a lawsuit, OpenAI said in October 2025 that it securely stores limited historical user data from April to September 2025, though not for Edu or Enterprise (Part 3).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Can my students use ChatGPT?</p>
+      <div class="faq-item__a">
+        <p>OpenAI's terms set a floor: at least 13, or the minimum age required in your country, and a parent or legal guardian's permission under 18. For children under 13 in education, OpenAI says the actual interaction must be conducted by an adult. On Edu, Business and Enterprise, the school must not let minors use it without a parent's or guardian's consent, and ChatGPT for Teachers is not for students at all. Whether students may use it at school, and on which account, is for your school to decide (Part 3).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Can I still make a custom GPT?</p>
+      <div class="faq-item__a">
+        <p>Not on your own account. As of December 2026, OpenAI says personal accounts on Free, Go, Plus and Pro cannot create new GPTs, and it scheduled custom GPTs to retire across all plans on December 11, 2026, with a later date for some workspaces. What it points to instead is plugins, which can combine reusable instructions with connected apps; for ongoing work like writing, research or planning, it says a project can be a good fit (Part 2).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Which level should I pick: Instant, Medium or High?</p>
+      <div class="faq-item__a">
+        <p>On a Plus account, the control in the message box shows a level, not a model name, and offers three: Instant, Medium and High. This guide names no models; they change too often. A good habit: Instant for quick drafts and everyday questions, Medium or High when a task needs more thought, such as planning a unit or untangling a hard problem. Availability changes over time, so OpenAI says to check the model picker, that same control, for the options on your account.</p>
+      </div>
+    </div>
+
+  </div>
 </div>
 
 <!-- ══════════════════════════════════════════════════
-     PAGE 7 — CLOSING + LICENSE
-     Signature and license (and the bio, if Johan wants one). Keep the license sentence word for word; the fact guard checks it.
+     PAGE 25 — CLOSING + LICENSE
+     One closing line in the guide's own voice, signed by the line under it, then the license. No bio, by decision. The month in the signature is the month of the final rendering and must match the cover. Keep the license sentence word for word; the fact guard checks it.
      ══════════════════════════════════════════════════ -->
 <div class="page closing">
+  <p class="closing__quote">"The window looks much the same on every account, so before you type, check which workspace you are in and take out what identifies a student."</p>
+
   <p class="closing__signature">— Johan Lindström, December 2026</p>
   <p class="closing__attr">choosewise.education</p>
 
