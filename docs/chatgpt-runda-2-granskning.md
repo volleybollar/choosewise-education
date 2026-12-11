@@ -12,7 +12,7 @@ Du behöver göra tre saker:
 1. Ta ställning till punkterna under *Det här behöver du ta ställning till*.
 2. Titta på två ställen på din skärm, om du vill att guiden ska skriva vad som hände den
    11 december i stället för vad som var planerat.
-3. Välja vilka av mina fynd du vill ändra. Inget av dem är ett fel som måste rättas.
+3. Välja vilka av mina förslag du vill genomföra. Inget av dem är ett fel som måste rättas.
 
 ---
 
@@ -120,7 +120,7 @@ ingen post i inventeringen. Frågan är om du står för dem.
   ask you about them." och "Whether students may use a school workspace, and who has collected
   the consent, is a question for your school." *Vilar på:* O47 (skolan ansvarar för samtycket).
 - **s. 22** "For decisions about students, the level that matters most is high risk." *Vilar
-  på:* O71–O72; en bedömning, eftersom förbudet mot känsloigenkänning i utbildning gäller redan
+  på:* O71–O72; en bedömning, eftersom förbudet mot känsloigenkänning i utbildning har gällt
   sedan 2025 (står i stycket före). Rutan "What to watch for": "Before an AI tool gets a say in
   grading, placement or access to a course …"; "placement" är ditt tillägg till kommissionens två
   exempel, och "Outside the EU, other rules may apply" är din mening.
@@ -144,16 +144,16 @@ ingen post i inventeringen. Frågan är om du står för dem.
 
 ## Kolla på din skärm
 
-OpenAI planerade att pensionera custom GPTs och röstlägena Advanced och Standard den 11 december.
+OpenAI planerade att avveckla custom GPTs och röstlägena Advanced och Standard den 11 december.
 Vid sista läsningen, i dag omkring 12.10 svensk tid, skrev alla källor fortfarande "scheduled" och
 "are retiring". Guiden skriver därför planen, med datum, och är sann vad som än har hänt. Två
 avläsningar på ditt konto kan låta den skriva utfallet i stället.
 
 **1. Custom GPTs (Q12 b).** Öppna de tre prickarna i den smala ikonraden längst till vänster.
-Finns "GPTs" kvar, och öppnar det något? Syns ett meddelande om att GPTs pensioneras? Skriv av
+Finns "GPTs" kvar, och öppnar det något? Syns ett meddelande om att GPTs avvecklas? Skriv av
 texten och datumet ordagrant.
-*Ändras då:* rutan "If you used custom GPTs" på sidan 11, FAQ 9 på sidan 24 och "or in custom
-GPTs" på sidan 13.
+*Ändras då:* rutan "If you used custom GPTs" på sidan 11 och FAQ 9 på sidan 24. "or in custom
+GPTs" på sidan 13 kan strykas, men den är sann i båda fallen.
 
 **2. Röstlägena (Q13 b).** Öppna Settings → Voice. Har något ändrats sedan 5 december? Då
 listades inga lägen alls. Titta efter ett val mellan lägen, ett meddelande eller nya rader.
@@ -161,10 +161,10 @@ listades inga lägen alls. Titta efter ett val mellan lägen, ett meddelande ell
 OpenAI's help article calls it" på sidan 15.
 
 Två saker att tänka på. Din skärm visar ett konto, Plus på webben. Den belägger vad du ser, inte
-att pensioneringen har skett på alla planer. Och enligt OpenAI driver Advanced fortfarande video
+att avvecklingen har skett på alla planer. Och enligt OpenAI driver Advanced fortfarande video
 och skärmdelning i mobilapparna tills Live klarar det. En mening om att Advanced är borta blir
-därför för stark även efter datumet; "can no longer be selected under Settings → Voice" håller. Visar skärmen inget nytt
-står texten kvar som den är.
+därför för stark även efter datumet; "can no longer be selected under Settings → Voice" håller.
+Visar skärmen inget nytt står texten kvar som den är.
 
 ---
 
@@ -191,8 +191,8 @@ som posterna kräver ("According to OpenAI"). Tre ställen sticker ut:
 
 - **s. 9** "From then on, new conversations are not used to train OpenAI's models." Det är
   OpenAIs egna ord, men meningen står utan undantaget för tumme upp eller ned, som kommer först
-  på sidan 19. En lärare som bara läser Del 1 kan tro att reglaget räcker. Förslag: lägg till
-  "(rating an answer is the exception, Part 3)".
+  på sidan 17 och förklaras på sidan 19. En lärare som bara läser Del 1 kan tro att reglaget
+  räcker. Förslag: lägg till "(rating an answer is the exception, Part 3)".
 - **Datumen** (alla daterade, alla sanna vad som än händer):
   - Teachers gratis till juni 2028: s. 7 och FAQ 1, båda "As of December 2026".
   - Estlands avtal till februari 2027: s. 8, med datumet i meningen och sidans "examples as of
@@ -202,7 +202,7 @@ som posterna kräver ("According to OpenAI"). Tre ställen sticker ut:
     2026"). s. 13 "or in custom GPTs" är sann före och efter.
   - Förbud 9 i AI Act: s. 22, "has applied since December 2, 2026".
 - **Tal som kommer att ändras men saknar eget datum:** 3 timmar Live (s. 15), 5, 25 och 40 filer
-  per projekt (s. 10), Pros "three usage tiers" (s. 5) och "OpenAI is testing ads with eligible
+  per projekt (s. 11), Pros "three usage tiers" (s. 5) och "OpenAI is testing ads with eligible
   Go users in select regions" (s. 5). Omslagets "December 2026" daterar dem. Räcker det för dig?
 
 ### 3. Dubbleringar
@@ -213,8 +213,10 @@ som posterna kräver ("According to OpenAI"). Tre ställen sticker ut:
 - **s. 18 och s. 23** säger samma sak: guiden är skriven för många länder och kan inte svara för
   skolans avtal, lagen och skolans regler. Förslag: korta s. 23:s tre första meningar till en.
 - **"In Business, workspace admins can view, access, export and delete members' conversations"**
-  står fem gånger: s. 6, 17, 20, 23 och FAQ 5. I FAQ:n och checklistan är det rätt. Förslag:
-  stryk det ur rutan "The baseline" på s. 17, där tabellen redan bär det.
+  står fem gånger: s. 6, 17, 20, 23 och FAQ 5. Varje ställe har en egen uppgift: planen på s. 6,
+  översikten på s. 17, elevdata på s. 20, checklistan på s. 23 och FAQ:n. På s. 17 är rutan "The
+  baseline" det enda ställe på sidan som säger det, så den bör stå kvar. Stryk bara om
+  upprepningen stör dig när du läser.
 - **Medvetet, lämna:** "take out what identifies a student before you type" återkommer på s. 20,
   23, 24 och 25 och i quick starten. Det är guidens refräng.
 
@@ -244,8 +246,9 @@ det (s. 9, 16, 19, FAQ 6), och "does not create or update memories" står aldrig
 
 ## Fakta
 
-- **Testsviten**, körd i en orörd utcheckning av `b6f87c51`: 3288 passed, 1 skipped, 0 failed,
-  0 xfailed, 0 xpassed. Den enda överhoppade är avsiktlig: testet gäller quick starts som inte
+- **Testsviten**, körd i en orörd utcheckning av `b6f87c51`: 3288 passed, 1 skipped,
+  17 deselected (test_prompt_pdf_parity.py, som planens svitkommando anger), 0 failed, 0 xfailed,
+  0 xpassed. Den enda överhoppade är avsiktlig: testet gäller quick starts som inte
   anger guidens sidantal, och den listan är tom nu när quick starten skriver "25-page".
 - **Sidantal:** guiden 25 (lika med antalet sidor i mallen), quick starten 2.
 - **Filsvepet** (`git diff --name-only main...HEAD`, allt utanför `_unpublished/`, `docs/`,
