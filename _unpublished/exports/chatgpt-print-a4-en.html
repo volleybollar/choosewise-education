@@ -1293,13 +1293,89 @@
 </div>
 
 <!-- ══════════════════════════════════════════════════
-     PAGE 6 — FAQ
-     Questions teachers ask, each answered from its inventory entry. Replace the placeholder line with the questions.
+     PAGE 24 — FAQ
+     Ten short questions and answers, set two to a row. Each answer rests on its entry in the fact inventory (docs/guide-facts-chatgpt.md) and says the same as Parts 1 to 3. When an answer points further, it names the part (Part 1, Part 2 or Part 3), never a page number, because page numbers move.
+     To add a question, copy one whole faq-item block, the question line and its answer, and paste it inside the faq-grid. To remove one, delete its whole block. Then change the number word at the start of the lede ("Ten") so it matches the number of blocks. Ten is about all one page holds, so render the PDF after any change and check that nothing has moved onto a new page.
+     Three answers follow strict rules from the inventory: a temporary chat can use memory (never write that it does not), custom GPTs are history with no steps for building or publishing one, and the levels are named as the screen shows them, with no model names.
      ══════════════════════════════════════════════════ -->
 <div class="page">
   <p class="part-label">FAQ</p>
   <h2 style="font-size: 20pt; margin-bottom: 3pt;">Questions teachers ask</h2>
-  <p class="lede" style="font-size: 10pt; margin-bottom: 6pt;">CHATGPT-SKELETON questions begin here</p>
+  <p class="lede" style="font-size: 10pt; margin-bottom: 6pt;">Ten questions teachers and school leaders ask about ChatGPT, answered in brief. Where a part of this guide goes further, the answer says which.</p>
+
+  <div class="faq-grid">
+
+    <div class="faq-item">
+      <p class="faq-item__q">Is there a free version for teachers?</p>
+      <div class="faq-item__a">
+        <p>In the United States, yes. ChatGPT for Teachers is for staff at accredited U.S. K–12 schools and districts, and as of December 2026, OpenAI's help article says it is free through June 2028 for verified U.S. K–12 educators. It is not for students. Elsewhere, the Free plan is open to anyone in the countries ChatGPT supports, and in some countries a national program gives teachers access free of charge (Part 1).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">I signed up with my school email. Is that a school account?</p>
+      <div class="faq-item__a">
+        <p>Not necessarily. OpenAI notes that a workspace labeled Personal may be part of an account you created with your district email address. What decides is the workspace you are in, not the address. Open your profile menu: your plan shows under your name. Free, Go, Plus or Pro means you are on your own account (Part 1).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">My country isn't in this guide. What now?</p>
+      <div class="faq-item__a">
+        <p>The countries in Part 1 are examples as of December 2026, not a list of where agreements exist. OpenAI's program for national education systems, Education for Countries, adds countries over time, and some governments offer ChatGPT as one tool among several. Ask your school or district: <em>"Do we have an agreement that gives teachers ChatGPT, which plan is it, who administers it, and what happens to our conversations when it ends?"</em></p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Does ChatGPT train on what I type?</p>
+      <div class="faq-item__a">
+        <p>On your own account, it can. According to OpenAI, sharing for training is on by default on Free, Plus and Pro. Check your own switch, <strong>Improve the model for everyone</strong> under <strong>Settings <span style="font-weight: 400;">→</span> Data controls</strong>; once it is off, new conversations are not used. A thumbs up or down on an answer can still send that whole conversation to training. On Edu, Business and Enterprise, OpenAI does not train on the workspace's data by default (Part 3).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Can my school see my chats?</p>
+      <div class="faq-item__a">
+        <p>On Edu, Business and Enterprise, the workspace's administrators can, to a degree that depends on the plan. In Business, they can view, access, export and delete members' conversations; in Edu and Enterprise, they can access an audit log of conversations. On all three, they decide how long data is kept. Ask your school what its administrators can see, and on any account, take out what identifies a student before you type (Part 3).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Does a temporary chat use my memory?</p>
+      <div class="faq-item__a">
+        <p>It can. The chat says so itself: "This chat can reference memory, plugins, and custom instructions, but it won’t appear in your history." There is no control for memory inside the chat. According to OpenAI, a temporary chat does not create or update memories and is not used for training while it stays temporary. To keep your memory out of it, turn off <strong>Enable memory</strong> under <strong>Settings <span style="font-weight: 400;">→</span> Personalization</strong> (Part 1).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">If I delete a chat, is it really gone?</p>
+      <div class="faq-item__a">
+        <p>You can't recover it, and OpenAI says deleted chats are removed from its systems within 30 days, unless they were already de-identified and disassociated from your account, which happens when you allow your content to be used for training, or must be kept for security or legal reasons. What has already gone to training stays. And because of a lawsuit, OpenAI said in October 2025 that it securely stores limited historical user data from April to September 2025, though not for Edu or Enterprise (Part 3).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Can my students use ChatGPT?</p>
+      <div class="faq-item__a">
+        <p>OpenAI's terms set a floor: at least 13, or the minimum age required in your country, and a parent or legal guardian's permission under 18. For children under 13 in education, OpenAI says the actual interaction must be conducted by an adult. On Edu, Business and Enterprise, the school must not let minors use it without a parent's or guardian's consent, and ChatGPT for Teachers is not for students at all. Whether students may use it at school, and on which account, is for your school to decide (Part 3).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Can I still make a custom GPT?</p>
+      <div class="faq-item__a">
+        <p>Not on your own account. As of December 2026, OpenAI says personal accounts on Free, Go, Plus and Pro cannot create new GPTs, and it scheduled custom GPTs to retire across all plans on December 11, 2026, with a later date for some workspaces. What it points to instead is plugins, which can combine reusable instructions with connected apps; for ongoing work like writing, research or planning, it says a project can be a good fit (Part 2).</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <p class="faq-item__q">Which level should I pick: Instant, Medium or High?</p>
+      <div class="faq-item__a">
+        <p>The control in the message box shows a level, not a model name, and on a Plus account it offers three: Instant, Medium and High. This guide names no models; they change too often. A good habit: Instant for quick drafts and everyday questions, Medium or High when a task needs more thought, such as planning a unit or untangling a hard problem. Availability changes over time, so OpenAI says to check the model picker for the options on your account.</p>
+      </div>
+    </div>
+
+  </div>
 </div>
 
 <!-- ══════════════════════════════════════════════════
