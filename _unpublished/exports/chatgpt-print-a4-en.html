@@ -3,8 +3,8 @@
   ChatGPT for educators: the A4 print guide, in English only.
   Every fact in it has an entry in the fact inventory
   (docs/guide-facts-chatgpt.md), and the comment above each page says what
-  the page does and what may change on it. The quick start says the same
-  in two pages; the suite checks that both name the same six features and
+  the page does and what may change on it. The quick start condenses it
+  into two pages; the suite checks that both name the same six features and
   the same two Choosewise addresses (scripts/tests/test_chatgpt_quick_start.py).
   Build the PDF with /usr/bin/python3 exports/build-chatgpt-pdf.py, which
   writes _unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf.
@@ -14,6 +14,9 @@
   The suite also checks every page number in the contents list against
   the rendered PDF (scripts/tests/test_guide_toc.py).
   Shared styles live in exports/_guide-print.css. Each page is one div.
+  Never type a greater-than sign inside an HTML comment; write → instead.
+  The suite reads a comment only up to its first greater-than sign, so the
+  rest of that comment would be checked as if it were text on the page.
 -->
 <html lang="en">
 <head>
@@ -534,7 +537,7 @@
   /* ─── Overview table (last page of Part 2) ───
      Three columns: the feature, your own account, a school account.
      Copied in shape from the Copilot guide's SKU table, in this guide's
-     colours. A row never splits across two pages. */
+     colors. A row never splits across two pages. */
   table.overview-table {
     width: 100%;
     border-collapse: collapse;
@@ -796,7 +799,7 @@
   <p>Estonia's national program, AI Leap, gave all high school teachers a paid version of ChatGPT or Gemini from August 2025, and students in grades 10 and 11 a learning app built on ChatGPT from January 2026. In its second year, 2026/27, the program covers all upper secondary grades, vocational schools and teachers of grades 5–9. Conversations are not used to train language models, are not visible to school staff, and are stored on servers in the European Union. The program's agreement with OpenAI expires in February 2027, and a procurement for the next provider is under way, with service planned from March 1, 2027. If the provider changes, conversation history, skills, plugins and other settings will not transfer automatically.</p>
 
   <h4>Kazakhstan</h4>
-  <p>Kazakhstan's education ministry provides ChatGPT Edu licenses free of charge: 100,000 for educators in preschool, school, and technical and vocational education, and 62,800 for teaching and administrative staff in higher education. The basis is a memorandum signed in November 2025 for at least 165,000 licenses a year over three years. Educational institutions work in a dedicated, protected workspace that complies with Kazakhstan's laws on information security and personal data.</p>
+  <p>Kazakhstan's education ministry provides ChatGPT Edu licenses free of charge. The basis is a memorandum signed in November 2025 for at least 165,000 licenses a year over three years, among them 100,000 for educators in preschool, school, and technical and vocational education, and 62,800 for teaching and administrative staff in higher education. Educational institutions work in a dedicated, protected workspace that complies with Kazakhstan's laws on information security and personal data.</p>
 
   <h4>Two other shapes</h4>
   <p>Not every national arrangement gives every teacher an account. <strong>Greece</strong> is an example of a pilot: ChatGPT Edu in 20 high schools, starting with teachers; teachers outside the pilot are not covered. <strong>Slovakia</strong> is an example of a government offer with several providers: since October 2026, a principal can request up to three tools for each staff member, ChatGPT, Mistral and, subject to availability, Gemini or Copilot, free for 12 months from activation. ChatGPT is one option in that offer; it is not a ChatGPT agreement for school teachers.</p>
@@ -821,7 +824,7 @@
     <li>Open your profile menu and select <strong>Settings</strong>, then <strong>Data controls</strong>.</li>
     <li>Turn off <strong>Improve the model for everyone</strong> ("Control whether your chats are used for model training").</li>
   </ol>
-  <p>Turning it off does not delete or hide your saved chats, and it applies to your account on the web and on mobile. From then on, new conversations are not used to train OpenAI's models.</p>
+  <p>Turning it off does not delete or hide your saved chats, and it applies to your account on the web and on mobile. From then on, new conversations are not used to train OpenAI's models, with one exception: rating an answer (Part 3).</p>
 
   <h4>2. Memory: Enable memory</h4>
   <ol class="steps">
@@ -923,7 +926,7 @@
     <ul class="example-list">
       <li><strong>A diagram for a worksheet:</strong> describe the water cycle with the labels your class uses, and ask for clean lines that print well in black and white.</li>
       <li><strong>A photo turned into a teaching visual:</strong> photograph a plant or an object on your desk and ask for a labeled cross-section.</li>
-      <li><strong>A revision poster:</strong> one topic and the five things to remember about it, as a single image for the classroom wall.</li>
+      <li><strong>A review poster:</strong> one topic and the five things to remember about it, as a single image for the classroom wall.</li>
       <li><strong>Illustrations for a story or a slide:</strong> a scene for a writing prompt, kept in the same style across a set.</li>
     </ul>
     <p>Every plan includes image creation in the countries and territories OpenAI supports. How many images you can make depends on the plan, and Free is limited. In Edu and Enterprise workspaces, access depends on your workspace permissions.</p>
@@ -1089,7 +1092,7 @@
 <div class="page">
   <span class="eyebrow">Part 2 · Where what you write goes</span>
   <h3 style="margin-top: 0;">At a glance: where what you write goes</h3>
-  <p>Apart from rating an answer and using a temporary chat (Parts 1 and 3), two things decide whether what you type in any of the six features is used for training: the account you are on and, on your own account, the switch Improve the model for everyone. Keep this page to hand when a colleague asks "but where does that one go?"</p>
+  <p>Apart from rating an answer and using a temporary chat (Parts 1 and 3), two things decide whether what you type in any of the six features is used for training: the account you are on and, on your own account, the switch Improve the model for everyone. Keep this page handy when a colleague asks "but where does that one go?"</p>
 
   <div class="processing-callout">
     <p class="processing-callout__title">The baseline</p>
