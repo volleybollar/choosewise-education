@@ -373,12 +373,7 @@ NO_QUICK_START = ("ai-for-students",)
 # som RECAPTURED_THIS_ROUND i test_capture_guide_baseline.py och
 # XFAIL_UNTIL_RECOUNTED i test_guide_toc.py. Mängden är PER PDF, inte
 # per guide: (guide, identitet).
-XFAIL_UNTIL_RERENDERED: set = {
-    # ChatGPT-skelettet bär sin markör med avsikt tills runda 2 renderar en
-    # ren guide; då töms båda posterna.
-    ("chatgpt", "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf"),
-    ("chatgpt", "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf"),
-}
+XFAIL_UNTIL_RERENDERED: set = set()
 
 
 def delivery_for(guide: str) -> dict:
@@ -417,7 +412,6 @@ NO_PAGE_CLAIM: dict = {
     # Intelligence Guide comes with this quick start"), vaktat av
     # test_every_quick_starts_page_count_claim_matches_its_rendered_main_guide
     # ovan. Se historiken för skälet till att posten fanns.
-    "chatgpt": "Skelettet i runda 1 påstår inget sidantal. Runda 2 skriver påståendet (med literalen 'Guide', se _PAGE_CLAIM) och stryker posten.",
 }
 
 # Ett tomt läge här är ett GILTIGT, ÅTERKOMMANDE tillstånd, inte

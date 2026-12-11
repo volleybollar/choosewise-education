@@ -22,8 +22,9 @@ _SPEC = importlib.util.spec_from_file_location(
 # De PDF:er den PÅGÅENDE rundan legitimt lade till eller renderade om och
 # därför fick röra facit. Töms och fylls om i varje ny runda — aldrig
 # radvis tillägg, för en lista som bara växer slutar vakta något.
-# Den här rundans poster är NYA nycklar: de lades till med
-# capture_guide_baseline.py --add, inte omfångades. De elva från
+# Den här rundans två PDF:er (ChatGPT-guiden och dess quick start)
+# lades först till med capture_guide_baseline.py --add och omfångades i
+# runda 2 med --only efter den färdiga omrenderingen. De elva från
 # språkbytet 2026-12-02 (amerikansk engelska, --force --only) är förra
 # rundans och står inte kvar.
 RECAPTURED_THIS_ROUND = [

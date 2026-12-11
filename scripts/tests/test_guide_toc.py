@@ -111,21 +111,20 @@ GUIDE_TOC = {
         },
     },
     # ChatGPT: fem rader, fem ankare, verifierade mot pdftotext-utskriften
-    # av skelettet 2026-12-04 (varje ankare träffar först på sin sida).
-    # Ankarna är SKELETTETS och väljs om i runda 2, när prosan är skriven.
+    # av den färdiga guiden 2026-12-11 (varje ankare träffar först på sin sida).
     "chatgpt": {
         "template": "_unpublished/exports/chatgpt-print-a4-en.html",
         "pdf": "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf",
         "toc_page": 2,
         "anchors": {
             "Part 1 · Get started":
-                "CHATGPT-SKELETON part one begins here",
+                "Which one you are on decides what happens to what you type, so start there",
             "Part 2 · Work smarter":
-                "CHATGPT-SKELETON part two begins here",
+                "Six features that change the teaching week, with classroom examples",
             "Part 3 · Data and the rules":
-                "CHATGPT-SKELETON part three begins here",
+                "what to leave out about students, and the rules that depend on where you work",
             "FAQ":
-                "CHATGPT-SKELETON questions begin here",
+                "Ten questions teachers and school leaders ask about",
             "About this guide":
                 "You may copy, share, and adapt this material for non-commercial purposes",
         },
