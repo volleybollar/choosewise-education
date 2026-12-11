@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <!--
   ChatGPT for educators: the A4 print guide, in English only.
-  This is the ROUND 1 SKELETON: cover, contents, part openers, FAQ heading
-  and closing page are in place, but the body text is written in round 2.
-  CHATGPT-SKELETON marks every placeholder line. While the marker is in the
-  PDF, the delivery check (scripts/tests/test_guide_delivery.py) holds the
-  PDF back; the suite counts that as an expected failure until round 2.
+  Every fact in it has an entry in the fact inventory
+  (docs/guide-facts-chatgpt.md), and the comment above each page says what
+  the page does and what may change on it. The quick start says the same
+  in two pages; the suite checks that both name the same six features and
+  the same two Choosewise addresses (scripts/tests/test_chatgpt_quick_start.py).
   Build the PDF with /usr/bin/python3 exports/build-chatgpt-pdf.py, which
   writes _unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf.
   The running footer (title and page number) is drawn by that script, not
@@ -590,19 +590,19 @@
 
 <!-- ══════════════════════════════════════════════════
      PAGE 1 — COVER
-     The front page. Change the lede, the three word pills (chosen from the six Part 2 features) and the month; the title stays.
+     The front page. Change the lede, the three word pills (chosen from the six Part 2 features) and the month; the title stays. The month is the month of the final rendering and must match the signature on the closing page.
      ══════════════════════════════════════════════════ -->
 <div class="page cover">
   <div>
     <span class="eyebrow">AI in Education · Practical Guide</span>
     <h1>ChatGPT</h1>
     <p class="cover__subtitle">for educators</p>
-    <p class="cover__lede">CHATGPT-SKELETON cover lede</p>
+    <p class="cover__lede">A practical guide for teachers and principals: which ChatGPT you are using, six features that change the teaching week, and what happens to what you type.</p>
 
     <div class="cover__mark">
-      <span class="cover__mark-chip">CHATGPT-SKELETON</span>
-      <span class="cover__mark-chip">CHATGPT-SKELETON</span>
-      <span class="cover__mark-chip">CHATGPT-SKELETON</span>
+      <span class="cover__mark-chip">Projects</span>
+      <span class="cover__mark-chip">Images</span>
+      <span class="cover__mark-chip">Study mode</span>
     </div>
   </div>
 
@@ -1379,10 +1379,12 @@
 </div>
 
 <!-- ══════════════════════════════════════════════════
-     PAGE 7 — CLOSING + LICENSE
-     Signature and license (and the bio, if Johan wants one). Keep the license sentence word for word; the fact guard checks it.
+     PAGE 25 — CLOSING + LICENSE
+     One closing line in the guide's own voice, signed by the line under it, then the license. No bio, by decision. The month in the signature is the month of the final rendering and must match the cover. Keep the license sentence word for word; the fact guard checks it.
      ══════════════════════════════════════════════════ -->
 <div class="page closing">
+  <p class="closing__quote">"The window looks the same on every account, so before you type, check which workspace you are in and take out what identifies a student."</p>
+
   <p class="closing__signature">— Johan Lindström, December 2026</p>
   <p class="closing__attr">choosewise.education</p>
 
