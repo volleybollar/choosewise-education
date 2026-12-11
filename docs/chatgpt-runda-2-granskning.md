@@ -189,10 +189,10 @@ som posterna kräver ("According to OpenAI"). Tre ställen sticker ut:
 
 ### 2. Förbehåll som kan läsas fel
 
-- **s. 9** "From then on, new conversations are not used to train OpenAI's models." Det är
-  OpenAIs egna ord, men meningen står utan undantaget för tumme upp eller ned, som kommer först
-  på sidan 17 och förklaras på sidan 19. En lärare som bara läser Del 1 kan tro att reglaget
-  räcker. Förslag: lägg till "(rating an answer is the exception, Part 3)".
+- **s. 9, åtgärdat.** "From then on, new conversations are not used to train OpenAI's models."
+  stod utan undantaget för tumme upp eller ned, som kom först på sidan 17 och förklaras på sidan
+  19. En lärare som bara läste Del 1 kunde tro att reglaget räckte. Meningen slutar nu ", with
+  one exception: rating an answer (Part 3)." Här finns inget kvar för dig att ta ställning till.
 - **Datumen** (alla daterade, alla sanna vad som än händer):
   - Teachers gratis till juni 2028: s. 7 och FAQ 1, båda "As of December 2026".
   - Estlands avtal till februari 2027: s. 8, med datumet i meningen och sidans "examples as of
@@ -244,17 +244,39 @@ det (s. 9, 16, 19, FAQ 6), och "does not create or update memories" står aldrig
 
 ---
 
+## Text som testerna låser
+
+Några formuleringar är låsta av testsviten. Ändrar du en av dem blir sviten röd, och det är
+meningen: testerna ser till att guiden, innehållsförteckningen och quick starten säger samma sak.
+Vill du ändra en sådan formulering ändrar vi testet eller vaktraden i samma veva.
+
+- **Innehållsförteckningens ankare** (`scripts/tests/test_guide_toc.py`): ingresserna på de tre
+  delarnas förstasidor, FAQ-ingressens "questions teachers and school leaders ask about" och
+  licensmeningen på sista sidan. FAQ-ankaret saknar talet "Ten", så du kan lägga till eller stryka
+  en fråga utan att något blir rött.
+- **Vaktraderna i inventeringen** (`docs/guide-facts-chatgpt.md`) som måste stå ordagrant i
+  guiden, bland dem "free through June 2028", "Instant, Medium or High" i FAQ 10, OpenAIs mening
+  om "a workspace labeled Personal …", rubriken "Three things to check where you work" och
+  skärmens etiketter och citat.
+- **De sex funktionsnamnen** (`scripts/tests/test_chatgpt_quick_start.py`): Projects, Images,
+  Study mode, Deep research, Voice och Memory, i den ordningen, i Del 2:s rubriker, i tabellen på
+  sidan 17 och på quick startens kort. Byter en funktion namn ska det ske på alla tre ställena
+  samtidigt.
+
+---
+
 ## Fakta
 
-- **Testsviten**, körd i en orörd utcheckning av `b6f87c51`: 3288 passed, 1 skipped,
-  17 deselected (test_prompt_pdf_parity.py, som planens svitkommando anger), 0 failed, 0 xfailed,
-  0 xpassed. Den enda överhoppade är avsiktlig: testet gäller quick starts som inte
+- **Testsviten**, körd efter slutgranskningens rättelser, vid `59add345`: 3291 passed,
+  1 skipped, 17 deselected (test_prompt_pdf_parity.py, som planens svitkommando anger), 0 failed,
+  0 xfailed, 0 xpassed. Den enda överhoppade är avsiktlig: testet gäller quick starts som inte
   anger guidens sidantal, och den listan är tom nu när quick starten skriver "25-page".
 - **Sidantal:** guiden 25 (lika med antalet sidor i mallen), quick starten 2.
 - **Filsvepet** (`git diff --name-only main...HEAD`, allt utanför `_unpublished/`, `docs/`,
-  `scripts/` och `exports/`): *inget publicerat rört*. 14 filer ändrade på grenen, alla i de
+  `scripts/` och `exports/`): *inget publicerat rört*. 15 filer ändrade på grenen, alla i de
   tillåtna mapparna.
 - **Inventeringen:** 75 poster, `belagt` 60, `obelagt` 6, `motstridigt` 2, `inaktuellt` 7.
-  Oförändrad sedan slutkontrollen samma dag.
+  Posterna är oförändrade sedan slutkontrollen samma dag. Vaktblocket har fått sex rader till,
+  för skärmtexter som guiden citerar.
 - **PDF:erna:** guiden 5,7 MB, i nivå med Apple-guiden (6,0 MB) och Copilot-guiden (6,5 MB);
   quick starten 0,2 MB. Inga feta typsnitt inbäddade.
