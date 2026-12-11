@@ -582,10 +582,38 @@ def test_geminis_cover_and_closing_carry_the_rounds_date():
     assert "Johan Lindström, April 2026" not in flat
 
 
+# PDF:er i någon guides `untouched` som den här grenen renderar om MED FLIT.
+# 2026-12-11: Johan bad att strecken i punktlistorna skulle rättas i alla
+# guider, också de svenska. Listan töms i nästa runda: när grenen är mergad
+# är bascommiten den nya filen, vakten håller igen, och
+# `test_the_rerendered_on_purpose_list_cannot_rot` blir röd tills posten
+# stryks.
+RERENDERED_ON_PURPOSE: set = {
+    "_unpublished/assets/pdfs/guides/apple-intelligence-guide-sv.pdf",
+    "_unpublished/assets/pdfs/guides/copilot-guide-sv.pdf",
+}
+
+
 def _untouched_cases():
     for guide, cfg in GUIDE_DELIVERY.items():
         for rel in cfg["untouched"]:
+            if rel in RERENDERED_ON_PURPOSE:
+                continue
             yield pytest.param(guide, rel, id=f"{guide}:{rel.rsplit('/', 1)[-1]}")
+
+
+@pytest.mark.parametrize("rel", sorted(RERENDERED_ON_PURPOSE))
+def test_the_rerendered_on_purpose_list_cannot_rot(rel):
+    """Ett undantag får bara stå kvar så länge filen faktiskt skiljer sig
+    från bascommiten; annars är det en vakt som tyst har stängts av."""
+    assert any(rel in cfg["untouched"] for cfg in GUIDE_DELIVERY.values()), \
+        f"{rel} står inte i någon guides `untouched` — fel sökväg?"
+    committed = subprocess.run(
+        ["git", "show", f"{_merge_base()}:{rel}"],
+        capture_output=True, check=True, cwd=fp.ROOT).stdout
+    assert hashlib.sha256(committed).hexdigest() != \
+           hashlib.sha256((fp.ROOT / rel).read_bytes()).hexdigest(), \
+        f"{rel} är byte-identisk med bascommiten igen — stryk den ur RERENDERED_ON_PURPOSE"
 
 
 @pytest.mark.parametrize("guide,rel", list(_untouched_cases()))
