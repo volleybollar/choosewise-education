@@ -331,19 +331,38 @@ GUIDE_DELIVERY = {
             "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf",
             "_unpublished/assets/pdfs/guides/chatgpt-quick-start-en.pdf",
         ),
-        # Markören står i skelettet med avsikt och gör listan unik för
-        # guiden (test_each_guides_forbidden_list_is_its_own). Övriga
-        # strängar är inventeringens `borttaget`-rader (docs/guide-facts-
-        # chatgpt.md, vaktblocket), alla mätta på noll i BÅDA PDF:erna med
-        # den här filens egen `_flat`: June 2027, Study and learn,
-        # select agent mode, App Directory, September 25, 2026,
-        # February 11, 2027, build your own GPT, publish it to the GPT
-        # Store. De gör listan till en riktig vakt när markören är borta.
+        # Markören står först i listan med avsikt och gör den unik för
+        # guiden (test_each_guides_forbidden_list_is_its_own); den är borta
+        # ur de färdiga PDF:erna men kvar som ankare. Resten i tre grupper,
+        # alla mätta på noll i BÅDA PDF:erna med den här filens egen `_flat`:
+        #  1. Inventeringens `borttaget`-rader (docs/guide-facts-chatgpt.md,
+        #     vaktblocket): O11 June 2027, O52 Study and learn, O57 select
+        #     agent mode, O60 App Directory, O65 September 25, 2026 och
+        #     February 11, 2027, O66 build your own GPT, O67 publish it to
+        #     the GPT Store, och Johans beslut 2026-12-05: O02 `$` (inga
+        #     belopp), O68 GPT-6 och O69 GPT-5 (inga modellnamn), O32
+        #     Include your audio recordings, O73 Study Codes (gement c).
+        #  2. Rundans strykningar, de formuleringar skrivandet rättade efter
+        #     granskningen och som inte får komma tillbaka: Task 2 (sidan 8
+        #     Slovakien, sidan 9 reglagerutan), Task 4 (sidan 19 rubriken och
+        #     tillfällig chatt, sidan 22 högriskexemplet), Task 8-listan
+        #     (sidan 21 åldersraden).
+        #  3. Orden som medvetet INTE står här, för guiden använder dem
+        #     lagligt: `ChatGPT`, `GPT` (GPTs pensioneras, nämns i Del 2) och
+        #     `Study` (läget Study och "Study codes").
         "forbidden": (
             "CHATGPT-SKELETON",
             "June 2027", "Study and learn", "select agent mode",
             "App Directory", "September 25, 2026", "February 11, 2027",
             "build your own GPT", "publish it to the GPT Store",
+            "$", "GPT-6", "GPT-5", "Include your audio recordings",
+            "Study Codes",
+            "not the subject of a national agreement",
+            "None of them does the job of the others",
+            "Training: on until you turn it off",
+            "don't want kept at all",
+            "high-risk examples are about decisions on students",
+            "Each account shows its range",
         ),
         # Ingen svensk fil.
         "untouched": (),
