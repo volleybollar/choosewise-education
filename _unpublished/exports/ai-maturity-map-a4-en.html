@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AI Maturity Map — AI with judgment</title>
+<!--
+  AI Maturity Map: den engelska versionen av AI-mognadskartan (AI med omdöme,
+  verktyget för huvudmän och ledningsgrupper).
+  Källa: ~/Projekt/Choosewise/workshops/mognadskarta-sv.html. Byggs till PDF av
+  exports/build-ai-with-judgment-pdf.py. Ändra texten här och kör skriptet igen.
+
+  Anpassat för läsare utanför Sverige:
+  - "Huvudman/kommun" heter "district" genom hela kartan. En rad under rubriken
+    säger att det betyder den som driver skolorna (district, trust, municipality
+    eller school group).
+  - "GDPR-granskning" heter "privacy review", med en fotnot som nämner FERPA och
+    COPPA (USA) och GDPR (Europa).
+  - "Nationella initiativ" heter "state or national initiatives".
+
+  Sidan är en A4 i liggande format, i fyra delar:
+  1. Huvudet: kartans namn och frågan den besvarar.
+  2. Mognadsmatrisen: fem dimensioner gånger fem nivåer.
+  3. Profilen (ring in nivån) och nästa steg (åtgärder att fylla i).
+  4. Sidfoten: fotnot, avsändare och underlag.
+
+  Färger och typsnitt kommer från den delade stilmallen _guide-print.css (Blueprint).
+  Skriv aldrig in egna hexfärger här: testerna stoppar det.
+-->
+<link rel="stylesheet" href="../../exports/_guide-print.css">
+<style>
+/* ── Sidan: A4 liggande ── */
+@page { size: A4 landscape; margin: 0; }
+html, body { background: var(--color-bg); }
+body { font-family: var(--font-body); color: var(--color-text-soft); font-size: 8.6pt; line-height: 1.35; }
+strong, b { font-weight: 500; }
+.page { width: 297mm; height: 210mm; padding: 11mm 14mm 9mm; display: flex; flex-direction: column; gap: 3.5mm; overflow: hidden; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 500; color: var(--color-text); }
+
+/* ── 1. Huvudet ── */
+.top { display: grid; grid-template-columns: auto 1fr; gap: 12mm; align-items: end; border-bottom: 0.6mm solid var(--color-accent); padding-bottom: 3.5mm; }
+.kicker { font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: var(--color-highlight-ink); font-weight: 500; margin-bottom: 1.5mm; }
+h1 { font-size: 28pt; font-weight: 300; letter-spacing: -.02em; line-height: 1; }
+.lede { font-size: 11pt; color: var(--color-text); text-align: right; max-width: 160mm; justify-self: end; }
+
+/* ── 2. Matrisen ── */
+.matrix-title { display: flex; justify-content: space-between; align-items: baseline; gap: 8mm; }
+.matrix-title h2 { font-size: 11.5pt; }
+.matrix-title p { font-size: 8.2pt; color: var(--color-text-muted); }
+table { width: 100%; border-collapse: separate; border-spacing: 1.2mm 0; margin: 0 -1.2mm; table-layout: fixed; }
+th, td { text-align: left; vertical-align: top; padding: 2mm 2.6mm; }
+th { font-size: 8.4pt; font-weight: 500; border-radius: 1.2mm 1.2mm 0 0; }
+th small { display: block; font-size: 6.8pt; letter-spacing: .1em; text-transform: uppercase; font-weight: 500; opacity: .8; }
+th.dim { width: 47mm; background: none; color: var(--color-text-muted); vertical-align: bottom; font-size: 7pt; letter-spacing: .1em; text-transform: uppercase; }
+/* Nivåernas rubriker blir mörkare från nivå 1 till nivå 5, samma trappa som i WISE-AI. */
+th.n1 { background: var(--color-bg-alt); color: var(--color-text); }
+th.n2 { background: color-mix(in srgb, var(--color-accent) 18%, var(--color-bg)); color: var(--color-text); }
+th.n3 { background: color-mix(in srgb, var(--color-accent) 36%, var(--color-bg)); color: var(--color-text); }
+th.n4 { background: color-mix(in srgb, var(--color-accent) 72%, var(--color-bg)); color: var(--color-dark-text); }
+th.n5 { background: var(--color-deep); color: var(--color-dark-text); }
+td { font-size: 8.3pt; color: var(--color-text); border-top: 0.3mm solid var(--color-border); background: var(--color-bg); }
+tbody tr:nth-child(odd) td { background: color-mix(in srgb, var(--color-bg-alt) 55%, var(--color-bg)); }
+td.dim strong { display: block; font-size: 9pt; color: var(--color-text); }
+td.dim span { font-size: 7.9pt; color: var(--color-text-soft); }
+.mark { color: var(--color-highlight-ink); }
+
+/* ── 3. Profilen och nästa steg ── */
+/* Panelerna tar sin naturliga höjd. Allt överblivet utrymme hamnar ovanför fotnoten, så att den aldrig krockar med panelerna. */
+.bottom { display: grid; grid-template-columns: 86mm 1fr; gap: 6mm; }
+.panel { border: 0.3mm solid var(--color-border); border-radius: 1.5mm; padding: 3mm 4mm; display: flex; flex-direction: column; gap: 2mm; }
+.panel h2 { font-size: 10.5pt; }
+.panel h2 span { font-weight: 400; color: var(--color-text-muted); }
+.profile { list-style: none; display: flex; flex-direction: column; gap: 1.9mm; }
+.profile li { display: grid; grid-template-columns: 1fr auto; align-items: center; font-size: 8.4pt; color: var(--color-text); }
+.dots { display: flex; gap: 2mm; }
+.dots span { width: 5mm; height: 5mm; border-radius: 50%; border: 0.3mm solid var(--color-accent); color: var(--color-accent); display: grid; place-items: center; font-size: 7pt; }
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 3mm 8mm; }
+.action { display: grid; grid-template-columns: 17mm 1fr; row-gap: 4.2mm; align-items: end; font-size: 7.4pt; letter-spacing: .08em; text-transform: uppercase; color: var(--color-text-muted); }
+.action span:nth-child(even) { border-bottom: 0.3mm solid var(--color-text-muted); height: 5mm; }
+
+/* ── 4. Sidfoten ── */
+.foot { display: flex; justify-content: space-between; align-items: baseline; gap: 8mm; border-top: 0.3mm solid var(--color-border); padding-top: 2mm; font-size: 7.2pt; color: var(--color-text-muted); }
+.note { font-size: 7.2pt; color: var(--color-text-muted); margin-top: auto; }
+</style>
+</head>
+<body>
+<section class="page">
+
+  <!-- 1. Huvudet -->
+  <header class="top">
+    <div>
+      <div class="kicker">AI with judgment · for district and school leaders</div>
+      <h1>AI Maturity Map</h1>
+    </div>
+    <p class="lede">Where does our district stand, and what do we do next? Rate each dimension, then agree on the actions that come first.</p>
+  </header>
+
+  <!-- 2. Mognadsmatrisen -->
+  <div class="matrix-title">
+    <h2>The maturity matrix: rate your district on each dimension</h2>
+    <p>"District" means whoever runs your schools: a district, a trust, a municipality or a school group.</p>
+  </div>
+  <table>
+    <thead>
+      <tr>
+        <th class="dim">Dimension</th>
+        <th class="n1"><small>Level 1</small>Unaware</th>
+        <th class="n2"><small>Level 2</small>Aware</th>
+        <th class="n3"><small>Level 3</small>Experimenting</th>
+        <th class="n4"><small>Level 4</small>Integrated</th>
+        <th class="n5"><small>Level 5</small>Leading</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="dim"><strong>1. Governance and policy</strong><span>Have we decided how AI should be used, and by whom?</span></td>
+        <td>No rules on AI</td>
+        <td>Principals discuss it, but there is no shared direction</td>
+        <td>A consistent policy at individual schools, but none at district level</td>
+        <td>A district-wide AI policy is adopted</td>
+        <td>The policy is revised regularly and shared with other districts</td>
+      </tr>
+      <tr>
+        <td class="dim"><strong>2. Professional development</strong><span>Can our teachers make well-founded decisions about AI?</span></td>
+        <td>No planned professional development</td>
+        <td>Occasional voluntary workshops</td>
+        <td>Structured professional development for interested teachers</td>
+        <td>Required professional development for all teachers</td>
+        <td>Teachers lead each other's professional development, and in-house expertise grows</td>
+      </tr>
+      <tr>
+        <td class="dim"><strong>3. Infrastructure and legal</strong><span>Are our tools legal, secure and equitable?</span></td>
+        <td>No one knows which AI tools are in use</td>
+        <td>An inventory is under way</td>
+        <td>A privacy review<span class="mark">*</span> of the main tools is complete</td>
+        <td>An approved tool list and an established procurement process</td>
+        <td>Proactive procurement and a part in state or national initiatives</td>
+      </tr>
+      <tr>
+        <td class="dim"><strong>4. Teaching and learning</strong><span>Does AI reach the classroom in a deliberate way?</span></td>
+        <td>AI use goes unchecked</td>
+        <td>Teachers try AI on their own initiative</td>
+        <td>Pilot classes with support</td>
+        <td>School-wide guidelines for AI in teaching</td>
+        <td>All teachers use a structured decision framework, such as WISE-AI</td>
+      </tr>
+      <tr>
+        <td class="dim"><strong>5. Evaluation and equity</strong><span>Do we know whether it works, and for every student?</span></td>
+        <td>No follow-up</td>
+        <td>Informal sharing of experience</td>
+        <td>A survey of teachers on how they use AI</td>
+        <td>Regular follow-up of AI use and student outcomes</td>
+        <td>An equity analysis maps the AI gaps between schools and student groups</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <!-- 3. Profilen och nästa steg -->
+  <div class="bottom">
+    <div class="panel">
+      <h2>Our profile <span>· circle the current level</span></h2>
+      <ul class="profile">
+        <li>1. Governance and policy<span class="dots"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></span></li>
+        <li>2. Professional development<span class="dots"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></span></li>
+        <li>3. Infrastructure and legal<span class="dots"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></span></li>
+        <li>4. Teaching and learning<span class="dots"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></span></li>
+        <li>5. Evaluation and equity<span class="dots"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></span></li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h2>Next steps <span>· priority actions</span></h2>
+      <div class="actions">
+        <div class="action"><span>Dimension</span><span></span><span>Action</span><span></span><span>Owner</span><span></span><span>Done by</span><span></span></div>
+        <div class="action"><span>Dimension</span><span></span><span>Action</span><span></span><span>Owner</span><span></span><span>Done by</span><span></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Sidfoten -->
+  <p class="note"><span class="mark">*</span> Privacy review: each tool checked against the data protection law that applies where you work, such as FERPA and COPPA in the US or the GDPR in Europe.</p>
+  <footer class="foot">
+    <span>© 2026 Johan Lindström · choosewise.education · AI with judgment</span>
+    <span>Based on UNESCO, OECD, TeachAI, EDodo and Nordic education policy, 2024–2026</span>
+  </footer>
+
+</section>
+</body>
+</html>

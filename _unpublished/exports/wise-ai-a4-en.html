@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>WISE-AI — AI with judgment</title>
+<!--
+  WISE-AI: den engelska versionen av RÄTT-AI (AI med omdöme, verktyget för lärare).
+  Källa: ~/Projekt/Choosewise/workshops/ratt-ai-sv.html. Byggs till PDF av
+  exports/build-ai-with-judgment-pdf.py. Ändra texten här och kör skriptet igen.
+
+  Sidan är en A4 i liggande format, i tre delar:
+  1. Huvudet: verktygets namn och vad det är till för.
+  2. Vänster spalt: WISE-cykeln (ramverket som skalan bygger på).
+     Höger del: AI-skalan, en kolumn per nivå 0–4. Överst i kolumnen står vad
+     nivån betyder, under den frågorna att ställa innan man väljer nivån.
+     (I den svenska versionen låg beskrivningar och frågor i två separata rader.)
+  3. Sidfoten: kärnmeningen och avsändaren.
+
+  Färger och typsnitt kommer från den delade stilmallen _guide-print.css (Blueprint).
+  Skriv aldrig in egna hexfärger här: testerna stoppar det.
+-->
+<link rel="stylesheet" href="../../exports/_guide-print.css">
+<style>
+/* ── Sidan: A4 liggande, allt luftrum sätts här och inte i PDF-skriptet ── */
+@page { size: A4 landscape; margin: 0; }
+html, body { background: var(--color-bg); }
+body { font-family: var(--font-body); color: var(--color-text-soft); font-size: 9.4pt; line-height: 1.4; }
+strong, b { font-weight: 500; }
+.page { width: 297mm; height: 210mm; padding: 13mm 16mm 11mm; display: flex; flex-direction: column; gap: 5mm; overflow: hidden; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 500; color: var(--color-text); }
+
+/* ── 1. Huvudet ── */
+.top { display: grid; grid-template-columns: auto 1fr; gap: 12mm; align-items: end; border-bottom: 0.6mm solid var(--color-accent); padding-bottom: 4mm; }
+.kicker { font-size: 7.5pt; letter-spacing: .12em; text-transform: uppercase; color: var(--color-highlight-ink); font-weight: 500; margin-bottom: 1.5mm; }
+h1 { font-size: 30pt; font-weight: 300; letter-spacing: -.02em; line-height: 1; }
+.lede { font-size: 11.5pt; color: var(--color-text); text-align: right; max-width: 150mm; justify-self: end; }
+
+/* ── 2. Kroppen: cykeln till vänster, skalan till höger ── */
+.body { display: grid; grid-template-columns: 62mm 1fr; gap: 9mm; flex: 1; min-height: 0; }
+
+/* WISE-cykeln. Ringarna och bokstäverna färgas med klasser, så att färgen kommer ur variablerna. */
+.cycle { display: flex; flex-direction: column; gap: 3mm; }
+.cycle svg { width: 56mm; height: 56mm; align-self: center; }
+.arc { fill: none; stroke: var(--color-accent); stroke-width: 3; opacity: .5; }
+.arrow { fill: var(--color-accent); opacity: .6; }
+.ring { fill: var(--color-bg); stroke: var(--color-accent); stroke-width: 2.5; }
+.ring--s { stroke: var(--color-highlight); }
+.ring-letter { font-family: var(--font-display); font-size: 46px; font-weight: 500; fill: var(--color-accent); }
+.ring-letter--s { fill: var(--color-highlight-ink); }
+.center-word { font-family: var(--font-quote); font-style: italic; font-size: 40px; fill: var(--color-text-soft); }
+.frame { font-size: 9pt; color: var(--color-text-soft); }
+.steps { list-style: none; display: flex; flex-direction: column; gap: 2.4mm; }
+.steps li { display: grid; grid-template-columns: 6mm 1fr; gap: 2mm; font-size: 9.2pt; }
+.steps .letter { font-family: var(--font-display); font-size: 14pt; font-weight: 500; line-height: 1; color: var(--color-accent); }
+.steps .letter--s { color: var(--color-highlight-ink); }
+.steps strong { display: block; color: var(--color-text); font-size: 9.6pt; }
+
+/* AI-skalan: fem kolumner som blir mörkare från nivå 0 till nivå 4.
+   Huvudet i varje kolumn har fast höjd, så att frågorna börjar på samma höjd i alla fem. */
+.scale { display: flex; flex-direction: column; gap: 2.5mm; min-height: 0; }
+.scale h2 { font-size: 13pt; }
+.scale h2 span { font-weight: 400; color: var(--color-text-muted); }
+.levels { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 3mm; flex: 1; min-height: 0; }
+.level { display: flex; flex-direction: column; border: 0.3mm solid var(--color-border); border-radius: 1.5mm; overflow: hidden; background: var(--color-bg); }
+.level-head { padding: 3mm 3.5mm 3.2mm; display: flex; flex-direction: column; gap: 1.2mm; height: 55mm; }
+.level-head .num { font-size: 22pt; font-weight: 300; line-height: 1; }
+.level-head h3 { font-size: 11pt; color: inherit; }
+.level-head p { font-size: 9.2pt; }
+/* Bakgrunden blandas av accentfärgen och papperet, så att skalan syns som en trappa. */
+.l0 .level-head { background: var(--color-bg-alt); color: var(--color-text); }
+.l1 .level-head { background: color-mix(in srgb, var(--color-accent) 18%, var(--color-bg)); color: var(--color-text); }
+.l2 .level-head { background: color-mix(in srgb, var(--color-accent) 36%, var(--color-bg)); color: var(--color-text); }
+.l3 .level-head { background: color-mix(in srgb, var(--color-accent) 72%, var(--color-bg)); color: var(--color-dark-text); }
+.l4 .level-head { background: var(--color-deep); color: var(--color-dark-text); }
+.level-ask { padding: 3.5mm 3.5mm; display: flex; flex-direction: column; gap: 2mm; }
+.level-ask .label { font-size: 7pt; letter-spacing: .1em; text-transform: uppercase; color: var(--color-highlight-ink); font-weight: 500; }
+.level-ask ul { list-style: none; display: flex; flex-direction: column; gap: 2.4mm; font-size: 9.2pt; color: var(--color-text); }
+.level-ask li { padding-left: 3mm; position: relative; }
+.level-ask li::before { content: ""; position: absolute; left: 0; top: 2mm; width: 1.2mm; height: 1.2mm; border-radius: 50%; background: var(--color-highlight); }
+
+/* ── 3. Sidfoten ── */
+.foot { display: flex; justify-content: space-between; align-items: baseline; border-top: 0.3mm solid var(--color-border); padding-top: 2.5mm; }
+.quote { font-family: var(--font-quote); font-style: italic; font-size: 13pt; color: var(--color-accent); }
+.attr { font-size: 7.5pt; color: var(--color-text-muted); }
+</style>
+</head>
+<body>
+<section class="page">
+
+  <!-- 1. Huvudet -->
+  <header class="top">
+    <div>
+      <div class="kicker">AI with judgment · for teachers</div>
+      <h1>WISE-AI</h1>
+    </div>
+    <p class="lede">A decision tool for teachers: the right degree of AI at the right time.</p>
+  </header>
+
+  <div class="body">
+
+    <!-- 2a. WISE-cykeln -->
+    <div class="cycle">
+      <svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The WISE cycle: Weigh, Inspect, Select, Evaluate, with professional judgment at the center">
+        <defs>
+          <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+            <path class="arrow" d="M 0 1 L 10 5 L 0 9 z"/>
+          </marker>
+        </defs>
+        <path class="arc" d="M 375.24 93.27 A 220 220 0 0 1 506.74 224.76" marker-end="url(#arrow)"/>
+        <path class="arc" d="M 506.74 375.24 A 220 220 0 0 1 375.24 506.73" marker-end="url(#arrow)"/>
+        <path class="arc" d="M 224.76 506.73 A 220 220 0 0 1 93.27 375.24" marker-end="url(#arrow)"/>
+        <path class="arc" d="M 93.27 224.76 A 220 220 0 0 1 224.76 93.27" marker-end="url(#arrow)"/>
+        <circle class="ring" cx="300" cy="80" r="56"/><text class="ring-letter" x="300" y="96" text-anchor="middle">W</text>
+        <circle class="ring" cx="520" cy="300" r="56"/><text class="ring-letter" x="520" y="316" text-anchor="middle">I</text>
+        <circle class="ring ring--s" cx="300" cy="520" r="56"/><text class="ring-letter ring-letter--s" x="300" y="536" text-anchor="middle">S</text>
+        <circle class="ring" cx="80" cy="300" r="56"/><text class="ring-letter" x="80" y="316" text-anchor="middle">E</text>
+        <text class="center-word" x="300" y="290" text-anchor="middle">Professional</text>
+        <text class="center-word" x="300" y="336" text-anchor="middle">judgment</text>
+      </svg>
+      <p class="frame">WISE-AI builds on The WISE Framework for Education. Run the cycle first: the scale comes in when Select points toward AI.</p>
+      <ol class="steps">
+        <li><span class="letter">W</span><span><strong>Weigh the learning goal</strong>What should students learn?</span></li>
+        <li><span class="letter">I</span><span><strong>Inspect what the subject requires</strong>What does this subject and content call for?</span></li>
+        <li><span class="letter letter--s">S</span><span><strong>Select the right tool</strong>AI is one option among many.</span></li>
+        <li><span class="letter">E</span><span><strong>Evaluate the outcome</strong>Did it work? Adjust and run the cycle again.</span></li>
+      </ol>
+    </div>
+
+    <!-- 2b. AI-skalan: en kolumn per nivå, med frågorna under -->
+    <div class="scale">
+      <h2>The AI scale <span>· when Select points toward AI</span></h2>
+      <div class="levels">
+
+        <div class="level l0">
+          <div class="level-head"><span class="num">0</span><h3>No AI</h3><p>The task calls for human work without any AI support.</p></div>
+          <div class="level-ask"><span class="label">Ask first</span><ul>
+            <li>Does the task need mental effort that AI would short-circuit?</li>
+            <li>Is the learning about a process rather than a product?</li>
+            <li>Does the student need to show the skill without support?</li>
+          </ul></div>
+        </div>
+
+        <div class="level l1">
+          <div class="level-head"><span class="num">1</span><h3>AI behind the scenes</h3><p>The teacher uses AI to plan. Students work without AI.</p></div>
+          <div class="level-ask"><span class="label">Ask first</span><ul>
+            <li>Does AI save me time without changing what students learn?</li>
+            <li>Is this teacher work that students don't need to see?</li>
+          </ul></div>
+        </div>
+
+        <div class="level l2">
+          <div class="level-head"><span class="num">2</span><h3>AI as a source</h3><p>Students use AI as one information tool among several and check what it says.</p></div>
+          <div class="level-ask"><span class="label">Ask first</span><ul>
+            <li>Can students evaluate AI-generated content the way they evaluate any other source?</li>
+            <li>Is checking sources part of the grading criteria?</li>
+          </ul></div>
+        </div>
+
+        <div class="level l3">
+          <div class="level-head"><span class="num">3</span><h3>AI as a thinking partner</h3><p>Students work with AI, but the reasoning in the final product is their own.</p></div>
+          <div class="level-ask"><span class="label">Ask first</span><ul>
+            <li>Is it clear what the student owns and what AI contributes?</li>
+            <li>Can the student explain the reasoning without AI?</li>
+          </ul></div>
+        </div>
+
+        <div class="level l4">
+          <div class="level-head"><span class="num">4</span><h3>AI as the main tool</h3><p>AI drives the process. The focus is AI literacy: prompting, checking and critical evaluation.</p></div>
+          <div class="level-ask"><span class="label">Ask first</span><ul>
+            <li>Is AI literacy (prompting, checking, iterating) the actual learning goal?</li>
+            <li>Is there a follow-up where the student's own understanding is tested without AI?</li>
+          </ul></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Sidfoten -->
+  <footer class="foot">
+    <span class="quote">Professional judgment, always at the center</span>
+    <span class="attr">© 2026 Johan Lindström · choosewise.education · AI with judgment</span>
+  </footer>
+
+</section>
+</body>
+</html>
