@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<!--
+  Bilder av resursbiblioteket i Skool (kurs 13): alla guider och verktyg,
+  ordnade i fyra grupper, med de verkliga omslagen.
+
+  En källfil, tre versioner:
+    ?v=about  ljus, 1920 × 1080, till About-sidan i Skool (samma stil som classroom-about.png)
+    ?v=feed   mörkblå, 1080 × 1350, till inlägg på LinkedIn och Instagram
+    ?v=wide   mörkblå, 1200 × 630, till länkförhandsvisningar och säljsidor
+
+  Byggs till PNG med:  /usr/bin/python3 scripts/build-skool-library.py
+  Förhandsgranska via en lokal server (file:// laddar inte typsnitten), t.ex.
+    python3 -m http.server 8765   och öppna
+    http://localhost:8765/exports/skool-library.html?v=about
+
+  Innehållet (grupper, omslag och siffror) står på ett ställe: DATA längst ned.
+  Ändra där när en guide tillkommer, och uppdatera siffrorna.
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Choosewise Resource Library</title>
+<!-- Sajtens egna typsnitt (Hanken Grotesk + Instrument Serif) -->
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<style>
+  /* Blueprint-färgerna, samma värden som tokens.css */
+  :root {
+    --paper: #FBFAF8; --ink: #0C1A2E; --soft: #4E5A68; --line: #DDE3EA;
+    --blue: #0B3A6F; --deep: #07284D; --copper: #C2793A; --copper-ink: #9C5A24;
+    --on-dark: #EFF2F6; --on-dark-soft: #B9C7D8; --copper-on-dark: #E8C9A8;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { overflow: hidden; }
+  body { font-family: 'Hanken Grotesk', -apple-system, sans-serif; }
+
+  /* Bara den version som valts i adressen visas. Varje version har sin egen storlek.
+     Body får klassen v-<version> (inte bara <version>), annars ärver body
+     versionens egna stilar, som marginalerna, och allt förskjuts. */
+  .version { display: none; }
+  body.v-about .about, body.v-feed .feed, body.v-wide .wide { display: flex; }
+  body.v-about { width: 1920px; height: 1080px; }
+  body.v-feed  { width: 1080px; height: 1350px; }
+  body.v-wide  { width: 1200px; height: 630px; }
+
+  /* ===== GEMENSAMT: märket, grupperna, omslagen och siffrorna ===== */
+  .brand { display: flex; align-items: center; font-weight: 600; letter-spacing: -0.5px; }
+  .brand img { display: block; }
+  .tag { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; }
+
+  .group { display: flex; flex-direction: column; min-width: 0; }
+  .group-title { font-weight: 500; }
+  .group-note { font-weight: 400; }
+
+  /* Omslagen läggs ut av skriptet längst ned: i sin egen bredd med luft emellan
+     när de får plats, annars lätt överlappande som en solfjäder. */
+  .covers { position: relative; }
+  .covers img { position: absolute; top: 0; display: block; border-radius: 4px;
+                box-shadow: 0 8px 20px rgba(7, 40, 77, .24), 0 0 0 1px rgba(12, 26, 46, .06); }
+
+  .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .stat b { display: block; font-weight: 300; line-height: 1; font-variant-numeric: tabular-nums; }
+
+  /* ===== ABOUT: ljus, 1920 × 1080 =====
+     Rubrikraden, fyra grupper i två rader och siffrorna står som en grupp mitt
+     i bilden, med lika mycket luft ovanför som under. Allt är 1760 px brett. */
+  .about { width: 1920px; height: 1080px; background: var(--paper); color: var(--ink);
+           flex-direction: column; align-items: center; justify-content: center; gap: 46px; }
+  .about .head { width: 1760px; display: flex; align-items: center; justify-content: space-between; }
+  .about .brand { gap: 20px; font-size: 52px; }
+  .about .brand img { width: 64px; border-radius: 13px; }
+  .about .tag { font-size: 44px; color: var(--copper-ink); }
+  .about .groups { width: 1760px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 80px; }
+  .about .group-title { font-size: 28px; color: var(--ink); }
+  .about .group-title::before { content: ""; display: block; width: 44px; height: 3px; background: var(--copper); margin-bottom: 12px; }
+  .about .covers { height: 196px; margin: 16px 0 14px; }
+  .about .group-note { font-size: 19px; color: var(--soft); }
+  .about .stats { width: 1760px; border-top: 1px solid var(--line); padding-top: 28px; }
+  .about .stat { font-size: 21px; color: var(--soft); }
+  .about .stat b { font-size: 60px; color: var(--blue); margin-bottom: 8px; }
+
+  /* ===== FEED: mörkblå, 1080 × 1350 =====
+     Rubriken överst, fyra grupper i två rader, siffrorna två och två längst ned. */
+  .feed { width: 1080px; height: 1350px; background: var(--blue); color: var(--on-dark);
+          flex-direction: column; justify-content: center; gap: 58px; padding: 0 72px; }
+  .feed .brand { gap: 16px; font-size: 28px; font-weight: 500; letter-spacing: 0; color: var(--on-dark-soft); }
+  .feed .brand img { width: 52px; border-radius: 11px; }
+  .feed h1 { font-size: 76px; font-weight: 500; letter-spacing: -1.5px; line-height: 1.02; margin-top: 30px; }
+  .feed .tag { font-size: 40px; color: var(--copper-on-dark); margin-top: 14px; }
+  .feed .groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 46px 56px; }
+  .feed .group-title { font-size: 25px; }
+  .feed .group-title::before { content: ""; display: block; width: 36px; height: 3px; background: var(--copper); margin-bottom: 10px; }
+  .feed .covers { height: 176px; margin: 16px 0 14px; }
+  .feed .covers img { box-shadow: 0 10px 22px rgba(0, 0, 0, .35); }
+  .feed .group-note { font-size: 17px; color: var(--on-dark-soft); line-height: 1.35; }
+  .feed .stats { border-top: 1px solid rgba(239, 242, 246, .22); padding-top: 26px; gap: 0 20px; }
+  .feed .stat { font-size: 18px; color: var(--on-dark-soft); }
+  .feed .stat b { font-size: 52px; color: var(--on-dark); margin-bottom: 6px; }
+
+  /* ===== WIDE: mörkblå, 1200 × 630 =====
+     Rubrik och siffror till vänster, de stående omslagen i två rader till höger.
+     De två liggande (WISE-AI och kartan) tar för stor plats i den smala hyllan. */
+  .wide { width: 1200px; height: 630px; background: var(--blue); color: var(--on-dark);
+          align-items: center; gap: 56px; padding: 0 64px; }
+  .wide .left { width: 400px; flex: none; display: flex; flex-direction: column; }
+  .wide .brand { gap: 12px; font-size: 19px; font-weight: 500; letter-spacing: 0; color: var(--on-dark-soft); }
+  .wide .brand img { width: 38px; border-radius: 8px; }
+  .wide h1 { font-size: 46px; font-weight: 500; letter-spacing: -1px; line-height: 1.05; margin-top: 22px; }
+  .wide .tag { font-size: 28px; color: var(--copper-on-dark); margin-top: 10px; }
+  .wide .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; margin-top: 30px;
+                 border-top: 1px solid rgba(239, 242, 246, .22); padding-top: 22px; }
+  .wide .stat { font-size: 15px; color: var(--on-dark-soft); }
+  .wide .stat b { font-size: 38px; color: var(--on-dark); margin-bottom: 4px; }
+  .wide .shelf { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+  .wide .covers { height: 196px; }
+  .wide .covers img { box-shadow: 0 8px 18px rgba(0, 0, 0, .35); }
+</style>
+</head>
+<body>
+
+<!-- ===== ABOUT ===== -->
+<section class="version about">
+  <div class="head">
+    <div class="brand"><img src="../assets/images/brand/skool/logo.png" alt="">The Choosewise Resource Library</div>
+    <div class="tag">Every guide, in one place.</div>
+  </div>
+  <div class="groups" data-groups></div>
+  <div class="stats" data-stats></div>
+</section>
+
+<!-- ===== FEED ===== -->
+<section class="version feed">
+  <div>
+    <div class="brand"><img src="../assets/images/brand/skool/logo.png" alt="">Choosewise on Skool</div>
+    <h1>The Resource Library</h1>
+    <div class="tag">Every guide, in one place.</div>
+  </div>
+  <div class="groups" data-groups></div>
+  <div class="stats" data-stats></div>
+</section>
+
+<!-- ===== WIDE ===== -->
+<section class="version wide">
+  <div class="left">
+    <div class="brand"><img src="../assets/images/brand/skool/logo.png" alt="">Choosewise on Skool</div>
+    <h1>The Resource Library</h1>
+    <div class="tag">Every guide, in one place.</div>
+    <div class="stats" data-stats></div>
+  </div>
+  <div class="shelf" data-shelf></div>
+</section>
+
+<script>
+/* =====================================================================
+   DATA. Grupperna i resursbiblioteket och omslagen i varje grupp.
+   Omslagen är PNG:er i assets/images/brand/skool/covers/, renderade ur
+   PDF:erna av byggskriptet. "land" betyder liggande format.
+   ===================================================================== */
+const DATA = {
+  groups: [
+    { title: "Frameworks",
+      note: "WISE, WISE-AI and the AI Maturity Map",
+      /* WISE sist: i smala rader överlappar omslagen, och det sista ligger överst.
+         Då syns alla tre rubrikerna. */
+      covers: ["wise-ai-en:land", "ai-maturity-map-en:land", "wise-framework-en"] },
+    { title: "Guides to the AI tools",
+      note: "Apple Intelligence, ChatGPT, Claude, Copilot and Gemini, each with a two-page quick start",
+      covers: ["apple-intelligence-guide-en", "chatgpt-guide-en", "claude-guide-en", "copilot-guide-en", "gemini-notebook-guide-en"] },
+    { title: "Codes and prompts",
+      note: "Study, text and visual codes, 140 infographic styles and nearly 60 prompt packs",
+      covers: ["visual-codes-study-en", "text-codes-50-en", "visual-codes-50-en", "visual-codes-200-en", "nlm-140-prompts-en", "prompts-teachers-en"] },
+    { title: "Classroom and practice",
+      note: "Students and AI, AI or human?, presentation skills, your own AI OS and the Evidence Toolkit",
+      covers: ["ai-for-students-en", "ai-or-human-en", "presentation-skills-guide-en", "build-your-ai-os-en"] }
+  ],
+  /* Siffrorna: räknade 2026-12-11 ur PDF:erna i kurs 13 (23 PDF:er, 404 sidor)
+     och promptsidan (fler än 3 000 promptar). Uppdatera när något tillkommer. */
+  stats: [["16", "resources"], ["23", "PDFs"], ["404", "pages"], ["3,000+", "prompts"]]
+};
+
+/* =====================================================================
+   SKRIPTET. Bygger grupperna, siffrorna och hyllan i den valda versionen.
+   ===================================================================== */
+const version = new URLSearchParams(location.search).get("v") || "about";
+document.body.className = "v-" + version;
+const root = document.querySelector("section." + version);
+const PORTRAIT = 636 / 900, LANDSCAPE = 1.414;   // omslagens proportioner (bredd / höjd)
+
+function coverImg(spec) {
+  const [name, form] = spec.split(":");
+  const img = document.createElement("img");
+  img.src = "../assets/images/brand/skool/covers/" + name + ".png";
+  img.alt = "";
+  img.dataset.ratio = form === "land" ? LANDSCAPE : PORTRAIT;
+  return img;
+}
+
+function coversRow(specs) {
+  const row = document.createElement("div");
+  row.className = "covers";
+  specs.forEach(s => row.appendChild(coverImg(s)));
+  return row;
+}
+
+/* Lägger ut omslagen i en rad: 18 px luft emellan om de får plats,
+   annars lika stor överlappning mellan alla. */
+function layoutRow(row) {
+  const h = row.clientHeight, w = row.clientWidth;
+  const imgs = [...row.querySelectorAll("img")];
+  const widths = imgs.map(i => h * Number(i.dataset.ratio));
+  const natural = widths.reduce((a, b) => a + b, 0);
+  const gap = imgs.length > 1 ? Math.min(18, (w - natural) / (imgs.length - 1)) : 0;
+  let x = 0;
+  imgs.forEach((img, i) => {
+    img.style.height = h + "px";
+    img.style.width = widths[i] + "px";
+    img.style.left = x + "px";
+    x += widths[i] + gap;
+  });
+}
+
+const groupsBox = root.querySelector("[data-groups]");
+if (groupsBox) {
+  DATA.groups.forEach(g => {
+    const el = document.createElement("div");
+    el.className = "group";
+    const t = document.createElement("div"); t.className = "group-title"; t.textContent = g.title;
+    const n = document.createElement("div"); n.className = "group-note"; n.textContent = g.note;
+    el.append(t, coversRow(g.covers), n);
+    groupsBox.appendChild(el);
+  });
+}
+
+const shelf = root.querySelector("[data-shelf]");
+if (shelf) {
+  const all = DATA.groups.flatMap(g => g.covers).filter(c => !c.endsWith(":land"));
+  const half = Math.ceil(all.length / 2);
+  shelf.append(coversRow(all.slice(0, half)), coversRow(all.slice(half)));
+}
+
+root.querySelectorAll("[data-stats]").forEach(box => {
+  DATA.stats.forEach(([num, label]) => {
+    const s = document.createElement("div"); s.className = "stat";
+    const b = document.createElement("b"); b.textContent = num;
+    s.append(b, document.createTextNode(label));
+    box.appendChild(s);
+  });
+});
+
+root.querySelectorAll(".covers").forEach(layoutRow);
+</script>
+</body>
+</html>
