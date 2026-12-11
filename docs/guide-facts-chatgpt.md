@@ -607,4 +607,6 @@ O29 | en | Improve the model for everyone | aktiv
 O34 | en | Temporary chat | aktiv
 O35 | en | can reference memory, plugins, and custom instructions | aktiv
 O36 | en | Enable memory | aktiv
+O29 | en | Data controls | aktiv
+O36 | en | Personalization | aktiv
 ```
