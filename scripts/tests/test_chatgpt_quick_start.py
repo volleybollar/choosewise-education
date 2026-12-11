@@ -9,6 +9,7 @@ normaliserad), inte som rå HTML, så en kommentar räknas inte som träff.
 """
 from __future__ import annotations
 
+import re
 from pathlib import Path
 
 import pytest
@@ -36,6 +37,13 @@ def visible_text(path: Path) -> str:
 @pytest.mark.parametrize("needle", SIX + ADDRESSES)
 def test_chatgpts_guide_and_quick_start_carry_the_six_features_and_both_addresses(surface, needle):
     assert needle in visible_text(surface)
+
+
+# Den nakna adressen är ett prefix till Study codes-adressen, så testet
+# ovan ser den inte försvinna så länge studieadressen står kvar.
+@pytest.mark.parametrize("surface", [EP, QS], ids=["guide", "quick-start"])
+def test_chatgpts_guide_and_quick_start_print_the_visual_codes_address_on_its_own(surface):
+    assert re.search(r"choosewise\.education/visual-codes/(?!study/)", visible_text(surface))
 
 
 def test_chatgpts_quick_start_carries_no_skeleton_marker():
