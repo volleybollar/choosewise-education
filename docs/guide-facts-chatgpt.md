@@ -28,8 +28,8 @@ respektive quick startens synliga text, mätt mot vaktens egen normalisering
 (`surfacecheck.normalise` på texten så som `surfacecheck.read_surfaces` läser en yta; för quick
 starten samma läsning, `visible_text` i `scripts/tests/test_chatgpt_quick_start.py`), inte mot rå
 HTML, som i Apple-inventeringen. En mätt cell bär talet följt av postens nyckelfras inom
-backticks, till exempel ``1 (`SheerID`)``, så att räkningen kan göras om. Varje post har en
-nyckelfras: där båda ytorna använder posten räknar EP- och QS-cellen samma fras. `—` betyder att
+backticks, till exempel ``1 (`SheerID`)``, så att räkningen kan göras om. Varje använd post har
+en nyckelfras: där båda ytorna använder posten räknar EP- och QS-cellen samma fras. `—` betyder att
 ytan inte använder posten. Kolumnerna fylldes medan texten skrevs, 2026-12-11 (Task 2–6), och
 räknades om maskinellt i Task 8 samma dag, post för post, mot den slutliga texten efter
 slutkontrollens rättelser.
@@ -677,4 +677,14 @@ O46 | en | The age range used to apply account protections | aktiv
 # "Personal" står i OpenAIs egen mening, som sidan 4 och FAQ:n citerar.
 O68 | en | Instant, Medium or High | aktiv
 O27 | en | a workspace labeled Personal may be part of an account you created with your district email address | aktiv
+# Slutgranskningen (M4): skärmens beskrivningar som guiden citerar inom
+# citattecken och som saknade rad, ordagrant som Q14 läste av dem: planraden
+# (sidan 4), träningsreglaget (sidan 9), +-menyns tre val (sidorna 11, 12 och
+# 14) och minnessammanfattningen (sidan 16).
+O28 | en | The plan for your current workspace | aktiv
+O29 | en | Control whether your chats are used for model training | aktiv
+O48 | en | Start a chat in a project | aktiv
+O50 | en | Visualize anything | aktiv
+O53 | en | Get a detailed report | aktiv
+O36 | en | You can still manage your old saved memories. | aktiv
 ```
