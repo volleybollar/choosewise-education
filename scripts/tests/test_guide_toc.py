@@ -112,6 +112,7 @@ GUIDE_TOC = {
     },
     # ChatGPT: fem rader, fem ankare, verifierade mot pdftotext-utskriften
     # av den färdiga guiden 2026-12-11 (varje ankare träffar först på sin sida).
+    # FAQ-ankaret saknar talet ("Ten"), så att det håller när en fråga läggs till eller stryks.
     "chatgpt": {
         "template": "_unpublished/exports/chatgpt-print-a4-en.html",
         "pdf": "_unpublished/assets/pdfs/guides/chatgpt-guide-en.pdf",
@@ -124,7 +125,7 @@ GUIDE_TOC = {
             "Part 3 · Data and the rules":
                 "what to leave out about students, and the rules that depend on where you work",
             "FAQ":
-                "Ten questions teachers and school leaders ask about",
+                "questions teachers and school leaders ask about",
             "About this guide":
                 "You may copy, share, and adapt this material for non-commercial purposes",
         },
