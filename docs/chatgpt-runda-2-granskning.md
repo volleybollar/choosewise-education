@@ -166,6 +166,13 @@ och skärmdelning i mobilapparna tills Live klarar det. En mening om att Advance
 därför för stark även efter datumet; "can no longer be selected under Settings → Voice" håller.
 Visar skärmen inget nytt står texten kvar som den är.
 
+**Avläst av dig 2026-12-11.** GPTs finns kvar under de tre prickarna (More), med ett meddelande
+om att de ska flyttas över senast i dag för att kunna användas vidare som plugins. Settings →
+Voice ser ut som den 5 december: röstval, språk, diktering, senaste inspelningar och
+röstordlista, inga lägen. Inget av det säger att avvecklingen redan har skett, så rutan på sidan
+11, FAQ 9 och sidan 15 står kvar som de är: daterade, och sanna oavsett utfall. Avläsningen är
+införd i inventeringen.
+
 ---
 
 ## Vad jag hittade
@@ -238,9 +245,12 @@ det (s. 9, 16, 19, FAQ 6), och "does not create or update memories" står aldrig
 
 - **FAQ 10:** Instant, Medium och High är inte fetade, som etiketterna i de andra svaren.
 - **Quick starten s. 1:** en tredjedel av sidan är tom under rutorna.
-- **Strecken i punktlistorna:** en del streck är tunnare än de andra, också i hög upplösning.
-  Strecken är 1,4 punkter höga i mallen som Apple- och Copilot-guiderna delar, så en ändring rör
-  alla guider.
+- **Strecken i punktlistorna (rättat 2026-12-11, efter din återkoppling):** en del streck var
+  hälften så tjocka som de andra, till exempel det tredje på sidan 4. Strecket var 1,4 punkter
+  högt, och webbläsaren rundar så tunna former till hela pixlar när PDF:en ritas, så det blev 1
+  eller 2 pixlar beroende på var det hamnade. Nu är det 1,5 punkter, exakt 2 pixlar, och alla
+  streck är lika tjocka (uppmätt på sidorna 4, 5, 11 och 16). Rättelsen gäller bara den här
+  guiden. Apple- och Copilot-guiderna, på engelska och svenska, har samma fel i sina egna mallar.
 
 ---
 

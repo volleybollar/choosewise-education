@@ -340,13 +340,17 @@
     font-size: 10pt;
     line-height: 1.5;
   }
+  /* The short dash in front of each list item. Its height is 1.5pt, which is
+     exactly 2 pixels: the browser rounds thin shapes to whole pixels when it
+     draws the PDF, so a height like 1.4pt came out 1 or 2 pixels depending on
+     where the line fell on the page, and some dashes looked thinner. */
   ul.example-list li::before {
     content: "";
     position: absolute;
     left: 0;
     top: 7pt;
     width: 6pt;
-    height: 1.4pt;
+    height: 1.5pt;
     background: var(--color-highlight);
   }
 
