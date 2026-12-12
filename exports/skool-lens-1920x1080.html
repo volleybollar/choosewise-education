@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<!--
+  Linsen: bild till About-sidan i Skool, 1920 × 1080.
+
+  Visar att allt i communityt ses genom teaching and learning.
+  Ett förstoringsglas med ram i mässing och ett mörkblått handtag med
+  TEACHING & LEARNING ingraverat. Orden utanför glaset är suddiga,
+  orden i glaset skarpa och förstorade. Johan valde variant 1A av fem
+  (2026-12-12).
+
+  Byggs till PNG med:  /usr/bin/python3 scripts/build-skool-lens.py
+  → assets/images/brand/skool/lens-about.png
+
+  Förhandsgranska via en lokal server (file:// laddar inte typsnitten), t.ex.
+    python3 -m http.server 8765   och öppna
+    http://localhost:8765/exports/skool-lens-1920x1080.html
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Choosewise lens</title>
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 1920px; height: 1080px; overflow: hidden; }
+  body { position: relative; background: #FBFAF8; color: #0C1A2E;
+         font-family: 'Hanken Grotesk', -apple-system, sans-serif; }
+
+  /* ===== TEXTEN TILL VÄNSTER (står mitt i höjdled) ===== */
+  .text { position: absolute; left: 134px; top: 0; bottom: 0; width: 720px;
+          display: flex; flex-direction: column; justify-content: center; }
+  .brand { display: flex; align-items: center; gap: 19px; font-size: 29px; font-weight: 500; color: #4E5A68; }
+  .brand img { width: 61px; border-radius: 12px; }
+  h1 { font-size: 84px; font-weight: 600; line-height: 1.06; margin: 46px 0 30px; }
+  .sub { font-size: 31px; line-height: 1.45; color: #4E5A68; text-wrap: pretty; }
+  .tag { font-family: 'Instrument Serif', Georgia, serif; font-style: italic; font-size: 48px;
+         color: #9C5A24; margin-top: 50px; }
+
+  /* ===== ORDEN ===== */
+  .word { position: absolute; white-space: nowrap; transform: translate(-50%, -50%); font-weight: 500; }
+  .outside .word { color: #7F8A97; filter: blur(3px); opacity: .78; }
+  /* Glaset: en cirkel som täcker det suddiga, med samma ord skarpa och förstorade */
+  .lens { position: absolute; border-radius: 50%; overflow: hidden; background: #FFFEFB; }
+  .lens .inner { position: absolute; }
+  .lens .word { color: #0B3A6F; }
+
+  svg.tool { position: absolute; inset: 0; }
+</style>
+</head>
+<body>
+
+<div class="text">
+  <div class="brand"><img src="../assets/images/brand/skool/logo.png" alt="">Choosewise on Skool</div>
+  <h1>Every topic,<br>one lens.</h1>
+  <p class="sub">AI tools, prompts, research, law. Everything here is seen through teaching and learning, and starts with one question: what does it do for learning?</p>
+  <div class="tag">For educators, by educators.</div>
+</div>
+
+<div class="outside" id="outside"></div>
+<div class="lens" id="lens"><div class="inner" id="inner"></div></div>
+
+<!-- ===== FÖRSTORINGSGLASET =====
+     Ritas i SVG ovanpå orden. Glasets mitt: (1290, 445), radie 250.
+     Handtaget ritas längs en vågrät linje och vrids sedan 45 grader. -->
+<svg class="tool" width="1920" height="1080">
+  <defs>
+    <!-- Mässing: ljust och mörkt växlar runt ramen, som metall i ljus -->
+    <linearGradient id="brass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6E3BC"/><stop offset=".28" stop-color="#D4A866"/>
+      <stop offset=".52" stop-color="#9A6A31"/><stop offset=".76" stop-color="#C99A57"/>
+      <stop offset="1" stop-color="#F1D6A2"/>
+    </linearGradient>
+    <!-- Mässing på en cylinder (halsen): ljus rand upptill, mörk nedtill -->
+    <linearGradient id="brassTube" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A5E2B"/><stop offset=".3" stop-color="#F3DDB0"/>
+      <stop offset=".62" stop-color="#C99A57"/><stop offset="1" stop-color="#6E4A22"/>
+    </linearGradient>
+    <!-- Handtaget: mörkblått, rundat med ljus överkant -->
+    <linearGradient id="grip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2D5687"/><stop offset=".35" stop-color="#0B3A6F"/>
+      <stop offset=".75" stop-color="#072A52"/><stop offset="1" stop-color="#041A33"/>
+    </linearGradient>
+    <!-- Glaset: en svag reflex uppe till vänster och lite mörkare kant -->
+    <linearGradient id="glare" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".32" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="edge">
+      <stop offset=".82" stop-color="#0B3A6F" stop-opacity="0"/><stop offset="1" stop-color="#0B3A6F" stop-opacity=".10"/>
+    </radialGradient>
+    <!-- Skuggan som gör att glaset ligger ovanför sidan -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="14" dy="22" stdDeviation="12" flood-color="#07284D" flood-opacity=".28"/>
+    </filter>
+  </defs>
+
+  <!-- Glasets ljus (ovanpå de skarpa orden) -->
+  <circle cx="1290" cy="445" r="250" fill="url(#edge)"/>
+  <circle cx="1290" cy="445" r="250" fill="url(#glare)"/>
+  <path d="M 1065.5 405.4 A 228 228 0 0 1 1120.6 292.4" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+
+  <g filter="url(#shadow)">
+    <!-- Handtaget: hals i mässing, en krage och själva greppet -->
+    <g transform="translate(1290 445) rotate(45)">
+      <rect x="276" y="-21" width="44" height="42" fill="url(#brassTube)"/>
+      <rect x="316" y="-31" width="18" height="62" rx="5" fill="url(#brassTube)"/>
+      <rect x="330" y="-40" width="475" height="80" rx="40" fill="url(#grip)"/>
+      <!-- Ljus rand längs greppet -->
+      <rect x="362" y="-28" width="411" height="5" rx="2.5" fill="#fff" opacity=".16"/>
+      <!-- Den ingraverade texten, mitt på greppet. Greppet (475 px) är så långt
+           att texten (335 px) får ungefär 70 px luft i varje ände. -->
+      <text x="569.5" y="9" text-anchor="middle" font-family="Hanken Grotesk" font-weight="600"
+            font-size="24" letter-spacing="4" fill="#E8C9A8">TEACHING &amp; LEARNING</text>
+    </g>
+    <!-- Ramen: en bred mässingsring med mörka kanter -->
+    <circle cx="1290" cy="445" r="265" fill="none" stroke="url(#brass)" stroke-width="30"/>
+    <circle cx="1290" cy="445" r="250.5" fill="none" stroke="#6E4A22" stroke-width="2"/>
+    <circle cx="1290" cy="445" r="279.5" fill="none" stroke="#6E4A22" stroke-width="1.5"/>
+    <circle cx="1290" cy="445" r="271" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+  </g>
+</svg>
+
+<script>
+  const CX = 1290, CY = 445, R = 250, ZOOM = 1.25;
+
+  // [text, x från glasets mitt, y från glasets mitt, storlek i px]
+  const WORDS = [
+    // i glaset
+    ['Feedback',         -50, -110, 30],
+    ['ChatGPT',           88,  -68, 28],
+    ['Lesson planning',  -10,  -20, 34],
+    ['Claude',          -115,   50, 26],
+    ['Study habits',      62,   55, 28],
+    ['AI detectors',     -30,  120, 30],
+    // runt glaset
+    ['Research',         -10, -395, 28],
+    ['Gemini',           230, -350, 34],
+    ['Copilot',         -300, -300, 30],
+    ['AI Act',           420, -200, 32],
+    ['Agents',          -335,  -70, 28],
+    ['Privacy',          440,  -20, 32],
+    ['Cheating',        -330,  140, 28],
+    ['Prompts',          385,  170, 30],
+    ['Deepfakes',       -250,  330, 30],
+    ['Grading',          150,  400, 28],
+    ['Homework',         -60,  430, 32],
+    ['Student data',     500,  250, 26],
+    ['Chatbots',        -230,  520, 30],
+  ];
+
+  function fill(layer) {
+    for (const [text, dx, dy, size] of WORDS) {
+      const el = document.createElement('div');
+      el.className = 'word';
+      el.textContent = text;
+      Object.assign(el.style, { left: (CX + dx) + 'px', top: (CY + dy) + 'px', fontSize: size + 'px' });
+      layer.appendChild(el);
+    }
+  }
+  fill(document.getElementById('outside'));
+
+  // Glaset: samma ord igen, flyttade så att de hamnar rätt och förstorade runt mitten
+  const lens = document.getElementById('lens');
+  Object.assign(lens.style, { left: (CX - R) + 'px', top: (CY - R) + 'px', width: 2 * R + 'px', height: 2 * R + 'px' });
+  const inner = document.getElementById('inner');
+  Object.assign(inner.style, { left: -(CX - R) + 'px', top: -(CY - R) + 'px', width: '1920px', height: '1080px',
+                               transformOrigin: CX + 'px ' + CY + 'px', transform: 'scale(' + ZOOM + ')' });
+  fill(inner);
+</script>
+</body>
+</html>
