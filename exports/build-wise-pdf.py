@@ -8,6 +8,9 @@ root = Path(__file__).parent.parent
 jobs = [
     (root / "exports/wise-print-a4.html", root / "assets/pdfs/wise/wise-framework-en.pdf"),
     (root / "exports/print-a4.html",      root / "assets/pdfs/wise/ratt-modellen-sv.pdf"),
+    # The A4 handout in Skool's Resource Library is built from the same page,
+    # so it never falls behind the site PDF again.
+    (root / "exports/wise-print-a4.html", root / "exports/wise-framework-handout-A4.pdf"),
 ]
 
 with sync_playwright() as p:
