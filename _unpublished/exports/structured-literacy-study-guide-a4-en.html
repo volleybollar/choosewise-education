@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Structured Literacy and Dyslexia: A pedagogical study guide</title>
+<!-- Colours, fonts and the A4 page size come from the shared Blueprint
+     stylesheet, so this guide matches the other choosewise.education PDFs.
+     Never write a colour code in this file: always use a var(--color-…). -->
+<link rel="stylesheet" href="../../exports/_guide-print.css">
+<style>
+  /* ─── Base typography ───
+     Same scale as the other A4 guides, so the PDFs look like one family. */
+  body {
+    font-size: 10.5pt;
+    line-height: 1.58;
+    font-weight: 400;
+  }
+
+  /* ─── One .page = one A4 sheet ───
+     Every <div class="page"> below is exactly one printed page. The text
+     must fit inside it: if a page gets too full, the rest spills onto an
+     extra page. After you change a text, build the PDF and look at that
+     page. If it is too full, shorten the text or move a block to the next
+     page. The bottom padding leaves room for the footer (title and page
+     number), which the build script adds. */
+  .page {
+    padding: 18mm 20mm 18mm 20mm;
+    position: relative;
+    page-break-after: always;
+  }
+  .page:last-child { page-break-after: auto; }
+  /* The shared stylesheet makes .page a flex column. Without this, an
+     overfull page silently squeezes its boxes instead of showing the overflow. */
+  .page > * { flex-shrink: 0; }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    color: var(--color-accent);
+    letter-spacing: -0.01em;
+  }
+  h2 { font-size: 21pt; line-height: 1.15; margin-bottom: 6mm; }
+  h3 { font-size: 13pt; line-height: 1.3; margin-top: 5.5mm; margin-bottom: 2mm; }
+  /* A sub-heading that comes right after the label at the top of a page
+     needs no extra air above it. */
+  .eyebrow + h3 { margin-top: 0; }
+  h4 { font-size: 10.5pt; line-height: 1.3; }
+  p { margin-bottom: 3.2mm; }
+  p:last-child { margin-bottom: 0; }
+  /* <em> marks example words and sounds (clasp, un-, barn) in blue italics. */
+  em { font-style: italic; color: var(--color-accent); margin-right: 0.07em; }
+
+  /* ─── Cover (dark band, first page) ─── */
+  .cover {
+    background: linear-gradient(135deg, var(--color-dark-bg) 0%, var(--color-deep) 100%);
+    color: var(--color-dark-text);
+    justify-content: space-between;
+    padding: 22mm 20mm;
+  }
+  .cover__brand,
+  .cover__eyebrow {
+    font-size: 9pt;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--color-highlight-on-dark);
+  }
+  .cover__eyebrow { margin-bottom: 4mm; }
+  .cover__middle h1 {
+    font-size: 44pt;
+    font-weight: 500;
+    line-height: 1.05;
+    color: var(--color-dark-text);
+    margin-bottom: 10mm;
+  }
+  .cover__subtitle {
+    font-size: 13pt;
+    font-weight: 300;
+    line-height: 1.5;
+    max-width: 140mm;
+  }
+  .cover__footer {
+    border-top: 1px solid color-mix(in srgb, var(--color-dark-text) 20%, transparent);
+    padding-top: 5mm;
+    font-size: 9pt;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  /* ─── Small uppercase label at the top of a page ─── */
+  .eyebrow {
+    font-size: 9pt;
+    letter-spacing: 2.4pt;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--color-highlight-ink);
+    display: block;
+    margin-bottom: 3.5mm;
+  }
+
+  /* ─── Introduction page ───
+     The first paragraph is set large, as an opening. Below it comes the
+     list of contents. */
+  .opening {
+    font-size: 15pt;
+    font-weight: 300;
+    line-height: 1.45;
+    color: var(--color-text);
+    margin-bottom: 6mm;
+  }
+  .contents { margin-top: 10mm; }
+  .contents__row {
+    display: grid;
+    grid-template-columns: 12mm 1fr 10mm;
+    align-items: baseline;
+    padding: 2.8mm 0;
+    border-bottom: 1px solid var(--color-border);
+  }
+  .contents__row:first-of-type { border-top: 1px solid var(--color-border); }
+  .contents__num { font-size: 13pt; font-weight: 300; color: var(--color-highlight-ink); line-height: 1; }
+  .contents__title { font-weight: 500; }
+  .contents__page { text-align: right; color: var(--color-text-muted); font-size: 9.5pt; }
+
+  /* ─── Section opener: the big copper number with the title beside it.
+     Sits at the top of the first page of each section. ─── */
+  .part-opener {
+    display: flex;
+    gap: 6mm;
+    align-items: flex-start;
+    margin-bottom: 6mm;
+    padding-bottom: 5mm;
+    border-bottom: 1px solid var(--color-highlight);
+  }
+  .part-opener__number {
+    font-size: 60pt;
+    font-weight: 300;
+    line-height: 0.85;
+    color: var(--color-highlight-ink);
+    flex: 0 0 auto;
+    letter-spacing: -0.03em;
+  }
+  .part-opener .eyebrow { margin-bottom: 2mm; }
+  .part-opener h2 { margin-bottom: 0; }
+
+  /* ─── Callout: a tinted box with a copper line on the left.
+     Used for the case study. ─── */
+  .callout {
+    padding: 5mm 6mm;
+    margin: 5mm 0 0 0;
+    border-left: 3px solid var(--color-highlight);
+    background: var(--color-bg-alt);
+    border-radius: 0 3mm 3mm 0;
+  }
+  .callout__label,
+  .myth__label,
+  .card__label {
+    font-size: 8.5pt;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: var(--color-highlight-ink);
+    display: block;
+    margin-bottom: 1.5mm;
+  }
+  /* The case study page: roomier box and larger text. */
+  .callout--feature { padding: 8mm 9mm; margin-top: 0; }
+  .callout--feature p { font-size: 11.5pt; line-height: 1.65; margin-bottom: 4.5mm; }
+
+  /* ─── Myth cards (section 2): first the misconception, then the
+     evidence-based reality in a tinted box. ─── */
+  .myth { margin-top: 5mm; }
+  .myth__label { margin-bottom: 1mm; }
+  .myth h3 { margin-top: 0; margin-bottom: 1.5mm; }
+  .myth__claim { margin-bottom: 2.5mm; color: var(--color-text-soft); }
+  .myth__claim strong { color: var(--color-text); }
+  .myth__reality {
+    background: var(--color-bg-alt);
+    border-left: 3px solid var(--color-accent);
+    border-radius: 0 3mm 3mm 0;
+    padding: 3.2mm 6mm;
+    font-size: 10pt;
+    line-height: 1.5;
+  }
+  .myth__reality strong { color: var(--color-accent); }
+
+  /* ─── Tables (sections 3 and 5) ─── */
+  .table-wrap {
+    margin: 5mm 0 0 0;
+    border: 1px solid var(--color-border);
+    border-radius: 3mm;
+    overflow: hidden;            /* gives the table its rounded corners */
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 9.6pt; line-height: 1.45; }
+  th {
+    background: var(--color-accent);
+    color: var(--color-dark-text);
+    font-size: 8pt;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    font-weight: 500;
+    text-align: left;
+    padding: 2.6mm 4mm;
+  }
+  td {
+    padding: 3mm 4mm;
+    border-top: 1px solid var(--color-border);
+    vertical-align: top;
+    color: var(--color-text-soft);
+  }
+  td:first-child { font-weight: 500; color: var(--color-accent); }
+  td strong { color: var(--color-text); }
+  tbody tr:nth-child(even) td { background: var(--color-bg-alt); }
+
+  /* ─── Numbered sub-headings (the five language domains) ─── */
+  .numbered { display: flex; align-items: baseline; gap: 3mm; }
+  .numbered span { font-weight: 300; font-size: 16pt; color: var(--color-highlight-ink); line-height: 1; }
+
+  /* ─── Three cards side by side ("I Do", "We Do", "You Do").
+     Cards in a row are always equally tall. ─── */
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm; margin: 4.5mm 0 0 0; }
+  .card {
+    border: 1px solid var(--color-border);
+    border-radius: 3mm;
+    padding: 4.5mm 5mm;
+    background: var(--color-bg);
+  }
+  .card h4 { margin-bottom: 2mm; }
+  .card p { font-size: 9.6pt; line-height: 1.5; color: var(--color-text-soft); }
+
+  /* ─── The three tiers of support (section 6): number, description,
+     and the share of students to the right. ─── */
+  .tiers { margin: 3mm 0 0 0; }
+  .tier {
+    display: grid;
+    grid-template-columns: 10mm 1fr 30mm;
+    gap: 4mm;
+    align-items: center;
+    padding: 3.2mm 5mm;
+    margin-bottom: 1.5mm;
+    border-radius: 2.5mm;
+    border: 1px solid var(--color-border);
+    background: var(--color-bg-alt);
+  }
+  .tier:last-child { margin-bottom: 0; }
+  .tier__num { font-size: 20pt; font-weight: 300; line-height: 1; color: var(--color-highlight-ink); }
+  .tier__title { font-weight: 500; font-size: 10.5pt; color: var(--color-accent); }
+  .tier__text { font-size: 9.6pt; line-height: 1.45; color: var(--color-text-soft); }
+  .tier__share { text-align: right; font-size: 15pt; font-weight: 300; color: var(--color-accent); line-height: 1.1; }
+  .tier__share span { display: block; font-size: 8pt; letter-spacing: 0.3px; color: var(--color-text-muted); font-weight: 400; margin-top: 0.8mm; }
+
+  /* ─── Numbered lists with copper numerals (recommendations, quiz
+     questions, answers and essay prompts). The numbers are added
+     automatically, so you can add or remove a row freely. ─── */
+  .steps { list-style: none; padding-left: 0; counter-reset: step; margin: 2mm 0 0 0; }
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding: 2.6mm 0 2.6mm 12mm;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 10pt;
+    line-height: 1.5;
+    color: var(--color-text-soft);
+  }
+  .steps li:last-child { border-bottom: none; }
+  .steps li::before {
+    content: counter(step);
+    position: absolute;
+    left: 0;
+    top: 2.4mm;
+    font-size: 15pt;
+    font-weight: 300;
+    color: var(--color-highlight-ink);
+    line-height: 1;
+  }
+  /* A row can start with a short title on its own line. */
+  .steps strong.lead { display: block; color: var(--color-accent); margin-bottom: 0.5mm; }
+  /* Roomier rows for the quiz questions and essay prompts. */
+  .steps--roomy li { padding-top: 4.2mm; padding-bottom: 4.2mm; font-size: 10.5pt; line-height: 1.55; }
+  .steps--roomy li::before { top: 4mm; }
+  .steps--questions li { color: var(--color-text); }
+  /* Tighter rows for the answer key, which holds a lot of text. */
+  .steps--tight li { padding-top: 1.5mm; padding-bottom: 1.5mm; font-size: 9.3pt; line-height: 1.42; }
+  .steps--tight li::before { top: 1.5mm; }
+
+  /* ─── Glossary (section 9): the term to the left, the definition
+     to the right. ─── */
+  .glossary__row {
+    display: grid;
+    grid-template-columns: 42mm 1fr;
+    gap: 5mm;
+    padding: 2.4mm 0;
+    border-bottom: 1px solid var(--color-border);
+    font-size: 9.8pt;
+    line-height: 1.48;
+  }
+  .glossary__row:last-child { border-bottom: none; }
+  .glossary dt { font-weight: 500; color: var(--color-accent); }
+  .glossary dd { color: var(--color-text-soft); }
+</style>
+</head>
+<body>
+
+<!-- ═════════════ COVER ═════════════
+     Dark band that fills the first page. -->
+<div class="page cover">
+  <div class="cover__brand">choosewise.education</div>
+  <div class="cover__middle">
+    <p class="cover__eyebrow">Study guide · Reading instruction</p>
+    <h1>Structured Literacy and Dyslexia</h1>
+    <p class="cover__subtitle">A pedagogical study guide</p>
+  </div>
+  <div class="cover__footer">
+    <span>Johan Lindström</span>
+    <span>December 2026</span>
+  </div>
+</div>
+
+<!-- ═════════════ INTRODUCTION ═════════════
+     The two opening paragraphs, followed by the list of contents. -->
+<div class="page">
+  <span class="eyebrow">Introduction</span>
+  <p class="opening">Understanding how children learn to read, and why some struggle, is one of the most vital areas of modern educational science. For decades, literacy instruction was divided between competing philosophies. However, rigorous neurological and educational research has established a clear consensus: reading is not a natural visual process, but a language-based skill that requires explicit neural mapping.</p>
+  <p>This study guide offers a comprehensive, calm, and structured exploration of evidence-based reading instruction. It contrasts the foundational principles of Structured Literacy with conventional classroom practices, dispels widespread misconceptions surrounding dyslexia, and provides practical frameworks for educators, reading specialists, and parents.</p>
+
+  <!-- Contents. The page numbers are written by hand: check them against
+       the PDF whenever a page is added or removed. -->
+  <div class="contents">
+    <span class="eyebrow">In this guide</span>
+    <div class="contents__row"><span class="contents__num">01</span><span class="contents__title">The science of reading and neurological foundations</span><span class="contents__page">3</span></div>
+    <div class="contents__row"><span class="contents__num">02</span><span class="contents__title">Dispelling common reading myths and misconceptions</span><span class="contents__page">4</span></div>
+    <div class="contents__row"><span class="contents__num">03</span><span class="contents__title">The architecture of Structured Literacy: the six linguistic domains</span><span class="contents__page">5</span></div>
+    <div class="contents__row"><span class="contents__num">04</span><span class="contents__title">Principles of instructional delivery: how Structured Literacy is taught</span><span class="contents__page">7</span></div>
+    <div class="contents__row"><span class="contents__num">05</span><span class="contents__title">Comparative analysis: Structured Literacy vs. Typical Literacy Practices</span><span class="contents__page">9</span></div>
+    <div class="contents__row"><span class="contents__num">06</span><span class="contents__title">Framework for classroom implementation and Multi-Tiered Systems of Support</span><span class="contents__page">11</span></div>
+    <div class="contents__row"><span class="contents__num">07</span><span class="contents__title">Self-assessment review quiz</span><span class="contents__page">13</span></div>
+    <div class="contents__row"><span class="contents__num">08</span><span class="contents__title">Essay and synthesis questions</span><span class="contents__page">15</span></div>
+    <div class="contents__row"><span class="contents__num">09</span><span class="contents__title">Comprehensive glossary of key terms</span><span class="contents__page">16</span></div>
+  </div>
+</div>
+
+<!-- ═════════════ SECTION 1 · THE SCIENCE OF READING ═════════════ -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">01</div>
+    <div>
+      <span class="eyebrow">Section 1</span>
+      <h2>The science of reading and neurological foundations</h2>
+    </div>
+  </header>
+  <p>Reading is an artificial human invention rather than an innate biological process. While spoken language develops naturally through immersion in a language-rich environment, written text requires the human brain to repurpose neural networks originally dedicated to visual recognition and spoken language processing. Understanding this neurological reality is essential for designing effective literacy instruction.</p>
+
+  <h3>The neurobiology of dyslexia</h3>
+  <p>Dyslexia is a specific learning disability characterized by difficulties in word reading and/or spelling that involve accuracy, speed, or both. This wording comes from the definition that the International Dyslexia Association revised in October 2025. The definition describes the causes as complex combinations of genetic, neurobiological, and environmental influences, and it notes that underlying difficulties with phonological and morphological processing are common but not universal. The earlier definition from 2002 called these difficulties “unexpected” in relation to other cognitive abilities. The 2025 definition no longer uses that word. It says instead that the difficulties persist even with instruction that is effective for the individual’s peers.</p>
+  <p>Brain imaging studies demonstrate that individuals with dyslexia show reduced activation in left-hemisphere neural pathways responsible for mapping speech sounds (phonemes) to visual symbols (graphemes). These word-level difficulties do not reflect a lack of reasoning ability, and many students with dyslexia have a strong oral vocabulary and good listening comprehension. Dr. Sally Shaywitz describes this profile as a “Sea of Strengths,” where a weakness in decoding is often surrounded by strengths in reasoning and problem-solving. It is a descriptive model rather than a research finding, and it does not fit every student.</p>
+
+  <h3>The Matthew Effect in reading development</h3>
+  <p>When early decoding is not automatic, reading requires exhausting cognitive effort. This friction leads to the “Matthew Effect” in education, a phenomenon where early reading success leads to cumulative academic gains, while early decoding struggles lead to widening achievement gaps. Students who read effortlessly absorb vast amounts of print, expanding their vocabulary, background knowledge, and comprehension.</p>
+  <p>Conversely, children with unaddressed decoding struggles read significantly fewer words annually. Over time, this disparity creates secondary deficits in vocabulary and domain knowledge, even though the student’s core intellect is fully capable of advanced learning.</p>
+</div>
+
+<!-- ═════════════ SECTION 2 · MYTHS AND MISCONCEPTIONS ═════════════
+     Three myth cards: first the misconception, then the reality in a tinted box. -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">02</div>
+    <div>
+      <span class="eyebrow">Section 2</span>
+      <h2>Dispelling common reading myths and misconceptions</h2>
+    </div>
+  </header>
+  <p>Effective instruction begins by dismantling persistent myths that obscure the true nature of reading difficulties. Recognizing these misconceptions helps educators replace well-intentioned but ineffective practices with evidence-based interventions.</p>
+
+  <article class="myth">
+    <span class="myth__label">Myth 1</span>
+    <h3>Dyslexia is a visual problem involving letter reversals</h3>
+    <div class="myth__claim">
+      <p><strong>The misconception:</strong> Dyslexia is primarily a visual impairment where children see letters or words backward, upside down, or moving across the printed page.</p>
+    </div>
+    <div class="myth__reality">
+      <p><strong>The evidence-based reality:</strong> Research from reading scientists and public health guidelines confirms that dyslexia is a language-based difficulty, not an optical or visual defect. While young readers (both typical and dyslexic) frequently reverse letters such as <em>b</em> and <em>d</em> during early development, this reflects incomplete orthographic mapping rather than visual distortion. Interventions focusing on visual tracking, colored overlays, or eye exercises do not address the underlying linguistic core of the disorder.</p>
+    </div>
+  </article>
+
+  <article class="myth">
+    <span class="myth__label">Myth 2</span>
+    <h3>Reading difficulties are linked to low intelligence or effort</h3>
+    <div class="myth__claim">
+      <p><strong>The misconception:</strong> Struggling readers lack intellectual ability, curiosity, or sufficient motivation to read.</p>
+    </div>
+    <div class="myth__reality">
+      <p><strong>The evidence-based reality:</strong> Dyslexia occurs across all intelligence levels and socio-economic backgrounds. Students with dyslexia often expend immense energy trying to decipher text. Their struggles stem from neurobiological differences in language processing, not from intellectual limitations or laziness. Explicit, systematic instruction improves their reading and spelling, although progress varies and often takes sustained, intensive work.</p>
+    </div>
+  </article>
+
+  <article class="myth">
+    <span class="myth__label">Myth 3</span>
+    <h3>Children learn to read naturally through literature exposure</h3>
+    <div class="myth__claim">
+      <p><strong>The misconception:</strong> Reading is a natural developmental process, akin to learning to speak, that unfolds spontaneously if children are surrounded by rich literature and print.</p>
+    </div>
+    <div class="myth__reality">
+      <p><strong>The evidence-based reality:</strong> Spoken language is hardwired into human evolution, but written text is a recent technology. As the Wyoming Department of Education Dyslexia Guidebook highlights, reading must be taught to all students, and even a person with very low genetic risk would show symptoms of dyslexia if never taught to read. Immersion in literature is essential for fostering a love of reading, but it cannot teach the brain the intricate code linking speech sounds to letters.</p>
+    </div>
+  </article>
+</div>
+
+<!-- ═════════════ SECTION 3 · THE SIX LINGUISTIC DOMAINS ═════════════
+     The overview table. The six domains follow on the next page. -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">03</div>
+    <div>
+      <span class="eyebrow">Section 3</span>
+      <h2>The architecture of Structured Literacy: the six linguistic domains</h2>
+    </div>
+  </header>
+  <p>Structured Literacy is an umbrella term adopted by the International Dyslexia Association to describe explicit, systematic reading instruction that addresses the full structure of language. Rather than expecting children to discover reading rules independently, Structured Literacy directly teaches six foundational domains of language.</p>
+  <p>To appreciate how Structured Literacy operates, it is helpful to examine how each linguistic domain contributes to proficient reading and spelling.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th style="width: 26%">Linguistic domain</th><th style="width: 28%">Target skill &amp; focus area</th><th>Classroom instructional focus</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Phonology</td><td>Speech Sound Structure</td><td>Segmenting, blending, and manipulating individual speech sounds (phonemes) in spoken words without print.</td></tr>
+        <tr><td>Orthography (sound-symbol association)</td><td>Written Code &amp; Print Patterns</td><td>Direct teaching of grapheme-phoneme (letter-sound) correspondences, spelling rules, and print conventions.</td></tr>
+        <tr><td>Syllable Types</td><td>Word Segmentation &amp; Vowel Behavior</td><td>Identification of the six basic English syllable types to predict vowel pronunciation in unfamiliar words.</td></tr>
+        <tr><td>Morphology</td><td>Word Structure &amp; Meaning Units</td><td>Analysis of base words, roots, prefixes, and suffixes to unlock multisyllabic vocabulary and spelling.</td></tr>
+        <tr><td>Syntax</td><td>Sentence Mechanics</td><td>Explicit study of grammar, sentence structure variations, and the mechanics of language.</td></tr>
+        <tr><td>Semantics</td><td>Meaning</td><td>Explicit study of word meanings, word relationships, and the comprehension of written language.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<!-- ═════════════ SECTION 3 · THE SIX DOMAINS, ONE BY ONE ═════════════ -->
+<div class="page">
+  <span class="eyebrow">Section 3 · The six linguistic domains</span>
+  <h3 class="numbered"><span>1</span>Phonology: the sound system of spoken language</h3>
+  <p>Phonology is the study of the speech sound system. Phonological awareness encompasses the ability to identify and manipulate units of oral language, such as words, onset-rimes, and syllables. The most critical subskill is phonemic awareness: the ability to isolate, blend, segment, and substitute individual speech sounds (phonemes). For example, recognizing that the spoken word <em>clasp</em> contains five distinct phonemes (/k/, /l/, /ă/, /s/, /p/) is a vital prerequisite for decoding written text.</p>
+
+  <h3 class="numbered"><span>2</span>Orthography: the written representation of language</h3>
+  <p>Orthography governs the writing system of a language. Structured Literacy explicitly teaches sound-symbol associations in both directions: visual to auditory for reading (blending printed graphemes into spoken words) and auditory to visual for spelling (segmenting spoken words into letter sequences). It equips students with explicit knowledge of English spelling patterns, print conventions, and rules for capitalization and punctuation.</p>
+
+  <h3 class="numbered"><span>3</span>Syllable instruction: predicting vowel sounds</h3>
+  <p>English contains six basic syllable types: closed, open, vowel-consonant-e, vowel team, vowel-r (r-controlled), and consonant-le. Teaching students to recognize syllable patterns enables them to determine the correct vowel sound in unfamiliar words. For instance, knowing that a closed syllable ends in a consonant and shortens the vowel allows a reader to instantly decode words like <em>nap-kin</em> or <em>pic-nic</em>.</p>
+
+  <h3 class="numbered"><span>4</span>Morphology: the units of meaning</h3>
+  <p>Morphology is the study of morphemes, the smallest units of meaning in a language. Structured Literacy systematically introduces prefixes (such as <em>un-</em>, <em>re-</em>, <em>dis-</em>), suffixes (such as <em>-ed</em>, <em>-less</em>, <em>-tion</em>), and Greek and Latin roots. Morphological awareness bridges decoding and vocabulary, allowing older students to unpack complex multisyllabic academic terms in science, history, and literature.</p>
+
+  <h3 class="numbered"><span>5</span>Syntax: the grammar of sentences</h3>
+  <p>Syntax refers to the grammatical rules governing sentence structure. Structured Literacy moves beyond word-level decoding to teach how word order affects meaning and how complex sentence structures can be parsed to maintain high comprehension.</p>
+
+  <h3 class="numbered"><span>6</span>Semantics: the meaning system</h3>
+  <p>Semantics addresses word and phrase meanings. Structured Literacy includes a focus on comprehension, teaching for example how signal words (such as <em>consequently</em> or <em>however</em>) structure arguments.</p>
+</div>
+
+<!-- ═════════════ SECTION 4 · HOW STRUCTURED LITERACY IS TAUGHT ═════════════
+     Three cards for the teaching sequence, followed by explicit instruction.
+     Three more aspects of delivery follow on the next page. -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">04</div>
+    <div>
+      <span class="eyebrow">Section 4</span>
+      <h2>Principles of instructional delivery: how Structured Literacy is taught</h2>
+    </div>
+  </header>
+  <p>The success of Structured Literacy depends as much on how content is delivered as on what is taught. Dr. Louise Spear-Swerling identifies six key features that distinguish Structured Literacy from typical classroom practices: explicit, systematic, and sequential teaching; cumulative practice and ongoing review; a high level of student-teacher interaction; carefully chosen examples and non-examples; decodable text; and prompt, corrective feedback.</p>
+  <p>Explicit instruction typically follows a gradual release sequence, which the Wyoming Department of Education Dyslexia Guidebook describes as “I do, we do, you do”:</p>
+
+  <div class="grid-3">
+    <div class="card">
+      <span class="card__label">“I Do”</span>
+      <h4>Direct educator modeling</h4>
+      <p>Clear demonstration of concepts, letter sounds, and decoding strategies using explicit language.</p>
+    </div>
+    <div class="card">
+      <span class="card__label">“We Do”</span>
+      <h4>Guided practice with immediate feedback</h4>
+      <p>Collaborative application of skills with real-time teacher corrections and non-examples.</p>
+    </div>
+    <div class="card">
+      <span class="card__label">“You Do”</span>
+      <h4>Cumulative mastery and practice</h4>
+      <p>Independent practice with previously learned patterns to build automaticity before advancing.</p>
+    </div>
+  </div>
+
+  <h3>Explicit instruction</h3>
+  <p>Explicit teaching means that every skill and rule is stated directly and clearly by the educator. Teachers do not assume students will deduce underlying linguistic rules through exposure or guessing. Lessons follow a direct explanation format: clear modeling by the teacher, guided practice with continuous interaction, and independent practice once mastery is demonstrated. Instruction incorporates both clear examples and carefully selected non-examples (such as contrasting vowel-r words like <em>barn</em> with non-vowel-r words like <em>rag</em>) to define skill boundaries.</p>
+</div>
+
+<!-- ═════════════ SECTION 4 · THREE MORE ASPECTS OF DELIVERY ═════════════ -->
+<div class="page">
+  <span class="eyebrow">Section 4 · Instructional principles</span>
+  <h3>Systematic and cumulative sequence</h3>
+  <p>Systematic instruction follows a logical order that reflects the structure of the English language, progressing methodically from simple, foundational concepts to complex patterns. Cumulative instruction ensures that every new step builds directly upon previously mastered material. Review is continuous, preventing skill decay and fostering automaticity.</p>
+
+  <h3>Multisensory engagement</h3>
+  <p>Structured Literacy approaches include Orton-Gillingham, Wilson Reading System, and Lindamood Phoneme Sequencing. Several of them, most prominently Orton-Gillingham, add multisensory activities. Students see the printed letter (visual), hear and speak the sound (auditory-oral), and trace or write the character using motor movements (kinesthetic-tactile), for example by tracing a letter in sand or sky-writing while pronouncing its name and sound. Multisensory engagement is not one of Spear-Swerling’s six key features, and the research on it is inconclusive: a 2021 meta-analysis of Orton-Gillingham interventions (Stevens et al.) found positive effects that were not statistically significant.</p>
+
+  <h3>Diagnostic teaching and automaticity</h3>
+  <p>Diagnostic teaching requires continuous informal observation and formal assessment to tailor instruction to student needs. Lessons are adjusted in real time based on student accuracy and confidence. The ultimate goal is automaticity, the effortless and rapid recall of foundational skills, which frees cognitive bandwidth for higher-level reading comprehension.</p>
+</div>
+
+<!-- ═════════════ SECTION 5 · STRUCTURED LITERACY VS. TYPICAL PRACTICES ═════════════
+     The comparison table. The case study follows on the next page. -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">05</div>
+    <div>
+      <span class="eyebrow">Section 5</span>
+      <h2>Comparative analysis: Structured Literacy vs. Typical Literacy Practices</h2>
+    </div>
+  </header>
+  <p>To understand why many struggling readers fail to make progress in general education classrooms, educators must examine the structural differences between Structured Literacy (SL) and Typical Literacy Practices (TLP), such as Balanced Literacy, Guided Reading, and Reader’s Workshop.</p>
+  <p>The following comparative breakdown highlights how these two paradigms approach core components of reading instruction.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th style="width: 20%">Instructional domain</th><th style="width: 40%">Structured Literacy (SL)</th><th>Typical Literacy Practices (TLP)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Phonics Approach</td><td><strong>Synthetic Phonics:</strong> Teaches part-to-whole sound blending explicitly and sequentially.</td><td><strong>Often Analytic Phonics / Analogy:</strong> May be synthetic, but often teaches whole-to-part analysis or word families.</td></tr>
+        <tr><td>Reading Text Material</td><td><strong>Decodable Texts:</strong> Controlled texts containing only explicitly taught letter-sound patterns.</td><td><strong>Leveled / Predictable Texts:</strong> Uncontrolled texts relying on repetitive sentence frames or picture clues.</td></tr>
+        <tr><td>Error Correction Strategy</td><td><strong>Code-Focused:</strong> Prompts student to look at print, sound out graphemes, and apply rules.</td><td><strong>Three-Cueing System:</strong> Encourages guessing words using context, pictures, or syntax cues.</td></tr>
+        <tr><td>Spelling Instruction</td><td><strong>Integrated &amp; Systematic:</strong> Taught alongside decoding; covers explicit orthographic rules.</td><td><strong>Disconnected Lists:</strong> Weekly lists arranged by themes or arbitrary units without clear rules.</td></tr>
+        <tr><td>Lesson Delivery Model</td><td><strong>Direct Teacher Interaction:</strong> High teacher-led practice, clear scaffolding, and immediate feedback.</td><td><strong>Independent Work:</strong> Heavy reliance on independent reading, partner reading, and silent workstations.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+</div>
+
+<!-- ═════════════ SECTION 5 · CASE STUDY ═════════════
+     The case gets a page of its own, set a little larger than the body text. -->
+<div class="page">
+  <span class="eyebrow">Section 5 · Case study</span>
+  <h2>The case of Curtis: a classroom illustration</h2>
+  <div class="callout callout--feature">
+    <p>Dr. Louise Spear-Swerling illustrates the difference with a vignette about Curtis, a third grader who was identified with dyslexia at the end of second grade. Curtis had an excellent oral vocabulary and good listening comprehension. In kindergarten and first grade he was perceived as doing well in reading, even though other assessments already showed weak phonemic awareness and decoding. His school relied heavily on oral reading inventories scored only on meaning-changing errors. Curtis often substituted words that fit the context or a picture clue (such as <em>blanket</em> for <em>quilt</em>), and because those errors were not counted, his reading accuracy appeared much better than it was.</p>
+    <p>His difficulties became apparent in second grade, when he was expected to read more difficult texts. He received tiered interventions that used leveled books, and he did not make good progress. At the start of third grade he still had difficulty decoding many one-syllable word patterns, such as unfamiliar silent-e words (<em>tame</em> or <em>stripe</em>). Curtis responded much better to an explicit, systematic Structured Literacy intervention with decodable texts. By the end of third grade he had learned to decode many one-syllable word patterns and had made good gains in spelling. His accuracy when reading connected text improved less, because he still tended to guess from context. His teacher concluded that he needed more oral text reading with prompt, corrective feedback.</p>
+  </div>
+</div>
+
+<!-- ═════════════ SECTION 6 · CLASSROOM IMPLEMENTATION AND MTSS ═════════════
+     The three tiers as rows. Screening and the four recommendations follow on the next page. -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">06</div>
+    <div>
+      <span class="eyebrow">Section 6</span>
+      <h2>Framework for classroom implementation and Multi-Tiered Systems of Support</h2>
+    </div>
+  </header>
+  <p>Implementing evidence-based literacy instruction requires systemic alignment across all tiers of education. Multi-Tiered Systems of Support (MTSS) provide a structured framework for early identification and targeted intervention.</p>
+
+  <h3>Multi-tiered support architecture</h3>
+  <p>The shares shown for each tier are a common planning rule of thumb, not measured proportions. They vary between schools.</p>
+  <div class="tiers">
+    <div class="tier">
+      <span class="tier__num">1</span>
+      <div><div class="tier__title">Tier 1 · Universal Core Instruction</div><div class="tier__text">High-quality Structured Literacy instruction delivered to all general education students.</div></div>
+      <div class="tier__share">About 80%<span>of students</span></div>
+    </div>
+    <div class="tier">
+      <span class="tier__num">2</span>
+      <div><div class="tier__title">Tier 2 · Targeted Intervention</div><div class="tier__text">Supplemental, small-group explicit instruction for students demonstrating skill gaps on universal screeners.</div></div>
+      <div class="tier__share">About 15%<span>of students</span></div>
+    </div>
+    <div class="tier">
+      <span class="tier__num">3</span>
+      <div><div class="tier__title">Tier 3 · Intensive Intervention</div><div class="tier__text">Highly individualized, high-intensity intervention for students who need more than Tier 2. It can overlap with special education but is not the same thing.</div></div>
+      <div class="tier__share">About 5%<span>of students</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════════ SECTION 6 · SCREENING AND INTERVENTIONS ═════════════ -->
+<div class="page">
+  <span class="eyebrow">Section 6 · Screening and interventions</span>
+  <h3>Universal screening in early childhood (grades K–2)</h3>
+  <p>Waiting for a child to demonstrate significant academic failure before providing help is highly damaging. In the District of Columbia, for example, DC Law 23-191 requires schools to screen all students in kindergarten through second grade, and District of Columbia Public Schools does so three times a year. State dyslexia guidebooks such as Wyoming’s describe screening with approved instruments from kindergarten. Screeners evaluate phonological and phonemic awareness, letter-sound correspondence, rapid automatized naming (RAN), and decoding. Early screening identifies at-risk students before reading failure occurs, enabling preventative intervention.</p>
+
+  <h3>Interventions for upper elementary and middle school (grades 4–9)</h3>
+  <p>Reading instruction must adapt as students mature, but the core need for explicit decoding remains for struggling readers. Research from the Institute of Education Sciences (IES) Practice Guide, led by Dr. Sharon Vaughn, outlines four core recommendations for older students:</p>
+  <ol class="steps">
+    <li><strong class="lead">Multisyllabic Word Decoding</strong>Explicitly teach a routine for breaking complex words into parts, using prefixes, suffixes, and vowel combinations.</li>
+    <li><strong class="lead">Purposeful Fluency Building</strong>Give students a purpose for each repeated reading, teach reading with expression (prosody), and offer a wide range of texts. Use timed readings sparingly.</li>
+    <li><strong class="lead">Comprehension Routines</strong>Build world and word knowledge, have students ask and answer questions about the text, teach a routine for finding the gist, and teach students to monitor their comprehension.</li>
+    <li><strong class="lead">Structured Stretch Texts</strong>Guide students through challenging texts, typically above their independent reading level, with teacher support to expose them to complex ideas and information.</li>
+  </ol>
+</div>
+
+<!-- ═════════════ SECTION 7 · SELF-ASSESSMENT QUIZ ═════════════
+     The ten questions. The answer key follows on the next page. -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">07</div>
+    <div>
+      <span class="eyebrow">Section 7</span>
+      <h2>Self-assessment review quiz</h2>
+    </div>
+  </header>
+  <p>Test your understanding of the concepts covered in this guide. Complete the ten short-answer questions below before consulting the Answer Key.</p>
+
+  <h3>Questions</h3>
+  <ol class="steps steps--roomy steps--questions">
+    <li>What underlying difficulty is most commonly associated with dyslexia?</li>
+    <li>Explain the difference between synthetic phonics and analytic phonics.</li>
+    <li>Why are predictable or leveled texts problematic for beginning readers with dyslexia?</li>
+    <li>Define the term “phonemic awareness” and provide one example of a phonemic awareness task.</li>
+    <li>What is the “Three-Cueing System,” and why do reading researchers critique its use?</li>
+    <li>Identify the six basic syllable types found in English orthography.</li>
+    <li>What does it mean for instruction to be “systematic and cumulative”?</li>
+    <li>How does the “Sea of Strengths” model describe the cognitive profile of a student with dyslexia?</li>
+    <li>Describe the role of decodable text in early Structured Literacy instruction.</li>
+    <li>What four instructional practices are recommended by the Institute of Education Sciences for reading interventions in grades 4–9?</li>
+  </ol>
+
+</div>
+
+<!-- ═════════════ SECTION 7 · ANSWER KEY ═════════════
+     On its own page, so the answers are not visible next to the questions. -->
+<div class="page">
+  <span class="eyebrow">Section 7 · Self-assessment review quiz</span>
+  <h2>Answer key</h2>
+  <ol class="steps steps--tight">
+    <li><strong class="lead">Most common underlying difficulty</strong>Phonological processing: difficulty isolating and mapping individual speech sounds (phonemes) to letter symbols (graphemes). The International Dyslexia Association’s 2025 definition calls this common but not universal. Dyslexia is not a visual impairment or a deficit in general intelligence.</li>
+    <li><strong class="lead">Synthetic vs. analytic phonics</strong>Synthetic phonics explicitly teaches students to convert individual letters or graphemes into sounds (part) and blend those sounds together to form words (whole). Analytic phonics analyzes whole words to deduce sound patterns or relies on word families, expecting students to infer letter-sound rules without explicit part-to-whole instruction.</li>
+    <li><strong class="lead">Problem with leveled / predictable texts</strong>Predictable texts feature repetitive sentence patterns and rely heavily on picture clues, allowing children to guess words without looking closely at the print. This prevents students from practicing true phonetic decoding and fosters unreliable guessing habits.</li>
+    <li><strong class="lead">Phonemic awareness definition &amp; example</strong>Phonemic awareness is the ability to hear, isolate, blend, segment, and manipulate individual speech sounds (phonemes) in spoken words. An example task is phoneme segmentation: asking a student to break the spoken word <em>flat</em> into its four individual sounds (/f/, /l/, /ă/, /t/).</li>
+    <li><strong class="lead">The Three-Cueing System &amp; critique</strong>Three-cueing is a model that prompts readers to identify unfamiliar words using semantic (meaning), syntactic (sentence structure), and graphophonemic (visual/letter) cues. Researchers critique it because it encourages students to bypass print decoding in favor of guessing from context, a strategy characteristic of poor readers rather than skilled readers.</li>
+    <li><strong class="lead">Six basic syllable types</strong>Closed syllables, Open syllables, Vowel-Consonant-e (SE) syllables, Vowel Team syllables, Vowel-r (r-controlled) syllables, and Consonant-le (C-le) syllables.</li>
+    <li><strong class="lead">Systematic and cumulative instruction</strong>Systematic instruction follows a logical, planned order progressing from simple to complex linguistic concepts. Cumulative instruction means that each new lesson builds directly upon previously mastered concepts, incorporating regular review to ensure automaticity.</li>
+    <li><strong class="lead">“Sea of Strengths” model</strong>Developed by Dr. Sally Shaywitz, this model describes a weakness in decoding that is often surrounded by strengths in higher-level thinking, such as reasoning and problem-solving. It is a descriptive model, not a research finding.</li>
+    <li><strong class="lead">Role of decodable text</strong>Decodable text contains words comprised strictly of letter-sound patterns and sight words that students have been explicitly taught. It provides controlled practice, allowing beginning readers to apply their phonics knowledge to connected text with high accuracy and confidence.</li>
+    <li><strong class="lead">IES recommendations for grades 4–9</strong>The four recommendations are: (1) Build multisyllabic decoding skills using syllable and morpheme analysis; (2) Provide purposeful fluency-building activities; (3) Routinely use comprehension-building practices (knowledge building, questioning, gist, and monitoring); and (4) Provide guided opportunities to practice with challenging stretch text.</li>
+  </ol>
+</div>
+
+<!-- ═════════════ SECTION 8 · ESSAY AND SYNTHESIS QUESTIONS ═════════════ -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">08</div>
+    <div>
+      <span class="eyebrow">Section 8</span>
+      <h2>Essay and synthesis questions</h2>
+    </div>
+  </header>
+  <p>Use these open-ended prompts for deeper reflection, group discussion, or professional development workshops.</p>
+  <ol class="steps steps--roomy">
+    <li><strong class="lead">Analytical synthesis</strong>Compare the long-term educational outcomes of a student taught via Structured Literacy with one taught via Typical Literacy Practices. How does early instruction shape a student’s self-efficacy, reading fluency, and academic trajectory?</li>
+    <li><strong class="lead">Case analysis</strong>Re-examine the case of Curtis. Why did his reading difficulties remain hidden during kindergarten and first grade, and what structural flaws in classroom assessment contributed to his delayed identification?</li>
+    <li><strong class="lead">Instructional design</strong>Design a 15-minute Structured Literacy lesson targeting the silent-e (vowel-consonant-e) syllable pattern. Detail how you would incorporate explicit modeling, non-examples, decodable text, and multisensory tracing.</li>
+    <li><strong class="lead">Policy and advocacy</strong>Outline the steps a school leadership team must take to transition from a Balanced Literacy framework to a Tier 1 Structured Literacy model. What professional development, resources, and screening tools are required?</li>
+    <li><strong class="lead">Comorbidity and differentiation</strong>Discuss the relationship between dyslexia, dysgraphia, and oral language skills. How can educators differentiate instruction for a “twice-exceptional” (2e) student who possesses advanced conceptual giftedness alongside severe decoding deficits?</li>
+  </ol>
+</div>
+
+<!-- ═════════════ SECTION 9 · GLOSSARY ═════════════
+     One row per term: <dt> is the term, <dd> is the definition. -->
+<div class="page">
+  <header class="part-opener">
+    <div class="part-opener__number">09</div>
+    <div>
+      <span class="eyebrow">Section 9</span>
+      <h2>Comprehensive glossary of key terms</h2>
+    </div>
+  </header>
+  <dl class="glossary">
+    <div class="glossary__row"><dt>Automaticity</dt><dd>The ability to perform a cognitive skill, such as word recognition or letter-sound recall, quickly and effortlessly without conscious attention, freeing cognitive capacity for comprehension.</dd></div>
+    <div class="glossary__row"><dt>Decodable Text</dt><dd>High-utility reading text in which a high percentage of words contain phonics patterns and high-frequency words that have been explicitly taught to the reader.</dd></div>
+    <div class="glossary__row"><dt>Diagnostic Teaching</dt><dd>Instruction tailored continuously to individual student needs based on ongoing formal and informal assessment of accuracy, automaticity, and mastery.</dd></div>
+    <div class="glossary__row"><dt>Dyslexia</dt><dd>A specific learning disability characterized by difficulties in word reading and/or spelling that involve accuracy, speed, or both (International Dyslexia Association, 2025).</dd></div>
+    <div class="glossary__row"><dt>Explicit Instruction</dt><dd>Direct, unambiguous teaching where concepts are clearly explained, demonstrated, and practiced with teacher feedback, leaving nothing to student deduction.</dd></div>
+    <div class="glossary__row"><dt>Morpheme</dt><dd>The smallest meaningful unit of language, including root words, prefixes, and suffixes (e.g., <em>un-read-able</em> contains three morphemes).</dd></div>
+    <div class="glossary__row"><dt>Morphology</dt><dd>The study of word formation and the structure of origin, prefixes, suffixes, and root words.</dd></div>
+    <div class="glossary__row"><dt>Multisensory Instruction</dt><dd>Teaching methods that simultaneously engage visual, auditory, and kinesthetic-tactile pathways, with the aim of supporting memory and learning.</dd></div>
+  </dl>
+</div>
+
+<!-- ═════════════ SECTION 9 · GLOSSARY, SECOND PAGE ═════════════ -->
+<div class="page">
+  <span class="eyebrow">Section 9 · Glossary of key terms</span>
+  <dl class="glossary">
+    <div class="glossary__row"><dt>Orthographic Mapping</dt><dd>The cognitive process readers use to store written words in long-term memory by bonding a word’s spelling to its pronunciation and meaning. It is not visual memorization of word shapes.</dd></div>
+    <div class="glossary__row"><dt>Phoneme</dt><dd>The smallest unit of speech sound in a language that distinguishes one word from another (e.g., the word <em>cat</em> has three phonemes: /k/, /ă/, /t/).</dd></div>
+    <div class="glossary__row"><dt>Phonemic Awareness</dt><dd>A subcategory of phonological awareness focused specifically on the ability to hear, isolate, identify, blend, segment, and manipulate individual phonemes in spoken words.</dd></div>
+    <div class="glossary__row"><dt>Phonology</dt><dd>The study of the speech sound system of a language and the rules governing sound combinations.</dd></div>
+    <div class="glossary__row"><dt>Structured Literacy (SL)</dt><dd>An evidence-based, explicit, systematic, cumulative, and diagnostic approach to literacy instruction that addresses all levels of language architecture.</dd></div>
+    <div class="glossary__row"><dt>Synthetic Phonics</dt><dd>An approach to phonics instruction that explicitly teaches students to convert letters into sounds and blend those sounds to form whole words.</dd></div>
+    <div class="glossary__row"><dt>Three-Cueing System</dt><dd>A conventional reading model that prompts readers to identify unfamiliar words using semantic (meaning), syntactic (grammar), and visual cues rather than precise phonetic decoding.</dd></div>
+    <div class="glossary__row"><dt>Typical Literacy Practices (TLP)</dt><dd>Standard classroom reading approaches (such as Balanced Literacy or Guided Reading) that often emphasize literature exposure, leveled texts, and contextual guessing over explicit phonics.</dd></div>
+    <div class="glossary__row"><dt>Universal Screening</dt><dd>Brief, standardized assessments administered to all students early in the school year to identify those at risk for reading failure and in need of intervention.</dd></div>
+  </dl>
+</div>
+
+</body>
+</html>
