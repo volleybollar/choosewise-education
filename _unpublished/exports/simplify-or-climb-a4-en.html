@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Simplify or climb? A one-page guide for teachers</title>
+<!--
+  KÄLLAN till assets/pdfs/free/simplify-or-climb-en.pdf (en A4-sida).
+  Ändra texten här och kör sedan:  /usr/bin/python3 exports/build-simplify-or-climb-pdf.py
+  Färger och typsnitt kommer från den delade tryckstilen på nästa rad.
+-->
+<link rel="stylesheet" href="../../exports/_guide-print.css">
+<style>
+  /* SIDAN: en A4 där avsnitten fördelas jämnt från topp till botten. */
+  .page { padding: 12mm 17mm 10mm; justify-content: space-between; overflow: hidden; color: var(--color-text-soft); font-size: 9.3pt; line-height: 1.4; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 500; color: var(--color-text); }
+  h1 { font-size: 31pt; font-weight: 300; letter-spacing: -.02em; line-height: 1.05; margin: .6mm 0 1.4mm; }
+  h2 { font-size: 14pt; line-height: 1.2; }
+  sup { line-height: 0; } /* fotnotssiffrorna får inte trycka isär raderna */
+  .lede { font-size: 12pt; color: var(--color-text); }
+  .label { display: block; font-size: 7.6pt; letter-spacing: .1em; text-transform: uppercase; font-weight: 500; color: var(--color-highlight-ink); }
+
+  /* FRÅGAN: det mörka bandet med de två vägarna under. */
+  .question { border-radius: 1.5mm; overflow: hidden; border: 0.35mm solid var(--color-accent); }
+  .question h2 { background: var(--color-dark-bg); color: var(--color-dark-text); font-size: 16pt; font-weight: 400; padding: 2.6mm 6mm; }
+  .ways { display: grid; grid-template-columns: 1fr 1fr; }
+  .ways > div { padding: 2.8mm 6mm 3mm; }
+  .ways > div + div { border-left: 0.35mm solid var(--color-border); background: var(--color-bg-alt); }
+  .ways h3 { font-size: 15pt; margin: .4mm 0 .8mm; }
+  .tradeoff { border-top: 0.35mm solid var(--color-border); padding: 2.2mm 6mm; color: var(--color-text); }
+
+  /* PROMPTARNA: streckad ram betyder "kopiera det här". */
+  .prompt { border: 0.35mm dashed var(--color-accent); border-radius: 1.5mm; padding: 2.4mm 4mm; font-family: Menlo, monospace; font-size: 7.4pt; line-height: 1.45; color: var(--color-text); white-space: pre-line; }
+  .find { display: grid; grid-template-columns: 1.45fr 1fr; gap: 5mm; margin-top: 2mm; }
+  .example { border-left: 1mm solid var(--color-highlight); background: var(--color-bg-alt); padding: 2.6mm 4mm; display: flex; flex-direction: column; justify-content: space-between; font-size: 8.8pt; }
+  .example q { font-family: var(--font-quote); font-size: 11.4pt; line-height: 1.22; color: var(--color-text); }
+
+  /* TRAPPAN: tre steg som blir högre åt höger. Originalet är det översta. */
+  .stairs { display: grid; grid-template-columns: repeat(3, 1fr); align-items: end; margin: 1mm 0 2.6mm; }
+  .stairs > div { padding: 1.8mm 4.5mm; border-top: 0.8mm solid var(--color-highlight); background: var(--color-bg-alt); }
+  .stairs > div:nth-child(1) { height: 13.5mm; }
+  .stairs > div:nth-child(2) { height: 18mm; background: var(--color-border); }
+  .stairs > div:nth-child(3) { height: 22.5mm; background: var(--color-dark-bg); color: var(--color-dark-text); }
+  .stairs h3 { font-size: 11pt; }
+  .stairs > div:nth-child(3) h3 { color: var(--color-dark-text); }
+  .stairs-intro { display: block; margin-top: .6mm; }
+
+  /* KONTROLLEN: tre lika höga spalter. */
+  .checks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 5mm; margin-top: 2mm; font-size: 9pt; }
+  .checks > div { border-top: 0.5mm solid var(--color-accent); padding-top: 1.8mm; }
+  .checks h3 { font-size: 10.5pt; }
+
+  /* SIDFOTEN: regler, källor och adress. */
+  .foot { border-top: 0.3mm solid var(--color-border); padding-top: 2mm; font-size: 7.6pt; line-height: 1.45; color: var(--color-text-muted); }
+  .foot p + p { margin-top: .8mm; }
+  .foot .address { font-size: 9pt; font-weight: 500; color: var(--color-accent); }
+</style>
+</head>
+<body>
+<section class="page">
+
+  <!-- 1. RUBRIKEN: vad bladet är och vem det är till för. -->
+  <header>
+    <span class="label">Free one-page guide · For teachers</span>
+    <h1>Simplify or climb?</h1>
+    <p class="lede">AI can make almost any text easier. Before you ask it to, decide what the text is for.</p>
+  </header>
+
+  <!-- 2. FRÅGAN: hela bladet bygger på den. Vänster = förenkla, höger = klättra. -->
+  <div class="question">
+    <h2>Is this text the goal, or the way there?</h2>
+    <div class="ways">
+      <div><span class="label">The way there</span><h3>Simplify</h3>Students need what the text says: background for a lab, facts for a discussion. An easier version can be the wise choice.</div>
+      <div><span class="label">The goal</span><h3>Climb</h3>Students need to get better at reading texts like this one. Keep the original, and use AI to help them reach it.</div>
+    </div>
+    <p class="tradeoff"><strong>The trade-off question:</strong> What do students stop practicing when the text gets easier? If it matters, when will they practice it instead?</p>
+  </div>
+
+  <!-- 3. PROMPT 1: AI letar upp det svåra i stället för att ta bort det. Exemplet är ett riktigt svar. -->
+  <div>
+    <h2>To climb: find what makes it hard</h2>
+    <div class="find">
+      <div class="prompt">Here is a text my Grade ___ students will read. Do not simplify it.
+        1. Quote the three sentences most likely to stop them, word for word. For each one, say why: vocabulary, sentence structure, missing background knowledge or text structure.
+        2. For each sentence, write one question I can ask that helps students work it out themselves. Do not give away the answer.
+        3. List up to five words to teach before reading. Skip words the text explains.
+        TEXT: [paste it here]</div>
+      <div class="example">
+        <span class="label">Our test: Gettysburg Address</span>
+        <q>It is for us the living, rather, to be dedicated here to the unfinished work which they who fought here have thus far so nobly advanced.</q>
+        <p><strong>Why it stops them:</strong> sentence structure.</p>
+        <p><strong>Ask:</strong> There are two groups of people in this sentence. Who are they?</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. PROMPT 2: trappan. Eleverna läser alla tre versionerna och slutar i originalet. -->
+  <div>
+    <h2>Then build the stairs</h2>
+    <span class="stairs-intro">Pick a short passage. Students read all three versions back to back.</span>
+    <div class="stairs">
+      <div><h3>1. Easiest version</h3>What is it about?</div>
+      <div><h3>2. Middle version</h3>What do you know now that you didn’t before?</div>
+      <div><h3>3. The original</h3>What does it say that the easier versions lost?</div>
+    </div>
+    <div class="prompt">Rewrite this passage at two easier levels, Grade ___ and Grade ___. Keep every fact and the order of the ideas. Then list the five changes that affect the meaning most, compared with the original. TEXT: [paste it here]</div>
+  </div>
+
+  <!-- 5. KONTROLLEN: det läraren alltid gör själv innan eleverna får texten. -->
+  <div>
+    <h2>Before you hand it out</h2>
+    <div class="checks">
+      <div><h3>Check the level</h3>In a 2025 study, six AI tools wrote texts for a set grade level. Most came out harder than requested.<sup>1</sup></div>
+      <div><h3>Check the meaning</h3>In one of our six test runs, “all men are created equal” became “all people are created equal.” The notes on the Grade 4 version didn’t mention it.</div>
+      <div><h3>Check the student</h3>Students who can’t decode yet need reading instruction of their own, not a harder text.</div>
+    </div>
+  </div>
+
+  <!-- 6. SIDFOTEN: regler för AI, vad forskningen säger och inte säger, och adressen. -->
+  <footer class="foot">
+    <p><strong>You use the AI, not your students.</strong> Don’t paste student names or student work, and only paste texts you have the right to use. If students use an AI tool themselves, check its age limits, your school’s policy and the rules in your country first.</p>
+    <p><strong>What we don’t know:</strong> the stairs are an idea from reading researcher Timothy Shanahan.<sup>2</sup> Whether they improve comprehension is still unknown. Our examples come from a few test runs in Claude.</p>
+    <p>1. Shen et al. (2025), Learning Disabilities Research &amp; Practice, 40(4). 2. The Hechinger Report, October 27, 2025.</p>
+    <p class="address">choosewise.education/free</p>
+  </footer>
+
+</section>
+</body>
+</html>
