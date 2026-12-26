@@ -44,6 +44,7 @@ SECTIONS = [
     ("about-en",           "Johan Lindström",           "Education consultant",   "CHOOSEWISE.EDUCATION", "#C2793A"),
     ("free-en",            "Free resources",            "for educators",          "CHOOSEWISE.EDUCATION", "#0B3A6F"),
     ("aiorhuman-free-en",  "AI or human?",              "Printable tests",        "CHOOSEWISE.EDUCATION", "#C2793A"),
+    ("simplifyorclimb-free-en", "Simplify or climb?",   "A one-page guide",       "CHOOSEWISE.EDUCATION", "#C2793A"),
     # Swedish
     ("wise-sv",            "RÄTT-modellen",             "för utbildning",         "CHOOSEWISE.EDUCATION", "#0B3A6F"),
     ("guides-sv",          "AI-guider",                 "för skolan",             "CHOOSEWISE.EDUCATION", "#0B3A6F"),

@@ -13,11 +13,13 @@ const COPIED_LABEL   = IS_SV ? 'Kopierat!' : 'Copied!';
 
 const TEMPLATES = {
   /* NotebookLM style — flip card with image front, prompt back.
-     `item.id` looks like "style-1" / "style-140"; we extract the number for the button label. */
+     `item.id` looks like "style-1" / "style-140"; we extract the number for the button label.
+     The same id is set on the card, so a link can point at one style
+     (see openLinkedCard below). */
   style: (item, idx) => {
     const styleNumber = String(item.id || '').replace(/^style-/, '') || String(idx + 1);
     return `
-    <article class="flipcard" data-index="${idx}">
+    <article class="flipcard" id="${escapeAttr(item.id)}" data-index="${idx}">
       <div class="flipcard__inner">
         <div class="flipcard__face flipcard__front">
           <img src="${item.image}" alt="${escapeHtml(item.title)}" loading="lazy" decoding="async">
@@ -79,6 +81,22 @@ function escapeHtml(s = '') {
 }
 function escapeAttr(s = '') { return escapeHtml(s); }
 
+/* Link to one style: /infographic-styles/#style-12 scrolls to that card and
+   turns it over, so its prompt and copy button show. The PDF catalog of the
+   140 styles links every picture this way. The browser cannot do the scroll
+   itself, because the cards do not exist yet when the page loads.
+   The jump is instant on purpose: the site scrolls smoothly (base.css), and
+   a smooth scroll that is still on its way when ScrollTrigger measures the
+   page (scroll-reveals.js) is cut short near the top. */
+function openLinkedCard() {
+  const id = decodeURIComponent(location.hash.slice(1));
+  const card = id && document.getElementById(id);
+  if (!card || !card.classList.contains('flipcard')) return;
+  card.classList.add('is-flipped');
+  card.scrollIntoView({ block: 'center', behavior: 'instant' });
+}
+window.addEventListener('hashchange', openLinkedCard);
+
 async function renderAllGrids() {
   const grids = document.querySelectorAll('[data-source][data-template]');
   for (const el of grids) {
@@ -91,6 +109,7 @@ async function renderAllGrids() {
       if (!res.ok) throw new Error(`${res.status}`);
       const items = await res.json();
       el.innerHTML = items.map((item, i) => tpl(item, i)).join('');
+      openLinkedCard();
       el.dispatchEvent(new CustomEvent('grid:rendered', { detail: { count: items.length }}));
     } catch (err) {
       console.error(`[grid] failed ${src}:`, err);
